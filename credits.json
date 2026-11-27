@@ -1,0 +1,457 @@
+[
+  {
+    "id": "sweet-and-sticky-chicken",
+    "image file": "images/sweet-and-sticky-chicken.jpg",
+    "source page URL": "https://youtube.com/shorts/mtYtOhWUKUU",
+    "image URL": "https://i.ytimg.com/vi/mtYtOhWUKUU/maxresdefault.jpg",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "honey-onion-tart",
+    "image file": "images/honey-onion-tart.jpg",
+    "source page URL": "https://www.wellplated.com/honey-onion-tart/",
+    "image URL": "bundled official photo from Recipe Bot book (images/honey-onion-tart.jpg)",
+    "note": "existing official"
+  },
+  {
+    "id": "sumac-chicken-and-rice",
+    "image file": "images/sumac-chicken-and-rice.jpg",
+    "source page URL": "https://www.etfoodvoyage.com/sumac-chicken-lemon-rice-recipe/",
+    "image URL": "https://i0.wp.com/www.etfoodvoyage.com/wp-content/uploads/2022/05/rsz_rice_-_sumac_chicken_lemon_rice.jpg?fit=1280%2C853&ssl=1",
+    "note": ""
+  },
+  {
+    "id": "street-corn-chicken-bowls",
+    "image file": "images/street-corn-chicken-bowls.jpg",
+    "source page URL": "https://www.instagram.com/reel/Dc6V36LqGnV/",
+    "image URL": "https://www.instagram.com/reel/Dc6V36LqGnV/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "jamaican-jerk-chicken",
+    "image file": "images/jamaican-jerk-chicken.jpg",
+    "source page URL": "https://www.recipetineats.com/jamaican-jerk-chicken-drumsticks-with-caribbean-rice-with-beans/",
+    "image URL": "https://www.recipetineats.com/tachyon/2015/03/Jamaican-Jerk-Chicken-Rice-with-Beans-4_680px_webready.jpg",
+    "note": ""
+  },
+  {
+    "id": "jamaican-rice-and-peas",
+    "image file": "images/jamaican-rice-and-peas.jpg",
+    "source page URL": "https://www.recipetineats.com/jamaican-rice-and-peas/",
+    "image URL": "https://www.recipetineats.com/tachyon/2023/01/Jamaican-Rice-and-Peas-Beans_8.jpg",
+    "note": ""
+  },
+  {
+    "id": "costco-chicken-korean-chili-noodles",
+    "image file": "images/costco-chicken-korean-chili-noodles.jpg",
+    "source page URL": "https://cheffatty.com/recipes/costco-chicken-korean-chili-noodles/",
+    "image URL": "https://jeulkaaefhxbilxrnnap.supabase.co/storage/v1/object/public/recipe-images/374953812eb0b8d0.jpg",
+    "note": ""
+  },
+  {
+    "id": "taco-chicken-potato-bowls",
+    "image file": "images/taco-chicken-potato-bowls.jpg",
+    "source page URL": "https://chefjackovens.com/taco-chicken-potato-bowls/",
+    "image URL": "https://chefjackovens.com/wp-content/uploads/2025/01/Taco-Chicken-Potato-Bowls-Meal-Prep-2.png",
+    "note": ""
+  },
+  {
+    "id": "berries-and-cream-baked-oatmeal",
+    "image file": "images/berries-and-cream-baked-oatmeal.jpg",
+    "source page URL": "https://mealprepmanual.com/berries-and-cream-baked-oatmeal/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2021/01/Berries-and-Cream-Baked-Oatmeal-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "chicken-fajita-fried-rice",
+    "image file": "images/chicken-fajita-fried-rice.jpg",
+    "source page URL": "https://mealprepmanual.com/chicken-fajita-fried-rice/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2023/10/Chicken-Fajita-Fried-Rice.jpg",
+    "note": ""
+  },
+  {
+    "id": "chile-lemon-rice-bowls",
+    "image file": "images/chile-lemon-rice-bowls.jpg",
+    "source page URL": "https://mealprepmanual.com/chile-lemon-rice-bowls/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2023/01/Chili-Lemon-Rice-Bowls.jpg",
+    "note": ""
+  },
+  {
+    "id": "chimichurri-rice-bowls",
+    "image file": "images/chimichurri-rice-bowls.jpg",
+    "source page URL": "https://mealprepmanual.com/chimichurri-rice-bowls/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2020/07/Chimichurri-Rice-Bowls-WP-1.jpg",
+    "note": ""
+  },
+  {
+    "id": "cilantro-lime-rice-bowls",
+    "image file": "images/cilantro-lime-rice-bowls.jpg",
+    "source page URL": "https://mealprepmanual.com/cilantro-lime-rice-bowls/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2020/08/Cilantro-Lime-Rice-Bowls-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "double-chocolate-chip-pancake-bites",
+    "image file": "images/double-chocolate-chip-pancake-bites.jpg",
+    "source page URL": "https://mealprepmanual.com/double-chocolate-chip-pancake-bites/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2021/02/Lil-Double-Chocolate-Chip-Pancake-Bites-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "hidden-vegetable-mac-and-cheese",
+    "image file": "images/hidden-vegetable-mac-and-cheese.jpg",
+    "source page URL": "https://mealprepmanual.com/hidden-vegetable-mac-and-cheese/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2022/07/Hidden-Vegetable-Mac-and-Cheese-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "japanese-ground-beef-curry",
+    "image file": "images/japanese-ground-beef-curry.jpg",
+    "source page URL": "https://mealprepmanual.com/japanese-ground-beef-curry/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2024/02/Japanese-Ground-Beef-Curry.jpg",
+    "note": ""
+  },
+  {
+    "id": "korean-beef-and-rice-cakes",
+    "image file": "images/korean-beef-and-rice-cakes.jpg",
+    "source page URL": "https://mealprepmanual.com/korean-beef-and-rice-cakes/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2023/08/Korean-Beef-and-Rice-Cakes.jpg",
+    "note": ""
+  },
+  {
+    "id": "lemon-garlic-turkey-bowls",
+    "image file": "images/lemon-garlic-turkey-bowls.jpg",
+    "source page URL": "https://mealprepmanual.com/lemon-garlic-turkey-bowls/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2023/06/Lemon-Garlic-Turkey-Bowls.jpg",
+    "note": ""
+  },
+  {
+    "id": "peanut-butter-chocolate-chip-baked-oatmeal",
+    "image file": "images/peanut-butter-chocolate-chip-baked-oatmeal.jpg",
+    "source page URL": "https://mealprepmanual.com/peanut-butter-chocolate-chip-baked-oatmeal/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2021/01/Peanut-Butter-Chocolate-Chip-Baked-Oatmeal-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "pumpkin-pie-baked-oatmeal",
+    "image file": "images/pumpkin-pie-baked-oatmeal.jpg",
+    "source page URL": "https://mealprepmanual.com/pumpkin-pie-baked-oatmeal/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2024/10/Pumpkin-Pie-Baked-Oatmeal.jpg",
+    "note": ""
+  },
+  {
+    "id": "berry-cheesecake-overnight-oats",
+    "image file": "images/berry-cheesecake-overnight-oats.jpg",
+    "source page URL": "https://nourishedbynic.com/berry-cheesecake-overnight-oats/",
+    "image URL": "https://nourishedbynic.com/wp-content/uploads/2023/05/DSC_0227.jpg",
+    "note": ""
+  },
+  {
+    "id": "teriyaki-salmon-and-kale-sheet-pan",
+    "image file": "images/teriyaki-salmon-and-kale-sheet-pan.jpg",
+    "source page URL": "https://www.foodnetwork.com/recipes/ree-drummond/teriyaki-salmon-and-kale-sheet-pan-supper-4492476",
+    "image URL": "https://assets.epicurious.com/photos/5a2ee5a4364c9024d0d4e711/16:9/w_1280,c_limit/teriyaki-salmon-and-kale-121117.jpg",
+    "note": ""
+  },
+  {
+    "id": "kimchi-chicken-cabbage-stir-fry",
+    "image file": "images/kimchi-chicken-cabbage-stir-fry.jpg",
+    "source page URL": "https://www.seriouseats.com/kimchi-chicken-cabbage-stir-fry",
+    "image URL": "https://www.seriouseats.com/thmb/S0J_wMW44YzJsfi6kdP4J-dDIlI=/1500x1125/filters:fill(auto,1)/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__recipes__images__2014__03__20140227-kimchi-chicken-primary-73becf12f8374b59b22dab5cefbb17be.jpg",
+    "note": ""
+  },
+  {
+    "id": "ground-beef-bulgogi-meal-prep",
+    "image file": "images/ground-beef-bulgogi-meal-prep.jpg",
+    "source page URL": "https://aaronandclaire.com/ground-beef-bulgogi-meal-prep-recipe/",
+    "image URL": "https://aaronandclaire.com/wp-content/uploads/2023/12/ground-beef-bulgogi-meal-prep.jpg",
+    "note": ""
+  },
+  {
+    "id": "kung-pao-chicken-at-home",
+    "image file": "images/kung-pao-chicken-at-home.jpg",
+    "source page URL": "https://aaronandclaire.com/kung-pao-chicken-at-home/",
+    "image URL": "https://aaronandclaire.com/wp-content/uploads/2021/04/kung-pao-chicken.jpg",
+    "note": ""
+  },
+  {
+    "id": "chinese-kung-pao-chicken",
+    "image file": "images/chinese-kung-pao-chicken.jpg",
+    "source page URL": "https://aaronandclaire.com/kung-pao-chicken-recipe/",
+    "image URL": "https://aaronandclaire.com/wp-content/uploads/2025/01/kung-pao-chicken-1.jpg",
+    "note": ""
+  },
+  {
+    "id": "mongolian-ground-beef",
+    "image file": "images/mongolian-ground-beef.jpg",
+    "source page URL": "https://aaronandclaire.com/mongolian-ground-beef/",
+    "image URL": "https://aaronandclaire.com/wp-content/uploads/2023/03/mongolian-ground-beef.jpg",
+    "note": ""
+  },
+  {
+    "id": "tandoori-salmon",
+    "image file": "images/tandoori-salmon.jpg",
+    "source page URL": "https://www.americastestkitchen.com/recipes/16787-tandoori-salmon",
+    "image URL": "https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low/CI%20SFS/MA26/SFS_TandooriSalmon-238",
+    "note": ""
+  },
+  {
+    "id": "peruvian-chicken-with-green-sauce",
+    "image file": "images/peruvian-chicken-with-green-sauce.jpg",
+    "source page URL": "https://www.feastingathome.com/grilled-peruvian-chicken-with-green-sauce/",
+    "image URL": "https://www.feastingathome.com/wp-content/uploads/2017/07/peruvian-chicken-116.jpg",
+    "note": ""
+  },
+  {
+    "id": "panda-express-super-greens",
+    "image file": "images/panda-express-super-greens.jpg",
+    "source page URL": "https://www.aspicyperspective.com/panda-express-super-greens-copycat-recipe/",
+    "image URL": "https://www.aspicyperspective.com/wp-content/uploads/2019/05/Panda-Express-Super-Greens-100.jpg",
+    "note": ""
+  },
+  {
+    "id": "chicken-pad-see-ew",
+    "image file": "images/chicken-pad-see-ew.jpg",
+    "source page URL": "https://www.cookwell.com/recipe/chicken-pad-see-ew",
+    "image URL": "https://images.cookwell.com/cdn-cgi/image/width=1200,height=630,fit=cover/recipes/l8ptdbeg7161my8evts0io0j.jpg",
+    "note": ""
+  },
+  {
+    "id": "italian-sausage-broccoli-pasta",
+    "image file": "images/italian-sausage-broccoli-pasta.jpg",
+    "source page URL": "https://www.cookwell.com/recipe/garlicky-italian-sausage-and-broccoli-pasta",
+    "image URL": "https://images.cookwell.com/cdn-cgi/image/width=1200,height=630,fit=cover/recipes/lhzzb2x9qsk037lcva8dk756.jpg",
+    "note": ""
+  },
+  {
+    "id": "green-chile-chicken-white-cheddar-mac",
+    "image file": "images/green-chile-chicken-white-cheddar-mac.jpg",
+    "source page URL": "https://www.cookwell.com/recipe/green-chile-chicken-white-cheddar-mac-and-cheese",
+    "image URL": "https://images.cookwell.com/cdn-cgi/image/width=1200,height=630,fit=cover/recipes/bs6d6u86eysb5fknpq9et1bq.png",
+    "note": ""
+  },
+  {
+    "id": "lower-calorie-shrimp-fried-rice",
+    "image file": "images/lower-calorie-shrimp-fried-rice.jpg",
+    "source page URL": "https://www.cookwell.com/recipe/lower-calorie-shrimp-fried-rice",
+    "image URL": "https://images.cookwell.com/cdn-cgi/image/width=1200,height=630,fit=cover/recipes/whdl2hmr1fbpvleqme2jswva.jpeg",
+    "note": ""
+  },
+  {
+    "id": "roasted-mediterranean-vegetables",
+    "image file": "images/roasted-mediterranean-vegetables.jpg",
+    "source page URL": "https://www.food.com/recipe/roasted-mediterranean-vegetables-428004",
+    "image URL": "https://img.sndimg.com/food/image/upload/q_92,fl_progressive,w_1200,c_scale/v1/img/recipes/42/80/04/KRkhTHUGTXWBkXq4W3FS_ROASTED_MED_VEGETABLES_064.jpg",
+    "note": ""
+  },
+  {
+    "id": "hoisin-honey-chicken",
+    "image file": "images/hoisin-honey-chicken.jpg",
+    "source page URL": "https://www.hellofresh.com/recipes/hoisin-honey-chicken-61f98807dc87845a6a01df6c",
+    "image URL": "https://img.hellofresh.com/hellofresh_s3/image/61a7d17e4173da41a34381f2-8ed7a826-6e7d92c6.jpg",
+    "note": ""
+  },
+  {
+    "id": "parmesan-crusted-tilapia",
+    "image file": "images/parmesan-crusted-tilapia.jpg",
+    "source page URL": "https://www.hellofresh.com/recipes/parmesan-crusted-tilapia-54d220096ced6e811b8b4567",
+    "image URL": "https://img.hellofresh.com/hellofresh_s3/image/54d220096ced6e811b8b4567.jpg",
+    "note": ""
+  },
+  {
+    "id": "sweet-chili-beef-green-bean-bowls",
+    "image file": "images/sweet-chili-beef-green-bean-bowls.jpg",
+    "source page URL": "https://www.hellofresh.com/recipes/sweet-chili-beef-green-bean-bowls-65660083fbf635cc83dfd802",
+    "image URL": "https://img.hellofresh.com/hellofresh_s3/image/sweet-chili-beef-green-bean-bowls-03527292.jpg",
+    "note": ""
+  },
+  {
+    "id": "turkey-zucchini-bibimbap",
+    "image file": "images/turkey-zucchini-bibimbap.jpg",
+    "source page URL": "https://www.hellofresh.com/recipes/turkey-zucchini-bibimbap-6390c15447caf067810aa516",
+    "image URL": "https://img.hellofresh.com/hellofresh_s3/image/638f747e832c254b1505c572-978a52c0-d49b9193.jpg",
+    "note": ""
+  },
+  {
+    "id": "sausage-egg-biscuit-breakfast-casserole",
+    "image file": "images/sausage-egg-biscuit-breakfast-casserole.jpg",
+    "source page URL": "https://www.messforless.net/sausage-egg-and-biscuit-breakfast-casserole/",
+    "image URL": "https://www.messforless.net/wp-content/uploads/2024/05/sausage-egg-and-biscuit-breakfast-casserole.jpg",
+    "note": ""
+  },
+  {
+    "id": "instant-pot-beef-and-broccoli",
+    "image file": "images/instant-pot-beef-and-broccoli.jpg",
+    "source page URL": "https://www.pressurecookingtoday.com/pressure-cooker-beef-and-broccoli/",
+    "image URL": "https://i2.wp.com/pressurecookingtoday.com/wp-content/uploads/2019/04/beef-broccoli-HR-01.jpg",
+    "note": ""
+  },
+  {
+    "id": "turkey-meatloaf",
+    "image file": "images/turkey-meatloaf.jpg",
+    "source page URL": "https://www.skinnytaste.com/turkey-meatloaf-45/",
+    "image URL": "https://www.skinnytaste.com/wp-content/uploads/2009/02/turkey-meatloaf-8.jpg",
+    "note": ""
+  },
+  {
+    "id": "buffalo-chicken-rice-bowls",
+    "image file": "images/buffalo-chicken-rice-bowls.jpg",
+    "source page URL": "https://mealprepmanual.com/buffalo-chicken-rice-bowls/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2020/06/Buffalo-Chicken-and-Rice-Bowls-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "chimichurri-chicken-fried-rice",
+    "image file": "images/chimichurri-chicken-fried-rice.jpg",
+    "source page URL": "https://mealprepmanual.com/chimichurri-chicken-fried-rice/",
+    "image URL": "https://mealprepmanual.com/wp-content/uploads/2021/12/Chimichurri-Chicken-Fried-Rice-WP.jpg",
+    "note": ""
+  },
+  {
+    "id": "southwest-shrimp-quinoa",
+    "image file": "images/southwest-shrimp-quinoa.jpg",
+    "source page URL": "https://fitmencook.com/recipes/southwest-shrimp-quinoa-meal-prep/",
+    "image URL": "https://fitmencook.com/wp-content/uploads/2023/03/southwest-shrimp-quinoa-7.jpg",
+    "note": ""
+  },
+  {
+    "id": "high-protein-yogurt-bagels",
+    "image file": "images/high-protein-yogurt-bagels.jpg",
+    "source page URL": "https://www.tiktok.com/t/ZP8YcqVPG/",
+    "image URL": "https://www.tiktok.com/t/ZP8YcqVPG/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "spicy-burst-tomato-pasta-with-chicken-and-kale",
+    "image file": "images/spicy-burst-tomato-pasta-with-chicken-and-kale.jpg",
+    "source page URL": "https://2sistersrecipes.com/penne-tossed-with-chicken-kale/",
+    "image URL": "https://2sistersrecipes.com/wp-content/uploads/2019/09/Penner-tossed-with-sauteed-chicken-kale-and-cherry-tomatoes.jpg",
+    "note": ""
+  },
+  {
+    "id": "creamy-butternut-squash-coconut-noodle-soup",
+    "image file": "images/creamy-butternut-squash-coconut-noodle-soup.jpg",
+    "source page URL": "https://cooking.nytimes.com/recipes/1026109-creamy-butternut-squash-and-coconut-noodle-soup",
+    "image URL": "https://static01.nyt.com/images/2025/01/14/multimedia/CR-squash-coconut-lime-noodle-soup-vfkc/CR-squash-coconut-lime-noodle-soup-vfkc-facebookJumbo.jpg",
+    "note": ""
+  },
+  {
+    "id": "cream-cheese-chicken",
+    "image file": "images/cream-cheese-chicken.jpg",
+    "source page URL": "https://dontgobaconmyheart.co.uk/cream-cheese-chicken/",
+    "image URL": "https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2024/03/cream-cheese-chicken.jpg",
+    "note": ""
+  },
+  {
+    "id": "green-beans-aloo-ki-sabzi",
+    "image file": "images/green-beans-aloo-ki-sabzi.jpg",
+    "source page URL": "https://www.indianhealthyrecipes.com/green-beans-potatoes/",
+    "image URL": "https://www.indianhealthyrecipes.com/wp-content/uploads/2024/04/green-beans-potatoes-aloo-beans-recipe.jpg",
+    "note": ""
+  },
+  {
+    "id": "orange-chicken-sauce",
+    "image file": "images/orange-chicken-sauce.jpg",
+    "source page URL": "https://www.alyonascooking.com/easy-orange-chicken-recipe/",
+    "image URL": "https://www.alyonascooking.com/wp-content/uploads/2019/12/easy-orange-chicken-recipe-63.jpg",
+    "note": ""
+  },
+  {
+    "id": "thirty-minute-sushi-bake",
+    "image file": "images/thirty-minute-sushi-bake.jpg",
+    "source page URL": "",
+    "image URL": "bundled official photo from Recipe Bot book (images/thirty-minute-sushi-bake.jpg)",
+    "note": "existing official"
+  },
+  {
+    "id": "banana-cheesecake-protein-pudding",
+    "image file": "images/banana-cheesecake-protein-pudding.jpg",
+    "source page URL": "https://www.tiktok.com/t/ZP8YLxJNE/",
+    "image URL": "https://www.tiktok.com/t/ZP8YLxJNE/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "high-protein-spicy-chicken-rice",
+    "image file": "images/high-protein-spicy-chicken-rice.jpg",
+    "source page URL": "https://www.youtube.com/watch?v=7qnEWfmqEIM",
+    "image URL": "https://i.ytimg.com/vi/7qnEWfmqEIM/maxresdefault.jpg",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "loaf-pan-chicken",
+    "image file": "images/loaf-pan-chicken.jpg",
+    "source page URL": "https://www.instagram.com/reel/DE24LhvyGnF/",
+    "image URL": "https://www.instagram.com/reel/DE24LhvyGnF/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "spinach-artichoke-chicken-sausage-orzo",
+    "image file": "images/spinach-artichoke-chicken-sausage-orzo.jpg",
+    "source page URL": "https://www.instagram.com/reel/DKcbx84Ot7T/",
+    "image URL": "https://www.instagram.com/reel/DKcbx84Ot7T/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "okra-and-egg-stir-fry",
+    "image file": "images/okra-and-egg-stir-fry.jpg",
+    "source page URL": "https://www.youtube.com/watch?v=KUQo2YYWHWE",
+    "image URL": "ffmpeg frame at 152s from https://www.youtube.com/watch?v=KUQo2YYWHWE (Souped Up Recipes)",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "crockpot-mongolian-beef-and-noodles",
+    "image file": "images/crockpot-mongolian-beef-and-noodles.jpg",
+    "source page URL": "https://imhungryforthat.com/crockpot-mongolian-beef-and-noodles/",
+    "image URL": "https://imhungryforthat.com/wp-content/uploads/2026/10/Slow-cooker-Mongolian-beef-recipe.jpg",
+    "note": ""
+  },
+  {
+    "id": "lahori-chicken-korma",
+    "image file": "images/lahori-chicken-korma.jpg",
+    "source page URL": "https://www.instagram.com/reel/Dd-qr6msXGb/",
+    "image URL": "https://www.instagram.com/reel/Dd-qr6msXGb/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "one-pan-chicken-shawarma-rice-bowls",
+    "image file": "images/one-pan-chicken-shawarma-rice-bowls.jpg",
+    "source page URL": "https://www.instagram.com/reel/DVeYp8IEkqd/",
+    "image URL": "https://www.instagram.com/reel/DVeYp8IEkqd/",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "italian-sausage-gnocchi-soup",
+    "image file": "images/italian-sausage-gnocchi-soup.jpg",
+    "source page URL": "https://theeverydaycookbook.com/italian-sausage-gnocchi-soup/",
+    "image URL": "https://theeverydaycookbook.com/wp-content/uploads/2026/08/italian-gnocchi-soup-3.jpeg",
+    "note": ""
+  },
+  {
+    "id": "korean-braised-beef",
+    "image file": "images/korean-braised-beef.jpg",
+    "source page URL": "https://theeastcoastkitchen.com/korean-braised-beef-slow-cooked-crowd-favorite/",
+    "image URL": "https://theeastcoastkitchen.com/wp-content/uploads/2026/01/Korean-Braised-Beef-6-1-edited-scaled.jpg",
+    "note": ""
+  },
+  {
+    "id": "lemon-braised-chicken-pearl-couscous",
+    "image file": "images/lemon-braised-chicken-pearl-couscous.jpg",
+    "source page URL": "https://www.americastestkitchen.com/recipes/17187-lemon-braised-chicken-with-pearl-couscous-artichokes-and-chickpeas",
+    "image URL": "https://res.cloudinary.com/hksqkdlah/image/upload/c_fill,dpr_2.0,f_auto,fl_lossy.progressive.strip_profile,g_faces:auto,q_auto:low/SFS_Lemon-_and_Tumeric_Braised_Chicken_with_Pearl_Couscous_16677_1_o0mnsh",
+    "note": ""
+  },
+  {
+    "id": "easy-chicken-rice-bowls-joshua-weissman",
+    "image file": "images/easy-chicken-rice-bowls-joshua-weissman.jpg",
+    "source page URL": "https://youtu.be/EAmC5DhRbz4",
+    "image URL": "ffmpeg frame at 555s from https://www.youtube.com/watch?v=EAmC5DhRbz4 (Joshua Weissman)",
+    "note": "reel thumbnail"
+  },
+  {
+    "id": "marry-me-chicken-pasta",
+    "image file": "images/marry-me-chicken-pasta.jpg",
+    "source page URL": "https://youtube.com/shorts/L9Ui_vDLUqs",
+    "image URL": "https://i.ytimg.com/vi/L9Ui_vDLUqs/maxresdefault.jpg",
+    "note": "reel thumbnail"
+  }
+]

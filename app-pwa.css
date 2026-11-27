@@ -1,0 +1,47 @@
+/* Real phone chrome: hide the prototype's fake status bar and home indicator. */
+.statusbar,
+.home-pill { display: none !important; }
+:root {
+  --status: 0px;
+  --pill: 0px;
+}
+html, body, #app {
+  height: 100%;
+  max-height: 100%;
+}
+body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+
+.cta-bar {
+  bottom: 0;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  background: var(--bg);
+}
+.tabbar {
+  bottom: 0;
+  padding-bottom: env(safe-area-inset-bottom);
+  height: calc(var(--tab) + env(safe-area-inset-bottom));
+}
+.cook-exit { padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+
+.about-btn {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0 8px;
+  flex: 0 0 auto;
+}
+.credits-list { list-style: none; padding: 0; margin: 0; }
+.credit {
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 12px 14px;
+  margin: 0 0 10px;
+}
+.credit h3 { margin: 0 0 4px; font-size: 16px; letter-spacing: -0.02em; }
+.credit a { color: var(--accent); font-size: 13px; word-break: break-word; }
+.credit .note { display: block; color: var(--muted); font-size: 12px; margin-top: 4px; }
+.about-lead { color: var(--muted); margin: 0 0 16px; }
+
+.top-actions { display: flex; align-items: center; gap: 8px; }
