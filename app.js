@@ -761,7 +761,7 @@ function renderAbout() {
           <button type="button" class="icon-btn" data-go="#/" aria-label="Back">${backIcon()}</button>
         </div>
       </div>
-      <p class="about-lead">Photos are bundled for offline use. Credit for each image is listed below. A machine-readable copy is also in <a href="./CREDITS.csv">CREDITS.csv</a>.</p>
+      <p class="about-lead">Photos are saved on your device as you view them, so recipes you have already opened still work offline. Credit for each image is listed below. A machine-readable copy is also in <a href="./CREDITS.csv">CREDITS.csv</a>.</p>
       <ul class="credits-list">${items || "<li class='credit'>Credits are still loading.</li>"}</ul>
     </main>
     ${tabBar("browse")}`;
