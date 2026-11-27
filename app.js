@@ -147,7 +147,8 @@ function toggleFav(id) {
 }
 
 function isSourceTag(t) {
-  return String(t || "").toLowerCase() === "from telegram";
+  const s = String(t || "").toLowerCase();
+  return s === "from telegram" || s === "from instagram";
 }
 
 function matchesQuery(r) {
