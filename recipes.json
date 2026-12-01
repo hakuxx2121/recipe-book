@@ -4318,7 +4318,7 @@
           "unit": "each",
           "grams": null,
           "item": "vanilla protein powder",
-          "note": ""
+          "note": "Source quantity is written as 2, with no unit (likely scoops, but not stated)."
         },
         {
           "section": "Ingredients",
@@ -4334,7 +4334,7 @@
           "unit": "each",
           "grams": null,
           "item": "pumpkin",
-          "note": ""
+          "note": "The source line is just 'pumpkin' with no can size or weight; this book leaves the unit as written."
         },
         {
           "section": "Ingredients",
@@ -4438,7 +4438,7 @@
         {
           "n": 6,
           "section": "For the Oatmeal Bake",
-          "text": "Spray a 13\"x9\" pan with oil and add your oat. Pour in the pumpkin mix and stir thoroughly."
+          "text": "Spray a 13\"x9\" pan with oil and add your oats. Pour in the pumpkin mix and stir thoroughly."
         },
         {
           "n": 7,
@@ -4719,7 +4719,7 @@
         {
           "n": 7,
           "section": "Cook",
-          "text": "Change Things Up!"
+          "text": "Variations you can try:"
         },
         {
           "n": 8,
@@ -6429,12 +6429,12 @@
         {
           "n": 9,
           "section": "Cook",
-          "text": "by placing all the ingredients in a blender and blending until relatively smooth, scraping down the sides if necessary."
+          "text": "Make the green sauce by placing the sour cream or mayo, jalapeño, garlic clove, chopped cilantro, 1/4 tsp (0.8 g) kosher salt, and a squeeze of lime in a blender and blending until relatively smooth, scraping down the sides if necessary."
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "grill the chicken and/ or portobellos, searing both sides well ( using a metal spatula to flip) then turn the heat down or move to a cooler side of the grill to allow the chicken to cook through. Portobellos will cook faster, so plate and cover with foil to keep warm."
+          "text": "Grill the chicken and/or portobellos, searing both sides well (using a metal spatula to flip) then turn the heat down or move to a cooler side of the grill to allow the chicken to cook through. Portobellos will cook faster, so plate and cover with foil to keep warm."
         },
         {
           "n": 11,
@@ -7487,7 +7487,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 14,
-          "item": "(tbsp) Cooking Oil",
+          "item": "Cooking Oil",
           "note": ""
         },
         {
@@ -7495,7 +7495,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 14,
-          "item": "(tbsp) Butter",
+          "item": "Butter",
           "note": ""
         }
       ],
@@ -7508,45 +7508,45 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 2 Scallions. Grab 1 tsp Sriracha. Grab 4 tbsp Hoisin Sauce. Grab 1 Ginger. Grab 1 tbsp (tbsp) Cooking Oil (14 g)."
+          "text": "Grab 2 Scallions. Grab 1 tsp Sriracha. Grab 4 tbsp Hoisin Sauce. Grab 1 Ginger. Grab 1 tbsp Cooking Oil (14 g)."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1 tbsp (tbsp) Butter (14 g)."
+          "text": "Grab 1 tbsp Butter (14 g)."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "• Adjust rack to top position and preheat oven to 425 degrees. Wash and dry produce. • In a small pot, combine rice, ¾ cup water (1½ cups for 4 servings), and a big pinch of salt. Bring to a boil, then cover and reduce to a low simmer. Cook until rice is tender, 15-18 minutes. • Keep covered off heat until ready to serve.",
+          "text": "Adjust rack to top position and preheat oven to 425°F. Wash and dry produce. In a small pot, combine rice, ¾ cup water (1½ cups for 4 servings), and a big pinch of salt. Bring to a boil, then cover and reduce to a low simmer. Cook until rice is tender, 15-18 minutes. Keep covered off heat until ready to serve.",
           "timer_minutes": 15
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "• While rice cooks, trim green beans if necessary. • Toss green beans on a baking sheet with a drizzle of oil, salt, and pepper. • Roast on top rack until golden brown and tender, 12-15 minutes."
+          "text": "While rice cooks, trim green beans if necessary. Toss green beans on a baking sheet with a drizzle of oil, salt, and pepper. Roast on top rack until golden brown and tender, 12-15 minutes."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "• Meanwhile, trim and thinly slice scallions, separating whites from greens. Peel and mince ginger. • In a small bowl, combine hoisin, honey, 2 TBSP water (3 TBSP for 4 servings), and Sriracha to taste."
+          "text": "Meanwhile, trim and thinly slice scallions, separating whites from greens. Peel and mince ginger. In a small bowl, combine hoisin, honey, 2 TBSP water (3 TBSP for 4 servings), and Sriracha to taste."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "• Pat chicken* dry with paper towels and season with salt and pepper. • Heat a large drizzle of oil in a large pan over medium-high heat. Add chicken and cook, stirring occasionally, until browned, 3-5 minutes (it’ll finish cooking in the next step).",
+          "text": "Pat chicken* dry with paper towels and season with salt and pepper. Heat a large drizzle of oil in a large pan over medium-high heat. Add chicken and cook, stirring occasionally, until browned, 3-5 minutes (it’ll finish cooking in the next step).",
           "timer_minutes": 3
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "• Once chicken is browned, add scallion whites and ginger to pan. Cook until fragrant, 1 minute. • Pour in sauce; cook until sauce has thickened and chicken is coated and cooked through, 2-3 minutes more. Turn off heat.",
+          "text": "Once chicken is browned, add scallion whites and ginger to pan. Cook until fragrant, 1 minute. Pour in sauce; cook until sauce has thickened and chicken is coated and cooked through, 2-3 minutes more. Turn off heat.",
           "timer_minutes": 2
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "• Fluff rice with a fork and stir in 1 TBSP butter (2 TBSP for 4 servings) until melted; season with salt and pepper. • Divide rice, green beans, and chicken between plates. Garnish with scallion greens and sesame seeds. Serve."
+          "text": "Fluff rice with a fork and stir in 1 TBSP butter (2 TBSP for 4 servings) until melted; season with salt and pepper. Divide rice, green beans, and chicken between plates. Garnish with scallion greens and sesame seeds. Serve."
         }
       ],
       "calories_per_serving": 630,
@@ -7693,7 +7693,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Preheat oven to 400 degrees. Place the potatoes in a pot of water with a large pinch of salt. Cut any larger potatoes in half so they all cook evenly. Bring to a boil, reduce to a simmer, and cook for 15-20 minutes, until easily pierced with a knife. We'll be adding the carrots to the pot later, so keep an eye on the time!",
+          "text": "Preheat oven to 400°F. Place the potatoes in a pot of water with a large pinch of salt. Cut any larger potatoes in half so they all cook evenly. Bring to a boil, reduce to a simmer, and cook for 15-20 minutes, until easily pierced with a knife. We'll be adding the carrots to the pot later, so keep an eye on the time!",
           "timer_minutes": 15
         },
         {
@@ -7869,34 +7869,34 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "• In a small pot, combine rice, 1¼ cups water (2¼ cups for 4 servings), and a pinch of salt. Bring to a boil, then cover and reduce to a low simmer. Cook until rice is tender, 15-18 minutes. • Keep covered off heat until ready to serve.",
+          "text": "In a small pot, combine rice, 1¼ cups water (2¼ cups for 4 servings), and a pinch of salt. Bring to a boil, then cover and reduce to a low simmer. Cook until rice is tender, 15-18 minutes. Keep covered off heat until ready to serve.",
           "timer_minutes": 15
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "• Meanwhile, wash and dry produce. • Trim green beans if necessary; cut crosswise into 2-inch-long pieces. Quarter lime. Pick cilantro leaves from stems; roughly chop leaves."
+          "text": "Meanwhile, wash and dry produce. Trim green beans if necessary; cut crosswise into 2-inch-long pieces. Quarter lime. Pick cilantro leaves from stems; roughly chop leaves."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "• Heat a drizzle of oil in a large pan over medium-high heat. Add beef*; season with salt and pepper. Using a spatula, press into an even layer. Cook, undisturbed, until browned on bottom, 3-4 minutes. • Break up meat into pieces and continue cooking until beef is cooked through, 2-4 minutes more. TIP: If there’s excess grease in your pan, carefully pour it out.",
+          "text": "Heat a drizzle of oil in a large pan over medium-high heat. Add beef*; season with salt and pepper. Using a spatula, press into an even layer. Cook, undisturbed, until browned on bottom, 3-4 minutes. Break up meat into pieces and continue cooking until beef is cooked through, 2-4 minutes more. TIP: If there’s excess grease in your pan, carefully pour it out.",
           "timer_minutes": 3
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "• While beef cooks, in a medium microwave-safe bowl, add green beans and a splash of water; cover with plastic wrap. Microwave until tender, 1-2 minutes. TIP: No microwave? No problem! Steam beans in a small pot with a splash of water until just tender, 5-7 minutes. • Carefully drain any excess water."
+          "text": "While beef cooks, in a medium microwave-safe bowl, add green beans and a splash of water; cover with plastic wrap. Microwave until tender, 1-2 minutes. TIP: No microwave? No problem! Steam beans in a small pot with a splash of water until just tender, 5-7 minutes. Carefully drain any excess water."
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "• To pan with beef, stir in cooked green beans, chili sauce, 2½ TBSP sweet soy glaze (be sure to measure), ½ tsp sugar, and 1 TBSP butter. (For 4 servings, use 5 TBSP sweet soy glaze, 1 tsp sugar, and 2 TBSP butter.) Cook, stirring, until beef mixture is thoroughly coated, 1-2 minutes. • Remove from heat and stir in a squeeze of lime juice to taste."
+          "text": "To pan with beef, stir in cooked green beans, chili sauce, 2½ TBSP sweet soy glaze (be sure to measure), ½ tsp sugar, and 1 TBSP butter. (For 4 servings, use 5 TBSP sweet soy glaze, 1 tsp sugar, and 2 TBSP butter.) Cook, stirring, until beef mixture is thoroughly coated, 1-2 minutes. Remove from heat and stir in a squeeze of lime juice to taste."
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "• Fluff rice with a fork; stir in 1 TBSP butter (2 TBSP for 4 servings). Season with salt and pepper. • Divide rice between bowls and top with beef mixture. Sprinkle with crispy fried onions and chopped cilantro. Serve with any remaining lime wedges on the side."
+          "text": "Fluff rice with a fork; stir in 1 TBSP butter (2 TBSP for 4 servings). Season with salt and pepper. Divide rice between bowls and top with beef mixture. Sprinkle with crispy fried onions and chopped cilantro. Serve with any remaining lime wedges on the side."
         }
       ],
       "calories_per_serving": 910,
@@ -8014,7 +8014,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 12,
-          "item": "(tbsp) Sugar",
+          "item": "Sugar",
           "note": ""
         },
         {
@@ -8022,7 +8022,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 14,
-          "item": "(tbsp) Cooking Oil",
+          "item": "Cooking Oil",
           "note": ""
         }
       ],
@@ -8040,40 +8040,40 @@
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1/2 oz Gochujang Sauce (14 g). Grab 1 tbsp (tbsp) Sugar (12 g). Grab 1 tbsp (tbsp) Cooking Oil (14 g)."
+          "text": "Grab 1/2 oz Gochujang Sauce (14 g). Grab 1 tbsp Sugar (12 g). Grab 1 tbsp Cooking Oil (14 g)."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "• In a small pot, combine rice, 1¼ cups water (2½ cups for 4 servings), and a big pinch of salt. Bring to a boil, then cover and reduce to a low simmer. Cook until rice is tender, 15-18 minutes. • Keep covered off heat until ready to serve.",
+          "text": "In a small pot, combine rice, 1¼ cups water (2½ cups for 4 servings), and a big pinch of salt. Bring to a boil, then cover and reduce to a low simmer. Cook until rice is tender, 15-18 minutes. Keep covered off heat until ready to serve.",
           "timer_minutes": 15
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "• Meanwhile, wash and dry produce. • Trim and thinly slice scallions, separating whites from greens. Trim and peel carrots. Using a peeler, shave carrots lengthwise into ribbons, rotating as you go, until you get to the core; discard core. Trim and halve zucchini lengthwise; thinly slice crosswise into half-moons. Peel and mince ginger and garlic."
+          "text": "Meanwhile, wash and dry produce. Trim and thinly slice scallions, separating whites from greens. Trim and peel carrots. Using a peeler, shave carrots lengthwise into ribbons, rotating as you go, until you get to the core; discard core. Trim and halve zucchini lengthwise; thinly slice crosswise into half-moons. Peel and mince ginger and garlic."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "• In a small bowl, combine scallion whites, vinegar, and a pinch of salt. Set aside to pickle, stirring occasionally, until ready to serve. • In a separate small bowl, combine sesame oil, gochujang, half the soy sauce (you’ll use the rest later), and 1 TBSP sugar (2 TBSP for 4 servings). Stir until sugar has dissolved."
+          "text": "In a small bowl, combine scallion whites, vinegar, and a pinch of salt. Set aside to pickle, stirring occasionally, until ready to serve. In a separate small bowl, combine sesame oil, gochujang, half the soy sauce (you’ll use the rest later), and 1 TBSP sugar (2 TBSP for 4 servings). Stir until sugar has dissolved."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "• Heat a drizzle of oil in a large, preferably nonstick, pan over medium-high heat. Add carrots; season with salt and pepper. Cook, stirring, until slightly softened, 3-4 minutes. Remove from pan and set aside. • Add another drizzle of oil to pan. Add zucchini; season with salt and pepper. Cook until browned and tender, 3-5 minutes per side. Remove from pan and set aside with carrots.",
+          "text": "Heat a drizzle of oil in a large, preferably nonstick, pan over medium-high heat. Add carrots; season with salt and pepper. Cook, stirring, until slightly softened, 3-4 minutes. Remove from pan and set aside. Add another drizzle of oil to pan. Add zucchini; season with salt and pepper. Cook until browned and tender, 3-5 minutes per side. Remove from pan and set aside with carrots.",
           "timer_minutes": 3
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "• Heat a drizzle of oil in same pan over medium-high heat. Add pork, ginger, and garlic. Cook, breaking up meat into pieces, until pork is browned and cooked through, 4-6 minutes. • Add remaining soy sauce and cook, stirring, until liquid has mostly evaporated, 1-2 minutes. Season with salt and pepper. **Cook through this step as instructed, swapping in turkey or beef for pork.**",
+          "text": "Heat a drizzle of oil in same pan over medium-high heat. Add the ground turkey, ginger, and garlic. Cook, breaking up meat into pieces, until the turkey is browned and cooked through, 4-6 minutes. Add remaining soy sauce and cook, stirring, until liquid has mostly evaporated, 1-2 minutes. Season with salt and pepper.",
           "timer_minutes": 4
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "• Fluff rice with a fork and season with salt and pepper; divide between bowls. • Arrange pork and veggies over rice. Top with pickled scallion whites (and pickling liquid). Drizzle with sauce. Sprinkle with scallion greens and serve. ***Ground Turkey is fully cooked when internal temperature reaches 165°.***"
+          "text": "Fluff rice with a fork and season with salt and pepper; divide between bowls. Arrange the turkey and veggies over rice. Top with pickled scallion whites (and pickling liquid). Drizzle with sauce. Sprinkle with scallion greens and serve. The turkey is fully cooked when it reaches 165°F inside."
         }
       ],
       "calories_per_serving": 750,
@@ -8160,7 +8160,7 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "Preheat oven to 350 degrees and spray a 9x13 casserole dish with cooking spray."
+          "text": "Preheat oven to 350°F and spray a 9x13 casserole dish with cooking spray."
         },
         {
           "n": 4,
@@ -8195,7 +8195,7 @@
         {
           "n": 10,
           "section": "Cook",
-          "text": "Bake at 350 degrees for 30-35 minutes until the eggs are set."
+          "text": "Bake at 350°F for 30-35 minutes until the eggs are set."
         }
       ],
       "calories_per_serving": 381,
@@ -12659,7 +12659,7 @@
         {
           "n": 11,
           "section": "Pickle",
-          "text": "Whisk 3 tbsp vinegar, 1 1/2 tbsp water, 1 tsp kosher salt (about 3 g), and 1 tsp sugar until mostly dissolved. Julien or very thinly slice 2 carrots and add them to the pickle liquid. Leave them in until serving."
+          "text": "Whisk 3 tbsp vinegar, 1 1/2 tbsp water, 1 tsp kosher salt (about 3 g), and 1 tsp sugar until mostly dissolved. Julienne or very thinly slice 2 carrots and add them to the pickle liquid. Leave them in until serving."
         },
         {
           "n": 12,
@@ -19834,7 +19834,7 @@
           "qty": 0.5,
           "unit": "cup",
           "grams": 42,
-          "item": "dessicated coconut",
+          "item": "desiccated coconut",
           "note": ""
         },
         {
@@ -20002,7 +20002,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 2.2 lb (1000 g) chicken, cut into medium pieces (1 kg in source). Grab 15 almonds. Grab 15 cashews. Grab 1/2 cup (42 g) dessicated coconut. Grab 8.8 oz (250 g) yoghurt (250 g in source)."
+          "text": "Grab 2.2 lb (1000 g) chicken, cut into medium pieces (1 kg in source). Grab 15 almonds. Grab 15 cashews. Grab 1/2 cup (42 g) desiccated coconut. Grab 8.8 oz (250 g) yoghurt (250 g in source)."
         },
         {
           "n": 2,
@@ -20027,40 +20027,40 @@
         {
           "n": 6,
           "section": "Cook",
-          "text": "grind almonds, cashews, and coconut powder with a little water or yoghurt into a smooth paste."
+          "text": "Grind almonds, cashews, and coconut powder with a little water or yoghurt into a smooth paste."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "add the paste to the chicken along with ALL the listed ingredients."
+          "text": "Add the paste to the chicken along with ALL the listed ingredients."
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "marinate for at least 2 hours or overnight.",
+          "text": "Marinate for at least 2 hours or overnight.",
           "timer_minutes": 120
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "heat oil in a pan and add the marinated chicken. cook on medium-high flame for 5–7 minutes, stirring frequently.",
+          "text": "Heat oil in a pan and add the marinated chicken. Cook on medium-high flame for 5–7 minutes, stirring frequently.",
           "timer_minutes": 6
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "cover and cook on low flame for about 30 minutes or until the chicken is tender and oil separates.",
+          "text": "Cover and cook on low flame for about 30 minutes or until the chicken is tender and oil separates.",
           "timer_minutes": 30
         },
         {
           "n": 11,
           "section": "Cook",
-          "text": "finish with heavy cream and garnish with chopped cilantro."
+          "text": "Finish with heavy cream and garnish with chopped cilantro."
         },
         {
           "n": 12,
           "section": "Cook",
-          "text": "serve hot with naan 🤍"
+          "text": "Serve hot with naan."
         }
       ],
       "calories_per_serving": 580,
@@ -20516,17 +20516,17 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "Mix everything together and add little less than 1/4 c warm water and make a soft dough. I made it in the @kitchenaidusa"
+          "text": "The source mixes everything together (flour, oil, salt, spices, chilies, cilantro, ginger, and the mashed potatoes) so the filling is in the dough, not stuffed later. Add a little less than 1/4 cup warm water and knead a soft dough."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Roll into round parathas and cook it with little ghee on both sides until light brown on both sides."
+          "text": "Roll into round parathas and cook with a little ghee on both sides until light brown."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Makes 12 medium size parathas."
+          "text": "This makes 12 medium parathas."
         }
       ],
       "calories_per_serving": 110,
@@ -20720,7 +20720,7 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "Mix the chicken and let it rest for 10-15 minutes.",
+          "text": "Mix the 14.1 oz (400 g) boneless chicken thigh with 2 tsp (10 g) ginger-garlic paste, 1/2 tsp (3 g) table salt, 1/2 tsp (1.2 g) pepper, 1 tsp (2.5 g) chili powder, 1/2 tsp (1.2 g) turmeric, and 1 tsp (5 g) lemon juice. Let it rest 10–15 minutes.",
           "timer_minutes": 12
         },
         {
@@ -20740,13 +20740,13 @@
         },
         {
           "n": 9,
-          "section": "Cook",
-          "text": "Mix well as set aside"
+          "section": "Onion mix",
+          "text": "In a bowl, mix the thinly sliced 1/2 onion (75 g), 1 chopped green chilli, and 3 tbsp (3 g) chopped coriander leaves. Set aside."
         },
         {
           "n": 10,
-          "section": "Cook",
-          "text": "Mix it and set aside"
+          "section": "Yogurt base",
+          "text": "In another bowl, mix 1 cup (227 g) Greek yogurt, 1 tsp (5.2 g) garlic paste, 1/2 tsp (3 g) table salt, and 1/2 tsp (2.2 g) sugar. Set aside."
         },
         {
           "n": 11,
@@ -20756,7 +20756,7 @@
         {
           "n": 12,
           "section": "Cook",
-          "text": "Pour the hot tadka into the curd mix it well"
+          "text": "Pour the hot tadka into the yogurt mixture and mix well."
         },
         {
           "n": 13,
@@ -20771,7 +20771,7 @@
         {
           "n": 15,
           "section": "Cook",
-          "text": "Enjoy with rotis or hot rice - I love it with rotis 🤤"
+          "text": "Serve with rotis or hot rice."
         }
       ],
       "calories_per_serving": 380,
@@ -20927,14 +20927,6 @@
         },
         {
           "section": "Ingredients",
-          "qty": 2.0,
-          "unit": "tbsp",
-          "grams": null,
-          "item": ")",
-          "note": ""
-        },
-        {
-          "section": "Ingredients",
           "qty": 0.5,
           "unit": "tsp",
           "grams": 3.5,
@@ -20993,7 +20985,7 @@
         {
           "n": 4,
           "section": "Mise en place",
-          "text": "Grab 8 1/2 oz (240 g) thick high-protein curd or Greek yogurt (1 cup + 2 tbsp) (240 g in source). Grab 2 tbsp ). Grab 1/2 tsp (3.5 g) honey (optional). Grab 1/2 tsp (1.2 g) chaat masala. Grab 2 tbsp (2 g) chopped coriander leaves."
+          "text": "Grab 8 1/2 oz (240 g) thick high-protein curd or Greek yogurt (1 cup + 2 tbsp) (240 g in source). Grab 1/2 tsp (3.5 g) honey (optional). Grab 1/2 tsp (1.2 g) chaat masala. Grab 2 tbsp (2 g) chopped coriander leaves."
         },
         {
           "n": 5,
@@ -21978,7 +21970,7 @@
         {
           "n": 8,
           "section": "Cook",
-          "text": "Cook the chicken."
+          "text": "Cook the coated chicken using the air-fryer or oven method below."
         },
         {
           "n": 9,
@@ -22468,14 +22460,6 @@
       "marinate_minutes": 60,
       "ingredients": [
         {
-          "section": "Ingredients",
-          "qty": 1.0,
-          "unit": "each",
-          "grams": null,
-          "item": "serving = ~150 g cooked chicken",
-          "note": ""
-        },
-        {
           "section": "For the Chicken Marinade",
           "qty": 1.1,
           "unit": "lb",
@@ -22576,7 +22560,7 @@
           "qty": 1.1,
           "unit": "oz",
           "grams": 30,
-          "item": "Grated cheese (mozzarella + cheddar mix",
+          "item": "Grated cheese (mozzarella + cheddar mix)",
           "note": "30 g in source"
         },
         {
@@ -22584,8 +22568,8 @@
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "(or 1 cheese slice)",
-          "note": "amount not given"
+          "item": "or 1 cheese slice, in place of the grated cheese",
+          "note": "amount already covered by the grated-cheese line; optional swap"
         },
         {
           "section": "For the Creamy Iffa Sauce",
@@ -22664,7 +22648,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 serving = ~150 g cooked chicken. Grab 1.1 lb (500 g) Boneless chicken thigh , cubed (500 g in source). Grab 5.3 oz (150 g) Thick curd / Greek yogurt (150 g in source). Grab 1 1/2 tbsp (23 g) Ginger garlic paste. Grab 1 1/2 tsp (7.8 g) Green chilli paste."
+          "text": "Grab 1.1 lb (500 g) Boneless chicken thigh , cubed (500 g in source). Grab 5.3 oz (150 g) Thick curd / Greek yogurt (150 g in source). Grab 1 1/2 tbsp (23 g) Ginger garlic paste. Grab 1 1/2 tsp (7.8 g) Green chilli paste."
         },
         {
           "n": 2,
@@ -22674,7 +22658,7 @@
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 3/4 tsp (1.9 g) Black pepper. Grab 1 1/2 tbsp (22 g) Lemon juice. Grab 3 (99 g) Boiled egg whites, egg whites. Grab 1.1 oz (30 g) Grated cheese (mozzarella + cheddar mix (30 g in source). Have (or 1 cheese slice) ready (amount not given)."
+          "text": "Grab 3/4 tsp (1.9 g) Black pepper. Grab 1 1/2 tbsp (22 g) Lemon juice. Grab 3 (99 g) Boiled egg whites, egg whites. Grab 1.1 oz (30 g) grated cheese (mozzarella and cheddar mix, 30 g in source). Have 1 cheese slice ready if you are using that instead of the grated cheese."
         },
         {
           "n": 4,
@@ -22705,62 +22689,57 @@
         {
           "n": 9,
           "section": "Cook",
-          "text": "Make the creamy Iffa sauce"
+          "text": "Make the creamy Iffa sauce: blend egg whites, cheese, garlic, skim milk, hot water, honey, and salt."
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "Blend egg whites, cheese, garlic, skim milk, hot water, honey, and salt."
+          "text": "Keep it thick but pourable. Set aside."
         },
         {
           "n": 11,
           "section": "Cook",
-          "text": "Keep it thick but pourable. Set aside."
+          "text": "Heat a pan with oil spray or 1 tbsp oil."
         },
         {
           "n": 12,
           "section": "Cook",
-          "text": "Heat a pan with oil spray or 1 tbsp oil."
+          "text": "Add chicken and cook on medium heat."
         },
         {
           "n": 13,
           "section": "Cook",
-          "text": "Add chicken and cook on medium heat."
+          "text": "Let water release, then cook till oil separates and you get malai tikka-style thick gravy."
         },
         {
           "n": 14,
           "section": "Cook",
-          "text": "Let water release, then cook till oil separates and you get malai tikka-style thick gravy."
+          "text": "Add sliced onions and slit green chillies. Mix well."
         },
         {
           "n": 15,
           "section": "Cook",
-          "text": "Add sliced onions and slit green chillies. Mix well."
+          "text": "Drizzle half the creamy sauce on top."
         },
         {
           "n": 16,
           "section": "Cook",
-          "text": "Drizzle half the creamy sauce on top."
+          "text": "Cover and cook 30 seconds on low flame."
         },
         {
           "n": 17,
           "section": "Cook",
-          "text": "Cover and cook 30 seconds on low flame."
+          "text": "Switch off heat and garnish with coriander."
         },
         {
           "n": 18,
           "section": "Cook",
-          "text": "Switch off heat and garnish with coriander."
+          "text": "Serve hot with roti or paratha."
         },
         {
           "n": 19,
           "section": "Cook",
-          "text": "Serve hot with roti or paratha."
-        },
-        {
-          "n": 20,
-          "section": "Cook",
-          "text": "Add extra sauce while serving or eating 🤍"
+          "text": "Add extra sauce while serving or eating"
         }
       ],
       "calories_per_serving": 350,
@@ -22833,7 +22812,7 @@
           "qty": 1.0,
           "unit": "tsp",
           "grams": null,
-          "item": "Peri-peri (optional",
+          "item": "Peri-peri (optional)",
           "note": ""
         },
         {
@@ -22905,7 +22884,7 @@
           "qty": 1.0,
           "unit": "tsp",
           "grams": 4.5,
-          "item": "Oil (optional",
+          "item": "Oil (optional)",
           "note": ""
         }
       ],
@@ -23388,7 +23367,7 @@
         {
           "n": 7,
           "section": "Cook",
-          "text": "Add in the softened butter and vanilla. Mix until smooth. Set aside"
+          "text": "Add in the softened butter and vanilla. Mix until smooth. Set aside."
         },
         {
           "n": 8,
@@ -23426,7 +23405,7 @@
         {
           "n": 14,
           "section": "Cook",
-          "text": "Drizzle heavy cream onto each roll and bake at 350 for 28-32 minutes. Frost while warm and enjoy! #lemonpoppyseed #lemondessert #eeeeeats #cinnamonrolls",
+          "text": "Drizzle heavy cream onto each roll and bake at 350°F for 28-32 minutes. Frost while warm.",
           "timer_minutes": 30
         }
       ],
@@ -23584,17 +23563,17 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 cup (244 g) Milk powder. Grab 1/2 cup (62 g) All purpose flour. Grab 1 tsp (4 g) Baking powder. Grab 1/4 tsp (1.2 g) Baking soda. Grab 1/4 tsp (0.6 g) Cardamom powder."
+          "text": "Grab 1 cup (244 g) milk powder. Grab 1/2 cup (62 g) all-purpose flour. Grab 1 tsp (4 g) baking powder. Grab 1/4 tsp (1.2 g) baking soda. Grab 1/4 tsp (0.6 g) cardamom powder."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1/4 cup (57 g) Ghee or melted butter. Grab 1/2 cup (100 g) Sugar. Grab 1/2 cup (122 g) Yogurt. Grab 1/4 cup (61 g) Milk adjust for pourable batter. Grab 1 tsp (4.9 g) Rose water."
+          "text": "Grab 1/4 cup (57 g) ghee or melted butter. Grab 1/2 cup (100 g) sugar. Grab 1/2 cup (122 g) yogurt. Grab 1/4 cup (61 g) milk, adjusting for a pourable batter. Grab 1 tsp (4.9 g) rose water."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1 cup (200 g) Sugar. Grab 1 cup (237 g) Water. Grab 1/4 tsp (0.6 g) Cardamom. Grab 1 tsp (4.9 g) Rose water. Have Few saffron strands optional ready (amount not given)."
+          "text": "For the sheera (syrup): grab 1 cup (200 g) sugar, 1 cup (237 g) water, 1/4 tsp (0.6 g) cardamom, and 1 tsp (4.9 g) rose water. Have a few saffron strands ready (optional; amount not given)."
         },
         {
           "n": 4,
@@ -23603,70 +23582,40 @@
         },
         {
           "n": 5,
-          "section": "Cook",
-          "text": "Make sheera first"
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "Boil sugar and water 5 to 6 minutes until slightly sticky",
+          "section": "Sheera",
+          "text": "Make the sheera first: boil the 1 cup (200 g) sugar and 1 cup (237 g) water for 5–6 minutes, until slightly sticky.",
           "timer_minutes": 6
         },
         {
+          "n": 6,
+          "section": "Sheera",
+          "text": "Stir in the 1/4 tsp cardamom, 1 tsp rose water, and saffron if using. Set aside."
+        },
+        {
           "n": 7,
-          "section": "Cook",
-          "text": "Add cardamom rose water and saffron"
+          "section": "Batter",
+          "text": "Preheat the oven to 170°C (338°F). Whisk the 1/2 cup (122 g) yogurt, 1/2 cup (100 g) sugar, and 1/4 cup (57 g) ghee or melted butter until smooth."
         },
         {
           "n": 8,
-          "section": "Cook",
-          "text": "Make cake batter"
+          "section": "Batter",
+          "text": "Add the 1 cup (244 g) milk powder, 1/2 cup (62 g) flour, 1 tsp baking powder, 1/4 tsp baking soda, and 1/4 tsp cardamom powder."
         },
         {
           "n": 9,
-          "section": "Cook",
-          "text": "Whisk yogurt sugar and ghee until smooth"
+          "section": "Batter",
+          "text": "Add the 1/4 cup (61 g) milk gradually to make a thick but pourable batter, like pancake batter. Stir in 1 tsp rose water."
         },
         {
           "n": 10,
-          "section": "Cook",
-          "text": "Add milk powder flour baking powder baking soda and cardamom"
-        },
-        {
-          "n": 11,
-          "section": "Cook",
-          "text": "Add milk gradually to make a thick but pourable batter like pancake batter"
-        },
-        {
-          "n": 12,
-          "section": "Cook",
-          "text": "Add rose water"
-        },
-        {
-          "n": 13,
-          "section": "Cook",
-          "text": "Preheat oven to 170°C"
-        },
-        {
-          "n": 14,
-          "section": "Cook",
-          "text": "Pour batter tap pan gently"
-        },
-        {
-          "n": 15,
-          "section": "Cook",
-          "text": "Bake 30 to 35 minutes until toothpick comes out clean",
+          "section": "Bake",
+          "text": "Pour the batter into the pan and tap the pan gently. Bake 30–35 minutes, until a toothpick comes out clean.",
           "timer_minutes": 32
         },
         {
-          "n": 16,
-          "section": "Cook",
-          "text": "Soak with sheera"
-        },
-        {
-          "n": 17,
-          "section": "Cook",
-          "text": "Let it absorb and rest at least 1 hour",
+          "n": 11,
+          "section": "Finish",
+          "text": "Soak the cake with the sheera. Let it absorb and rest at least 1 hour.",
           "timer_minutes": 60
         }
       ],
@@ -23699,7 +23648,7 @@
           "qty": 10.6,
           "unit": "oz",
           "grams": 300,
-          "item": "Paneer (1.5–2 cm cubes",
+          "item": "Paneer (1.5–2 cm cubes)",
           "note": "300 g in source"
         },
         {
@@ -23800,6 +23749,14 @@
         },
         {
           "section": "Crunch Coating",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "chilli flakes, for the crust",
+          "note": "amount not given; in the source method"
+        },
+        {
+          "section": "Crunch Coating",
           "qty": 0.333,
           "unit": "tsp",
           "grams": 2.0,
@@ -23861,13 +23818,21 @@
           "grams": null,
           "item": "table salt –",
           "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Finish",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "peri peri masala, for tossing",
+          "note": "amount not given; in the source method"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 10.6 oz (300 g) Paneer (1.5–2 cm cubes (300 g in source). Grab 2 tbsp Schezwan chutney. Grab 2 1/2 tsp (13 g) Garlic paste. Grab 1 tsp (5.2 g) Green chilli paste. Grab 1 tbsp (16 g) Tomato paste."
+          "text": "Grab 10.6 oz (300 g) paneer, cut into 1.5–2 cm cubes (300 g in source). Grab 2 tbsp Schezwan chutney. Grab 2 1/2 tsp (13 g) Garlic paste. Grab 1 tsp (5.2 g) Green chilli paste. Grab 1 tbsp (16 g) Tomato paste."
         },
         {
           "n": 2,
@@ -23904,7 +23869,7 @@
         {
           "n": 8,
           "section": "Cook",
-          "text": "Deep fry at 170–175°C for 2–3 minutes until dark golden and crisp, or air fry at 200°C for 10–12 minutes with a light oil spray.",
+          "text": "Deep fry at 170–175°C (338–347°F) for 2–3 minutes until dark golden and crisp, or air fry at 200°C (392°F) for 10–12 minutes with a light oil spray.",
           "timer_minutes": 2
         },
         {
@@ -23921,11 +23886,6 @@
           "n": 11,
           "section": "Cook",
           "text": "Serve the crispy paneer popcorn hot with the Schezwan dip."
-        },
-        {
-          "n": 12,
-          "section": "Cook",
-          "text": "Crunchy, spicy, slightly tangy — a proper bistro-style Indian bar snack."
         }
       ],
       "calories_per_serving": 550,
@@ -24397,45 +24357,29 @@
           "note": "amount not given; source did not name a salt type, so this book assumes table salt."
         },
         {
-          "section": "Ingredients",
-          "qty": 0,
-          "unit": "tsp",
-          "grams": null,
-          "item": "Optional",
-          "note": "amount not given"
-        },
-        {
-          "section": "Ingredients",
-          "qty": 0,
-          "unit": "tsp",
-          "grams": null,
-          "item": "Guinness Foreign Extra Stout",
-          "note": "amount not given"
-        },
-        {
           "section": "With Guinness (optional)",
-          "qty": 1.0,
+          "qty": 0.5,
           "unit": "cup",
-          "grams": 250,
-          "item": "Mix Irish moss drink with 120–150 ml cold Guinness.",
-          "note": "250 ml in source"
+          "grams": 135,
+          "item": "cold Guinness Foreign Extra Stout",
+          "note": "120–150 ml per 250 ml (1 cup) Irish moss drink, optional"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 0.9 oz (25 g) dried Irish moss (sea moss) (25 g in source). Grab 4 1/4 cup (1000 g) water (for soaking and boiling) (1 l in source). Grab 2 1/2 cup (618 g) whole milk (600 ml in source). Grab 7.1 oz (200 g) sweetened condensed milk (200 g in source). Grab 3/8 cup (30 g) rolled oats (30 g in source)."
+          "text": "Grab 0.9 oz (25 g) dried Irish moss (sea moss). Grab 4 1/4 cups (1000 g) water (for soaking and boiling; 1 L in source). Grab 2 1/2 cups (618 g) whole milk (600 ml in source). Grab 7.1 oz (200 g) sweetened condensed milk. Grab 3/8 cup (30 g) rolled oats."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1 1/2 tbsp (10 g) ground flaxseed (10 g in source). Grab 1 tsp (4.3 g) vanilla extract. Grab 1/4 tsp (0.6 g) freshly grated nutmeg. Have Small pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt). Have Optional ready (amount not given)."
+          "text": "Grab 1 1/2 tbsp (10 g) ground flaxseed. Grab 1 tsp (4.3 g) vanilla extract. Grab 1/4 tsp (0.6 g) freshly grated nutmeg. Have a small pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt)."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Have Guinness Foreign Extra Stout ready (amount not given). Grab 1 cup (250 g) Mix Irish moss drink with 120–150 ml cold Guinness. (250 ml in source)."
+          "text": "Optional: have cold Guinness Foreign Extra Stout ready (120–150 ml per 1 cup / 250 ml Irish moss drink)."
         },
         {
           "n": 4,
@@ -24471,8 +24415,8 @@
         },
         {
           "n": 10,
-          "section": "Cook",
-          "text": "Blend briefly or stir, then strain and skim if needed."
+          "section": "Optional",
+          "text": "For the Guinness version, mix 1 cup (250 ml) Irish moss drink with 120–150 ml cold Guinness. Blend briefly or stir, then strain and skim if needed."
         }
       ],
       "calories_per_serving": 570,
@@ -24518,7 +24462,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 15,
-          "item": "raspberry conserve (I bought the @marksandspencerfood one). Make sure it’s not too watery, you want a firm jam/conserve.",
+          "item": "raspberry conserve (I bought the one). Make sure it’s not too watery, you want a firm jam/conserve",
           "note": ""
         },
         {
@@ -24622,7 +24566,7 @@
           "qty": 8.5,
           "unit": "oz",
           "grams": 240,
-          "item": "white chocolate (save some for topping 🤍)",
+          "item": "white chocolate (save some for topping )",
           "note": "240 g in source"
         },
         {
@@ -24630,7 +24574,7 @@
           "qty": 4.2,
           "unit": "oz",
           "grams": 120,
-          "item": "raspberry conserve (for swirling 🍓)",
+          "item": "raspberry conserve (for swirling )",
           "note": "120 g in source"
         }
       ],
@@ -24638,7 +24582,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 3 slices sourdough, toasted. Grab 1 tbsp (14 g) salted butter. Grab 1 tbsp (15 g) raspberry conserve (I bought the @marksandspencerfood one). Make sure it’s not too watery, you want a firm jam/conserve.. Grab 3 1/2 tbsp (50 g) cold unsalted butter (50 g in source). Grab 3/8 cup (80 g) brown butter (80 g in source)."
+          "text": "Grab 3 slices sourdough, toasted. Grab 1 tbsp (14 g) salted butter. Grab 1 tbsp (15 g) raspberry conserve (I bought the one). Make sure it’s not too watery, you want a firm jam/conserve.. Grab 3 1/2 tbsp (50 g) cold unsalted butter (50 g in source). Grab 3/8 cup (80 g) brown butter (80 g in source)."
         },
         {
           "n": 2,
@@ -24653,12 +24597,12 @@
         {
           "n": 4,
           "section": "Mise en place",
-          "text": "Grab 8 1/2 oz (240 g) white chocolate (save some for topping 🤍) (240 g in source). Grab 4.2 oz (120 g) raspberry conserve (for swirling 🍓) (120 g in source)."
+          "text": "Grab 8 1/2 oz (240 g) white chocolate (save some for topping ) (240 g in source). Grab 4.2 oz (120 g) raspberry conserve (for swirling ) (120 g in source)."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Toast, butter & jam the bread → blitz into flakes 🍞"
+          "text": "Toast, butter & jam the bread → blitz into flakes"
         },
         {
           "n": 6,
@@ -24678,13 +24622,13 @@
         {
           "n": 9,
           "section": "Cook",
-          "text": "Bake at 190°C for 9–11 mins 🔥",
+          "text": "Bake at 190°C for 9–11 mins",
           "timer_minutes": 10
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "Top with extra white choc, cool slightly & enjoy 🤍"
+          "text": "Top with extra white choc, cool slightly & enjoy"
         }
       ],
       "calories_per_serving": 570,
@@ -25170,7 +25114,7 @@
           "qty": 1.0,
           "unit": "each",
           "grams": null,
-          "item": "can (8-10ct) cinnamon rolls, you can use homemade",
+          "item": "can (8–10 ct) cinnamon rolls (homemade works too)",
           "note": ""
         },
         {
@@ -25186,7 +25130,7 @@
           "qty": 1.0,
           "unit": "each",
           "grams": null,
-          "item": "can apple pie filling (homemade works too but I do not have time for that😂)",
+          "item": "can apple pie filling (homemade works too)",
           "note": ""
         },
         {
@@ -25226,7 +25170,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 can (8-10ct) cinnamon rolls, you can use homemade. Grab 1/4 cup (60 g) heavy cream. Grab 1 can apple pie filling (homemade works too but I do not have time for that😂). Grab 4 tbsp (57 g) melted butter. Grab 1/2 cup (62 g) flour."
+          "text": "Grab 1 can (8–10 ct) cinnamon rolls (homemade works too). Grab 1/4 cup (60 g) heavy cream. Grab 1 can apple pie filling (homemade works too). Grab 4 tbsp (57 g) melted butter. Grab 1/2 cup (62 g) flour."
         },
         {
           "n": 2,
@@ -25236,28 +25180,33 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "🍏Cut cinnamon rolls into small pieces"
+          "text": "Cut the cinnamon rolls into small pieces."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "🍏Pour heavy cream into pie dish and add cinnamon rolls on top"
+          "text": "Pour the 1/4 cup (60 g) heavy cream into a pie dish and add the cinnamon-roll pieces on top."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "🍏In a separate bowl mix melted butter, flour, brown sugar together until it’s dry and crumbly. Add to top of apples."
+          "text": "Spoon the can of apple pie filling over the cinnamon rolls."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "🍏Bake at 350 degrees for 25-30 minutes. Keep an eye on it at the last 5 minutes so the top doesn’t burn.",
-          "timer_minutes": 28
+          "text": "In a separate bowl, mix the 4 tbsp (57 g) melted butter, 1/2 cup (62 g) flour, and 1/2 cup (106 g) brown sugar until dry and crumbly. Sprinkle this over the apples."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "🍏Add icing from cinnamon rolls can or make homemade with powdered sugar, vanilla and milk."
+          "text": "Bake at 350°F for 25–30 minutes. Watch it in the last 5 minutes so the top doesn't burn.",
+          "timer_minutes": 28
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Add the icing from the cinnamon-roll can, or a homemade icing of powdered sugar, vanilla, and milk (amounts for homemade icing were not given)."
         }
       ],
       "calories_per_serving": 620,
@@ -25401,7 +25350,7 @@
           "qty": 5.0,
           "unit": "tbsp",
           "grams": null,
-          "item": "Kikkoman Hon Tsuyu soup and sauce base @kikkomanusa",
+          "item": "Kikkoman Hon Tsuyu soup and sauce base",
           "note": ""
         },
         {
@@ -25457,7 +25406,7 @@
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "(hot pot shabu beef rolls work well too)",
+          "item": "thinly sliced beef (hot pot shabu beef rolls work well too)",
           "note": "amount not given"
         },
         {
@@ -25475,6 +25424,14 @@
           "grams": 8.0,
           "item": "soy sauce",
           "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "sesame oil, for drizzling",
+          "note": "amount not given; mentioned in the method"
         }
       ],
       "steps": [
@@ -25486,12 +25443,12 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 5 tbsp Kikkoman Hon Tsuyu soup and sauce base @kikkomanusa. Grab 1 tsp (4.5 g) neutral cooking oil. Grab 3 (150 g) large eggs. Grab 1/4 tsp (1 g) sugar (optional). Grab 1/4 tsp (1.5 g) table salt (optional) (source did not name a salt type, so this book assumes table salt)."
+          "text": "Grab 5 tbsp Kikkoman Hon Tsuyu soup and sauce base. Grab 1 tsp (4.5 g) neutral cooking oil. Grab 3 (150 g) large eggs. Grab 1/4 tsp (1 g) sugar (optional). Grab 1/4 tsp (1.5 g) table salt (optional) (source did not name a salt type, so this book assumes table salt)."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1 lb (454 g) flat-leaf spinach, chopped fine. Grab 8 oz (227 g) thinly sliced beef brisket, pat-dried, cut into rough 2‑inch pieces. Have (hot pot shabu beef rolls work well too) ready (amount not given). Grab 1 1/2 tsp (6.2 g) sugar. Grab 1 1/2 tsp (8 g) soy sauce."
+          "text": "Grab 1 lb (454 g) flat-leaf spinach, chopped fine. Grab 8 oz (227 g) thinly sliced beef brisket, pat-dried, cut into rough 2‑inch pieces. Grab 1 1/2 tsp (6.2 g) sugar. Grab 1 1/2 tsp (8 g) soy sauce."
         },
         {
           "n": 4,
@@ -25814,7 +25771,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Preheat oven to 375˚F. Grease and line a loaf pan with parchment paper."
+          "text": "Preheat the oven to 375°F˚F. Grease and line a loaf pan with parchment paper."
         },
         {
           "n": 5,
@@ -26140,10 +26097,18 @@
       "ingredients": [
         {
           "section": "Ingredients",
-          "qty": 0.5,
+          "qty": 13.2,
+          "unit": "oz",
+          "grams": 375,
+          "item": "lauki (bottle gourd), seeds removed",
+          "note": "350–400 g, one medium, in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
           "unit": "cup",
-          "grams": 62,
-          "item": "Rice Flour",
+          "grams": 186,
+          "item": "rice flour",
           "note": ""
         },
         {
@@ -26219,51 +26184,64 @@
           "note": ""
         },
         {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "coriander leaves",
+          "note": "amount not given"
+        },
+        {
           "section": "Salt",
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "salt",
-          "note": "none listed in the source; season to taste with table salt if needed"
+          "item": "table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1/2 cup (62 g) Rice Flour. Grab 1/2 cup (84 g) Semolina. Grab 1 cup (237 g) Water. Grab 4 cup (948 g) Water. Grab 4 tbsp Chopped Carrot."
+          "text": "Grab 13.2 oz (375 g) lauki (bottle gourd), seeds removed (350–400 g, one medium, in source). Grab 1 cup (237 g) water (for grinding). Grab 1 1/2 cups (186 g) rice flour. Grab 1/2 cup (84 g) semolina. Grab 1 cup (237 g) water (for the first mix)."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 4 tbsp (40 g) Chopped Onion. Grab 1 tsp (2.5 g) Cumin Seeds. Grab 1 tsp (3.1 g) Chopped Ginger. Grab 12 1/2 Curry Leaves Chopped (10-15 in source). Grab 2 (10 g) Green Chilly Chopped."
+          "text": "Grab 4 cups (948 g) water (added after the batter rests). Grab 4 tbsp chopped carrot. Grab 4 tbsp (40 g) chopped onion. Grab 1 tsp (2.5 g) cumin seeds. Grab 1 tsp (3.1 g) chopped ginger."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 10–15 curry leaves, chopped. Grab 2 (10 g) green chillies, chopped. Have coriander leaves ready (amount not given). Have table salt ready (to taste; source did not name a salt type, so this book assumes table salt). Have ghee ready for the tawa (amount not given)."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Mix well, Cover and let it rest for 10 minutes.",
-          "timer_minutes": 10
+          "text": "Grind the 13.2 oz (375 g) seeded lauki with 1 cup (237 g) water."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Mix well & pour it on a hot tawa as shown in the video. Apply some ghee on top"
+          "text": "Stir in the 1 1/2 cups (186 g) rice flour, 1/2 cup (84 g) semolina, and 1 cup (237 g) water. Mix well, cover, and rest 10 minutes.",
+          "timer_minutes": 10
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Enjoy this with some coconut chutney and tamatar ka achaar! If you want the recipe for these do let me know in the comments below ❤️"
+          "text": "Stir in the 4 cups (948 g) water, 4 tbsp chopped carrot, 4 tbsp (40 g) chopped onion, 1 tsp cumin seeds, 1 tsp chopped ginger, curry leaves, green chillies, coriander leaves, and salt."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Pour the batter onto a hot tawa and apply a little ghee on top. Cook until the dosa is done. Serve with coconut chutney and tamatar ka achaar if you like."
         }
       ],
-      "calories_per_serving": 555,
-      "protein_g_per_serving": 18,
+      "calories_per_serving": 1020,
+      "protein_g_per_serving": 26,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Chopped Carrot. Servings are not stated in the post; 1 is this book's estimate. Salt: none listed in the source.",
+      "notes": "Macros are estimated from USDA-ish values; Servings are not stated in the post; 1 is this book's estimate. Salt: none listed in the source. Macros were recomputed as estimated after restoring 350–400 g lauki and correcting rice flour from 1/2 cup to 1 1/2 cups (source). Servings are still this book's estimate of 1 for the whole batch.",
       "source": "Instagram reel by @cookingwithbenazir",
       "image": "images/lauki-rava-dosa.jpg",
       "url": "https://www.instagram.com/reel/DJYhDw6NdJn/"
@@ -26346,29 +26324,114 @@
           "grams": null,
           "item": "salt",
           "note": "none listed in the source; season to taste with table salt if needed"
+        },
+        {
+          "section": "Masala",
+          "qty": 8.8,
+          "unit": "oz",
+          "grams": 250,
+          "item": "shallots",
+          "note": "250 g in source"
+        },
+        {
+          "section": "Masala",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "Kashmiri chilli powder",
+          "note": "for the masala; in addition to the marinade amount"
+        },
+        {
+          "section": "Masala",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 0.6,
+          "item": "turmeric powder",
+          "note": "for the masala; in addition to the marinade amount"
+        },
+        {
+          "section": "Masala",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "coriander powder",
+          "note": ""
+        },
+        {
+          "section": "Masala",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "curry leaves",
+          "note": "amount not given"
+        },
+        {
+          "section": "Masala",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "garam masala",
+          "note": ""
+        },
+        {
+          "section": "Masala",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "sugar",
+          "note": "a pinch in source"
+        },
+        {
+          "section": "Masala",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "coconut chips",
+          "note": ""
+        },
+        {
+          "section": "Masala",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Masala",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "leftover coconut oil from frying the prawns",
+          "note": "amount not given"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1.1 lb (500 g) Prawns (500 g in source). Grab 2 tbsp (15 g) Kashmiri Chilli Powder. Grab 1 tsp (2.5 g) Crushed Pepper. Grab 1 tsp (5.2 g) ginger garlic paste heaped. Grab 1 tsp (2.5 g) fennel powder."
+          "text": "Grab 1.1 lb (500 g) prawns (500 g in source). Grab 2 tbsp (15 g) Kashmiri chilli powder. Grab 1 tsp (2.5 g) crushed pepper. Grab 1 heaping tsp (5.2 g) ginger garlic paste. Grab 1 tsp (2.5 g) fennel powder."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1/4 tsp (0.6 g) Turmeric Powder. Grab 1 tsp (5 g) Lime Juice / Vinegar. Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 1/4 tsp (0.6 g) turmeric powder. Grab 1 tsp (5 g) lime juice or vinegar. Have table salt ready (none listed in the marinade; season to taste with table salt if needed)."
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "📕Coat the prawns with above 👆 masalas and keep it for 20 minutes and fry it in coconut oil.",
-          "timer_minutes": 20
+          "section": "Mise en place",
+          "text": "For the masala, grab 8.8 oz (250 g) shallots, 1 tbsp Kashmiri chilli powder, 1/4 tsp turmeric, 1 tsp coriander powder, curry leaves (amount not given), 1/2 tsp garam masala, a pinch of sugar, 2 tbsp coconut chips, and table salt to taste. Have the leftover coconut oil from frying the prawns ready."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "📕For more sour taste and lime juice-1 tsp finally."
+          "text": "Coat the 1.1 lb (500 g) prawns with the marinade masalas (2 tbsp Kashmiri chilli powder, 1 tsp crushed pepper, 1 heaping tsp ginger-garlic paste, 1 tsp fennel powder, 1/4 tsp turmeric, 1 tsp lime juice or vinegar, and salt). Rest 20 minutes, then fry in coconut oil.",
+          "timer_minutes": 20
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "The source lists the masala ingredients above and says to use the coconut oil left after frying the prawns, then finish with 1 tsp lime juice for more sourness, but it does not spell out the masala cooking steps."
         }
       ],
       "calories_per_serving": 165,
@@ -26704,7 +26767,7 @@
         {
           "n": 8,
           "section": "Cook",
-          "text": "Divide dough into 6 balls. Flatten each on a floured surface, add 1 tbsp filling and some mozzarella, then pinch edges to seal."
+          "text": "Divide dough into 6 balls. Flatten each on a floured surface, add 1 tbsp filling, then pinch edges to seal."
         },
         {
           "n": 9,
@@ -26720,7 +26783,7 @@
         {
           "n": 11,
           "section": "Cook",
-          "text": "Optional: Brush with garlic butter (melted butter, garlic, and coriander) before serving……….#naan #ramadanrecipes2025 #ramadanrecipes #recipes #chickentikka #flatbread #highprotein #easyrecipe"
+          "text": "Optional: Brush with garlic butter (melted butter, garlic, and coriander) before serving. (Amounts for the optional garlic butter were not given.)"
         }
       ],
       "calories_per_serving": 290,
@@ -26916,6 +26979,14 @@
           "note": ""
         },
         {
+          "section": "TZATZIKI",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "lemon zest",
+          "note": "amount not given"
+        },
+        {
           "section": "Ingredients",
           "qty": 1.0,
           "unit": "each",
@@ -27002,79 +27073,131 @@
           "grams": null,
           "item": "salt",
           "note": "none listed in the source; season to taste with table salt if needed"
+        },
+        {
+          "section": "COOKING MEATBALLS",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "avocado oil, for searing",
+          "note": "amount not given"
+        },
+        {
+          "section": "TZATZIKI",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "lemon, juiced",
+          "note": ""
+        },
+        {
+          "section": "TZATZIKI",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "olive oil",
+          "note": ""
+        },
+        {
+          "section": "TZATZIKI",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "fresh dill, table salt, and pepper",
+          "note": "amounts not given"
+        },
+        {
+          "section": "TZATZIKI",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "cucumber (optional)",
+          "note": "the creator forgot it; add if you have it"
+        },
+        {
+          "section": "TURKEY MEATBALLS",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "garlic powder, onion powder, Peruvian seasoning, red pepper flakes, cayenne, table salt, pepper, and parsley",
+          "note": "amounts not given; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "PITA",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "garlic powder, table salt, and parsley for topping",
+          "note": "amounts not given"
+        },
+        {
+          "section": "ADDED TOPPINGS",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "grape tomatoes, chopped zucchini, and chopped red onions",
+          "note": "amounts not given"
+        },
+        {
+          "section": "ADDED TOPPINGS",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "lemon, for squeezing",
+          "note": "amount not given"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 lb (454 g) Ground Turkey. Grab 1/3 cup (53 g) Red Onion. Grab 1/4 cup (27 g) Seasoned Breadcrumbs. Grab 1/3 cup (75 g) Cottage Cheese. Grab 4 (16 g) Garlic."
+          "text": "For the meatballs, grab 1 lb (454 g) ground turkey, 1/3 cup (53 g) red onion, 1/4 cup (27 g) seasoned breadcrumbs, 1/3 cup (75 g) cottage cheese, 4 cloves (16 g) garlic, and 1 egg. Have garlic powder, onion powder, Peruvian seasoning, red pepper flakes, cayenne, table salt, pepper, parsley, and avocado oil ready (amounts not given)."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1 (50 g) Egg. Grab 1/2 cup (114 g) Greek Yogurt. Grab 3 (12 g) Garlic. Grab 1/2 (75 g) Red Onion. Grab 1/2 cup (120 g) White Wine Vinegar."
+          "text": "For the tzatziki, grab 1/2 cup (114 g) Greek yogurt, 3 cloves (12 g) garlic, 1 tbsp (14 g) olive oil, and the zest and juice of 1/2 lemon. Have fresh dill, table salt, pepper, and optional cucumber ready (amounts not given)."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1/4 cup (60 g) Red Wine Vinegar. Grab 1 tbsp (12 g) Sugar. Grab 1 cup (125 g) Bread Flour (please add more if dough is too sticky should be smooth) + As needed for surface. Grab 1 cup (227 g) Plain Non-Fat Greek Yogurt. Grab 3 tsp (12 g) baking powder."
+          "text": "For the pickled onions, grab 1/2 (75 g) red onion, 1/2 cup (120 g) white wine vinegar, 1/4 cup (60 g) red wine vinegar, and 1 tbsp (12 g) sugar."
         },
         {
           "n": 4,
           "section": "Mise en place",
-          "text": "Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "For the pita, grab 1 cup (125 g) bread flour (add more if the dough is too sticky; it should be smooth), plus extra for the surface, 1 cup (227 g) plain non-fat Greek yogurt, and 3 tsp (12 g) baking powder. Have garlic powder, table salt, and parsley ready. Have grape tomatoes, chopped zucchini, chopped red onion, and lemon ready for serving."
         },
         {
           "n": 5,
-          "section": "Cook",
-          "text": "Preheat Oven to 350"
+          "section": "Meatballs",
+          "text": "Mix the 1 lb (454 g) ground turkey with the 1/3 cup (53 g) red onion, 1/4 cup (27 g) breadcrumbs, 1/3 cup (75 g) cottage cheese, 4 garlic cloves, 1 egg, and the meatball seasonings. Shape into meatballs."
         },
         {
           "n": 6,
-          "section": "Cook",
-          "text": "Sear Meatballs on all sides with avocado oil"
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "Place meatballs into sheet pan into oven and cook until it’s reached internal temperature of 165 degrees (Turkey meatballs typically bake at 375°F–425°F for 15–20 minutes)",
+          "section": "Meatballs",
+          "text": "Preheat the oven to 350°F. Sear the meatballs on all sides in avocado oil, then transfer to a sheet pan and bake until they reach 165°F inside (typically 15–20 minutes at 375°F–425°F if you skip the sear).",
           "timer_minutes": 18
         },
         {
+          "n": 7,
+          "section": "Tzatziki",
+          "text": "Mix the 1/2 cup (114 g) Greek yogurt, 3 garlic cloves, lemon zest, juice of 1/2 lemon, 1 tbsp (14 g) olive oil, dill, salt, and pepper. Add cucumber if you have it."
+        },
+        {
           "n": 8,
-          "section": "Cook",
-          "text": "Feel free to add cucumber i forgot mine at the store lol*"
+          "section": "Pickled onions",
+          "text": "Slice the 1/2 red onion and cover it with the 1/2 cup (120 g) white wine vinegar, 1/4 cup (60 g) red wine vinegar, and 1 tbsp (12 g) sugar. Set aside."
         },
         {
           "n": 9,
-          "section": "Cook",
-          "text": "Seasonings: Garlic Powder & Salt (Parsley for topping)"
+          "section": "Pita",
+          "text": "Mix the 1 cup (125 g) bread flour, 1 cup (227 g) yogurt, 3 tsp (12 g) baking powder, garlic powder, and salt in a bowl. Knead on a floured surface until smooth, adding flour as needed. Split into 4 balls, roll out, and cook on medium heat until golden, flipping when the pita starts to bubble."
         },
         {
           "n": 10,
-          "section": "Cook",
-          "text": "Mix all ingredients together in a bowl"
-        },
-        {
-          "n": 11,
-          "section": "Cook",
-          "text": "Flour surface and kneed until smooth (add flour when necessary)"
-        },
-        {
-          "n": 12,
-          "section": "Cook",
-          "text": "Cook on medium heat until golden brown and flip when it starts to bubble"
-        },
-        {
-          "n": 13,
-          "section": "Cook",
-          "text": "Grape Tomatoes + Chopped Zucchini + Chopped Red Onions"
-        },
-        {
-          "n": 14,
-          "section": "Cook",
-          "text": "If you have any questions please feel free to drop a comment ⬇️"
+          "section": "Assemble",
+          "text": "Fill the pitas with tzatziki, meatballs, grape tomatoes, chopped zucchini, chopped red onion, pickled onions, and a squeeze of lemon."
         }
       ],
       "calories_per_serving": 600,
@@ -27369,44 +27492,39 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "This recipe is highly customizable - here’s the general method I follow for this recipe 🌯"
+          "text": "Add bacon to sheet pan, bake at 400°F for 20 minutes or until crispy.",
+          "timer_minutes": 20
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "STEP 1: Add bacon to sheet pan, bake at 400 for 20 minutes or until crispy",
+          "text": "Remove bacon, remove excess grease, layer over shredded hashbrowns. Bake at 400°F for 20 minutes.",
           "timer_minutes": 20
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "STEP 2: Remove bacon, remove excess grease, layer over shredded hashbrowns. Bake at 400 for 20 minutes",
-          "timer_minutes": 20
+          "text": "Crumble cooked bacon, combine with diced Canadian bacon, maple syrup and seasonings."
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "STEP 3: Crumble cooked bacon, combine with diced Canadian bacon, maple syrup and seasonings"
+          "text": "Layer bacon mixture on top of cooked hashbrowns, pour over blended egg/egg white/cottage cheese. Bake at 400°F, 25-30 minutes or until firm.",
+          "timer_minutes": 28
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "STEP 4: Layer bacon mixture on top of cooked hashbrowns, pour over blended egg/egg white/cottage cheese. Bake at 400, 25-30 minutes or until firm",
-          "timer_minutes": 28
+          "text": "Let sit 10 mins before slicing.",
+          "timer_minutes": 10
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "Let sit 10 mins before slicing",
-          "timer_minutes": 10
+          "text": "Slice into 10 rectangles, add to a burrito sized tortilla with any sauce or garnishes of choice."
         },
         {
           "n": 11,
-          "section": "Cook",
-          "text": "Slice into 10 rectangles, add to a burrito sized tortilla with any sauce or garnishes of choice"
-        },
-        {
-          "n": 12,
           "section": "Cook",
           "text": "Roll burritos, and enjoy!"
         }
@@ -28253,7 +28371,7 @@
           "qty": 2.0,
           "unit": "tbsp",
           "grams": 30,
-          "item": "apple cidar vinegar",
+          "item": "apple cider vinegar",
           "note": ""
         },
         {
@@ -28322,7 +28440,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 3 chipotles in adobo sauce (2-4 in source). Grab 1 1/2 tbsp adobo sauce (1-2 tbsp in source). Grab 2 tbsp (17 g) minced garlic. Grab 2 tbsp (30 g) apple cidar vinegar. Have Juice of a lime ready (amount not given)."
+          "text": "Grab 3 chipotles in adobo sauce (2-4 in source). Grab 1 1/2 tbsp adobo sauce (1-2 tbsp in source). Grab 2 tbsp (17 g) minced garlic. Grab 2 tbsp (30 g) apple cider vinegar. Have Juice of a lime ready (amount not given)."
         },
         {
           "n": 3,
@@ -28337,7 +28455,7 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "Prepare the braising liquid and set aside."
+          "text": "Blend or mix the chipotles, adobo sauce, minced garlic, apple cider vinegar, lime juice, cumin, Mexican oregano, onion powder, garlic powder, 1/2 tbsp (9 g) table salt, and pepper with the 1 3/4 cups (415 g) beef broth to make the braising liquid. Set aside."
         },
         {
           "n": 6,
@@ -28348,7 +28466,7 @@
         {
           "n": 7,
           "section": "Cook",
-          "text": "Pour a layer of the liquid in the bottom of the crockpot then add in the chuck roast. Pour the rest of the liquid in and add the bay leaves. Cook on high for 4-6 hours until tender and start to falls apart.",
+          "text": "Pour a layer of the liquid in the bottom of the crockpot then add in the chuck roast. Pour the rest of the liquid in and add the bay leaves. Cook on high for 4-6 hours until tender and it starts to fall apart.",
           "timer_minutes": 300
         },
         {
@@ -28359,7 +28477,7 @@
         {
           "n": 9,
           "section": "Cook",
-          "text": "Serve it with whatever you want & ENJOY! 🙌🏻"
+          "text": "Serve as you like."
         }
       ],
       "calories_per_serving": 560,
@@ -28462,7 +28580,7 @@
           "qty": 0.75,
           "unit": "cup",
           "grams": 178,
-          "item": "Water (Room Temp",
+          "item": "water (room temperature)",
           "note": ""
         },
         {
@@ -28526,7 +28644,7 @@
           "qty": 1.0,
           "unit": "each",
           "grams": 5.0,
-          "item": "Green Chilly, No",
+          "item": "Green Chilly",
           "note": ""
         },
         {
@@ -28566,7 +28684,7 @@
           "qty": 0.5,
           "unit": "each",
           "grams": 75,
-          "item": "Onion, No",
+          "item": "Onion",
           "note": ""
         },
         {
@@ -28574,7 +28692,7 @@
           "qty": 1.0,
           "unit": "each",
           "grams": null,
-          "item": "Beet, No",
+          "item": "Beet",
           "note": ""
         },
         {
@@ -28635,7 +28753,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1/8 tsp (0.8 g) table salt (source did not name a salt type, so this book assumes table salt). Grab 2 tbsp (27 g) Ghee. Have Oil for Greasing ready (amount not given). Grab 1/4 cup (61 g) Curd. Grab 3/4 cup (178 g) Water (Room Temp."
+          "text": "Grab 1/8 tsp (0.8 g) table salt (source did not name a salt type, so this book assumes table salt). Grab 2 tbsp (27 g) Ghee. Have Oil for Greasing ready (amount not given). Grab 1/4 cup (61 g) Curd. Grab 3/4 cup (178 g) water (room temperature)."
         },
         {
           "n": 3,
@@ -28645,17 +28763,17 @@
         {
           "n": 4,
           "section": "Mise en place",
-          "text": "Grab 1/2 tsp Coriander Pwd. Grab 2 tsp (10 g) Ginger Garlic Paste. Grab 1 (5 g) Green Chilly, No. Have Kasuri Methi - A Pinch ready (amount not given). Grab 1 tsp (5 g) Lime Juice."
+          "text": "Grab 1/2 tsp Coriander Pwd. Grab 2 tsp (10 g) Ginger Garlic Paste. Grab 1 (5 g) green chilli. Have Kasuri Methi - A Pinch ready (amount not given). Grab 1 tsp (5 g) Lime Juice."
         },
         {
           "n": 5,
           "section": "Mise en place",
-          "text": "Have table salt & Pepper - ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 1/2 tsp Amchur Pwd. Grab 1/2 (75 g) Onion, No. Grab 1 Beet, No. Grab 1 tbsp (1 g) Coriander Leaves."
+          "text": "Have table salt & Pepper - ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 1/2 tsp Amchur Pwd. Grab 1/2 (75 g) onion. Grab 1 beet. Grab 1 tbsp (1 g) Coriander Leaves."
         },
         {
           "n": 6,
           "section": "Mise en place",
-          "text": "Grab 1 tbsp (1 g) Mint Leaves. Grab 1 Lime Juice, no. Grab 1/2 tsp (1.2 g) Chaat Masala. Have table salt - ready (to taste; source did not name a salt type, so this book assumes table salt). Have Mint & Curd Dip - Garnish ready (amount not given)."
+          "text": "Grab 1 tbsp (1 g) Mint Leaves. Grab 1 lime juice. Grab 1/2 tsp (1.2 g) Chaat Masala. Have table salt - ready (to taste; source did not name a salt type, so this book assumes table salt). Have Mint & Curd Dip - Garnish ready (amount not given)."
         },
         {
           "n": 7,
@@ -28675,7 +28793,7 @@
         {
           "n": 10,
           "section": "Cook",
-          "text": "Cover the dough with a damp muslin cloth & let it rest for atleast half an hour"
+          "text": "Cover the dough with a damp muslin cloth & let it rest for at least half an hour"
         },
         {
           "n": 11,
@@ -29041,8 +29159,8 @@
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "To serve (optional)",
-          "note": "amount not given"
+          "item": "onion, chilli, and coriander leaves, for tossing",
+          "note": "amounts not given; listed in the method as a to-serve toss with lemon juice"
         }
       ],
       "steps": [
@@ -29064,7 +29182,7 @@
         {
           "n": 4,
           "section": "Mise en place",
-          "text": "Have Curry leaves ready (amount not given). Have To serve (optional) ready (amount not given)."
+          "text": "Have Curry leaves ready (amount not given). Have onion, chilli, and coriander leaves ready for tossing (amounts not given)."
         },
         {
           "n": 5,
@@ -29075,7 +29193,7 @@
         {
           "n": 6,
           "section": "Cook",
-          "text": "Spray with oil and air fry at 200 C for 5 mins. Flip the chicken oven, add curry leaves, spray with a little more oil and air fry for another 3-4 mins. If baking, bake at 200 C on one side for about 8 mins, flip over and cook for another 5 mins. You can also shallow fry the chicken.",
+          "text": "Spray with oil and air fry at 200°C (392°F) for 5 mins. Flip the chicken over, add curry leaves, spray with a little more oil and air fry for another 3-4 mins. If baking, bake at 200°C (392°F) on one side for about 8 mins, flip over and cook for another 5 mins. You can also shallow fry the chicken.",
           "timer_minutes": 5
         },
         {
@@ -29086,7 +29204,7 @@
         {
           "n": 8,
           "section": "Cook",
-          "text": "Serve it hot with soft chapathis! ❤️"
+          "text": "Serve it hot with soft chapathis!"
         }
       ],
       "calories_per_serving": 258,
@@ -29313,7 +29431,7 @@
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "🤌🏻Cocoa powder, for dusting",
+          "item": "cocoa powder, for dusting",
           "note": "amount not given"
         },
         {
@@ -29329,7 +29447,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 1/2 cup (260 g) dark chocolate, melted (1 1/2 cup (260 g) in source). Grab 1 cup (185 g) boiled rice. Grab 1/2 cup (118 g) hot water (source says \"1/2 hot water\" with no unit; 1/2 cup assumed). Have 🤌🏻Cocoa powder, for dusting ready (amount not given). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 1 1/2 cup (260 g) dark chocolate, melted (1 1/2 cup (260 g) in source). Grab 1 cup (185 g) boiled rice. Grab 1/2 cup (118 g) hot water (source says \"1/2 hot water\" with no unit; 1/2 cup assumed). Have cocoa powder, for dusting ready (amount not given). Have salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 2,
@@ -29339,7 +29457,7 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "In a blender, combine cooked rice, boiled water, and the melted dark chocolate. Blend until you achieve a smooth, velvety mousse like texture."
+          "text": "In a blender, combine cooked rice, boiled water, and the melted dark chocolate. Blend until you achieve a smooth, velvety mousse-like texture."
         },
         {
           "n": 4,
@@ -29351,11 +29469,6 @@
           "n": 5,
           "section": "Cook",
           "text": "Once the pudding is set, dust the top with cocoa powder and enjoy!"
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "bake with shivesh, shivesh bhatia, chocolate pudding, chocolate recipes, viral 2 ingredient mousse, mousse, chocolate mousse, desserts, quick desserts, yummy, july, viral recipe, chocolate lovers, rice chocolate mousse"
         }
       ],
       "calories_per_serving": 520,
@@ -29388,7 +29501,7 @@
           "qty": 1.76,
           "unit": "lb",
           "grams": 800,
-          "item": "chicken 🫶🏻",
+          "item": "chicken",
           "note": "800 g in source"
         },
         {
@@ -29396,7 +29509,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 16,
-          "item": "Ginger garlic paste 🫚",
+          "item": "Ginger garlic paste",
           "note": ""
         },
         {
@@ -29404,7 +29517,7 @@
           "qty": 1.5,
           "unit": "tbsp",
           "grams": 11,
-          "item": "Red chilli powder 🌶️",
+          "item": "Red chilli powder",
           "note": ""
         },
         {
@@ -29460,7 +29573,7 @@
           "qty": 1.0,
           "unit": "each",
           "grams": 50,
-          "item": "Egg 🥚",
+          "item": "Egg",
           "note": ""
         },
         {
@@ -29476,29 +29589,23 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1.76 lb (800 g) chicken 🫶🏻 (800 g in source). Grab 1 tbsp (16 g) Ginger garlic paste 🫚. Grab 1 1/2 tbsp (11 g) Red chilli powder 🌶️. Grab 1 tsp (2.5 g) Turmeric. Grab 1 tsp (2.5 g) Garam masala."
+          "text": "Grab 1.76 lb (800 g) chicken (800 g in source). Grab 1 tbsp (16 g) ginger-garlic paste. Grab 1 1/2 tbsp (11 g) red chilli powder. Grab 1 tsp (2.5 g) turmeric. Grab 1 tsp (2.5 g) garam masala."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 11 Curry leaves (10-12 in source). Grab 1/4 cup (75 g) Curd (75 g in source). Grab 2 tbsp (16 g) Cornflour. Grab 1 tbsp (7.8 g) Rice flour. Grab 1 (50 g) Egg 🥚."
+          "text": "Grab 10–12 curry leaves. Grab 1/4 cup (75 g) curd (75 g in source). Grab 2 tbsp (16 g) cornflour. Grab 1 tbsp (7.8 g) rice flour. Grab 1 (50 g) egg. Have table salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 3,
-          "section": "Mise en place",
-          "text": "Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "section": "Cook",
+          "text": "Mix the 1.76 lb (800 g) chicken with the 1 tbsp (16 g) ginger-garlic paste, 1 1/2 tbsp (11 g) red chilli powder, 1 tsp (2.5 g) turmeric, 1 tsp (2.5 g) garam masala, curry leaves, 1/4 cup (75 g) curd, 2 tbsp (16 g) cornflour, 1 tbsp (7.8 g) rice flour, the egg, and salt if using, until the chicken is evenly coated."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "👩‍🍳Bake - 40 min 200C flip at 20 min",
+          "text": "Bake at 200°C (392°F) for 40 minutes, flipping at 20 minutes; or air fry at 180°C (356°F) for 8 minutes, flip, then 3–4 minutes more, until cooked through.",
           "timer_minutes": 40
-        },
-        {
-          "n": 5,
-          "section": "Cook",
-          "text": "👩‍🍳 Air fry - 180C for 8 min flip then 3-4min",
-          "timer_minutes": 8
         }
       ],
       "calories_per_serving": 320,
@@ -29841,24 +29948,19 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "Meanwhile, make the spring onion/scallion mixture and set it aside to cool. Once the dough has proofed, preheat your oven to 200°C. Top each mini focaccia with the spring onion oil, then dimple the dough generously with your fingers."
+          "text": "Meanwhile, make the spring onion/scallion mixture and set it aside to cool. Once the dough has proofed, preheat your oven to 200°C (392°F). Top each mini focaccia with the spring onion oil, then dimple the dough generously with your fingers."
         },
         {
           "n": 6,
           "section": "Cook",
           "text": "Bake for 25-27 minutes until the tops are golden and crisp. Remove from the oven and let them cool for at least half an hour or so before cutting into them.",
           "timer_minutes": 26
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "Note that this is one of the few recipes where I use Caputo (I generally only use it for focaccia and pizza dough) and it’s not interchangeable with another flour. Be aware that it contains codex wheat starch which is gluten free and safe for coeliacs but not for those with a separate wheat allergy ❤️"
         }
       ],
       "calories_per_serving": 530,
       "protein_g_per_serving": 9,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 4 is this book's estimate. Salt: table salt 6 g; chicken powder or table salt if preferred 1.5 g.",
+      "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 4 is this book's estimate. Salt: table salt 6 g; chicken powder or table salt if preferred 1.5 g. Note that this is one of the few recipes where I use Caputo (I generally only use it for focaccia and pizza dough) and it’s not interchangeable with another flour. Be aware that it contains codex wheat starch which is gluten free and safe for coeliacs but not for those with a separate wheat allergy",
       "source": "Instagram reel by @theveryhungrycoeliac",
       "image": "images/gluten-free-scallion-pancake-focaccia.jpg",
       "url": "https://www.instagram.com/reel/C6DylU5Nlr0/"
@@ -30056,11 +30158,6 @@
           "n": 5,
           "section": "Cook",
           "text": "Serve with your favorite dipping sauce & enjoy!"
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "I had these with a sriracha Mayo dip and they were delicious! 😋🙌"
         }
       ],
       "calories_per_serving": 620,
@@ -30338,12 +30435,7 @@
         {
           "n": 7,
           "section": "Cook",
-          "text": "Pro tip: You want the dough to be firm enough to hold the ball shape, so extra almond flour may be necessary if it’s too flimsy / soft"
-        },
-        {
-          "n": 8,
-          "section": "Cook",
-          "text": "This protein donut recipe is so quick and easy and turns out so delicious 🤤"
+          "text": "Pro tip: You want the dough to be firm enough to hold the ball shape, so extra almond flour may be necessary if it’s too flimsy / soft."
         }
       ],
       "calories_per_serving": 615,
@@ -30665,12 +30757,12 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "In a greased oven safe container/baking tray (15-20x15-20), combine banana, mashing this like so, followed by the rolled oats, vanilla protein powder OR wholemeal plain flour*, cinnamon, baking powder, grated carrot, nuts, honey, and milk. Mix until well combined."
+          "text": "In a greased oven safe container/baking tray (15-20x15-20), combine the mashed banana with the rolled oats, vanilla protein powder OR wholemeal plain flour*, cinnamon, baking powder, grated carrot, nuts, honey, and milk. Mix until well combined."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Place in the oven and cook for about ~35-40 minutes, or until golden and firm to touch.",
+          "text": "Bake for about 35–40 minutes, until golden and firm to the touch. (The source does not give an oven temperature.)",
           "timer_minutes": 38
         },
         {
@@ -30687,7 +30779,7 @@
         {
           "n": 8,
           "section": "Cook",
-          "text": "individual portion sizes will vary. If opting for the no protein powder option, serve with an additional heaped tbsp of yoghurt (per serve/slice), to ensure a similar protein serve too option A."
+          "text": "Individual portion sizes will vary. If opting for the no protein powder option, serve with an additional heaped tbsp of yoghurt (per serve/slice), to ensure a similar protein serve too option A."
         }
       ],
       "calories_per_serving": 270,
@@ -30790,33 +30882,46 @@
           "grams": null,
           "item": "salt",
           "note": "none listed in the source; season to taste with table salt if needed"
+        },
+        {
+          "section": "Chutney",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "coriander, ginger, garlic, lemon, and peanuts, for the chutney",
+          "note": "a handful in source; amounts not given"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Have big handful Brussel sprouts ready (amount not given). Grab 1 (150 g) large red onion. Grab 1 cup (92 g) gram flour. Grab 1/4 cup (31 g) plain flour. Grab 2 tbsp (16 g) corn flour."
+          "text": "Have a big handful of Brussels sprouts ready (amount not given). Grab 1 (150 g) large red onion. Grab 1 cup (92 g) gram flour. Grab 1/4 cup (31 g) plain flour. Grab 2 tbsp (16 g) corn flour."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 2 tbsp (15 g) curry powder. Grab 1 tsp (2.5 g) cumin seeds. Grab 1/4 tsp (0.6 g) turmeric + garam masala. Grab 0.875 cup (200 g) cold sparkling water, add more if too thin (200 ml in source). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 2 tbsp (15 g) curry powder. Grab 1 tsp (2.5 g) cumin seeds. Grab 1/4 tsp (0.6 g) turmeric plus garam masala. Grab 7/8 cup (200 g) cold sparkling water, adding more if the batter is too thin (200 ml in source). Have table salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "shred the washed and prepped Brussels and onion, mix the batter together in then add the vegetables and combine fully."
+          "section": "Mise en place",
+          "text": "Have a handful of coriander, ginger, garlic, lemon, and peanuts ready for the chutney (amounts not given)."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "take a few tbsp of mixture then drop into shallow, hot oil and fry until crispy and golden."
+          "text": "Wash and prep the Brussels sprouts. Shred the sprouts and the onion. Mix the gram flour, plain flour, corn flour, curry powder, cumin seeds, turmeric, garam masala, sparkling water, and salt into a batter, then add the vegetables and combine fully."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "blend the ingredients for the chutney, serve and enjoy x"
+          "text": "Drop a few tablespoons of the mixture into shallow hot oil and fry until crispy and golden."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Blend the coriander, ginger, garlic, lemon, and peanuts for the chutney (amounts were not given). Serve the bhajis with the chutney."
         }
       ],
       "calories_per_serving": 645,
@@ -30853,7 +30958,7 @@
           "qty": 0.3333333333333333,
           "unit": "cup",
           "grams": 80,
-          "item": "peanut butter @myvegan",
+          "item": "peanut butter",
           "note": "80 g in source"
         },
         {
@@ -30861,7 +30966,7 @@
           "qty": 0.25,
           "unit": "cup",
           "grams": 45,
-          "item": "maple syrup @koro_uk",
+          "item": "maple syrup",
           "note": "45 g in source"
         },
         {
@@ -30869,7 +30974,7 @@
           "qty": 0.25,
           "unit": "cup",
           "grams": 30,
-          "item": "cocoa powder @myvegan",
+          "item": "cocoa powder",
           "note": "30 g in source"
         },
         {
@@ -30901,37 +31006,33 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 cup (225 g) cooked sweet potato (225 g in source). Grab 1/3 cup (80 g) peanut butter @myvegan (80 g in source). Grab 1/4 cup (45 g) maple syrup @koro_uk (45 g in source). Grab 1/4 cup (30 g) cocoa powder @myvegan (30 g in source). Grab 1/2 tsp (2 g) baking powder."
+          "text": "Grab 1 cup (225 g) cooked sweet potato (225 g in source). Grab 1/3 cup (80 g) peanut butter (80 g in source). Grab 1/4 cup (45 g) maple syrup (45 g in source). Grab 1/4 cup (30 g) cocoa powder (30 g in source). Grab 1/2 tsp (2 g) baking powder."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Have Chocolate chips ready (to taste). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Have chocolate chips ready (to taste). Have salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "1- cook the sweet potato (you can do that in a microwave)"
+          "text": "Cook the sweet potato (the microwave is fine) if it isn't cooked already."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "2 mix the cooked potatoes with maple syrup and peanut butter. Sift in cocoa powder and baking powder and mix well."
+          "text": "Mix the 1 cup (225 g) cooked sweet potato with the 1/4 cup (45 g) maple syrup and 1/3 cup (80 g) peanut butter. Sift in the 1/4 cup (30 g) cocoa powder and 1/2 tsp (2 g) baking powder and mix well."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "3- transfer in a baking tin and top with chocolate chips"
+          "text": "Transfer to a baking tin and top with chocolate chips."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Completely before slicing and enjoying."
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "✨Just a reminder that if you use the code GIGI at checkout you’ll get ££ off on all Koro products ✨"
+          "text": "Bake for 25 minutes at 180°C (356°F). Let cool completely before slicing and serving.",
+          "timer_minutes": 25
         }
       ],
       "calories_per_serving": 160,
@@ -30988,11 +31089,11 @@
         },
         {
           "section": "Then add",
-          "qty": 1.0,
-          "unit": "each",
-          "grams": null,
-          "item": "scoop (30g) vanilla protein powder @happywayau (code: happyalyssa)",
-          "note": ""
+          "qty": 1,
+          "unit": "scoop",
+          "grams": 30,
+          "item": "vanilla protein powder",
+          "note": "30 g in source"
         },
         {
           "section": "Then add",
@@ -31001,6 +31102,22 @@
           "grams": 11,
           "item": "desiccated coconut",
           "note": ""
+        },
+        {
+          "section": "Chocolate topping",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 85,
+          "item": "dark chocolate chips or melts",
+          "note": "1/2 cup in source"
+        },
+        {
+          "section": "Chocolate topping",
+          "qty": 2,
+          "unit": "tsp",
+          "grams": 9,
+          "item": "coconut oil",
+          "note": "for melting the chocolate"
         },
         {
           "section": "Salt",
@@ -31015,35 +31132,35 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1/2 cup (129 g) smooth peanut butter. Grab 3 tbsp (64 g) honey. Grab 1 1/2 tbsp (24 g) coconut oil (depends how runny your peanut butter is) (1-2 tbsp in source). Grab 1 cup (185 g) rice puffs / krispies. Grab 1 scoop (30g) vanilla protein powder @happywayau (code: happyalyssa)."
+          "text": "Grab 1/2 cup (129 g) smooth peanut butter. Grab 3 tbsp (64 g) honey. Grab 1 1/2 tbsp (24 g) coconut oil (1–2 tbsp in source, depending on how runny the peanut butter is). Grab 1 cup (185 g) rice puffs or krispies. Grab 1 scoop (30 g) vanilla protein powder."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 2 tbsp (11 g) desiccated coconut. Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 2 tbsp (11 g) desiccated coconut. Grab 1/2 cup (85 g) dark chocolate chips or melts. Grab 2 tsp (9 g) coconut oil (for the chocolate). Have salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Mix until combined"
+          "text": "In a bowl, mix the 1/2 cup (129 g) peanut butter, 3 tbsp (64 g) honey, and 1 1/2 tbsp (24 g) coconut oil. Add the 1 cup (185 g) rice puffs, 1 scoop (30 g) protein powder, and 2 tbsp (11 g) desiccated coconut. Mix until combined, then press into a lined pan or dish."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Melt in the microwave for 2 minutes (stir at every 15 seconds, keep an eye on it)",
+          "text": "In a separate bowl, melt the 1/2 cup (85 g) dark chocolate chips with 2 tsp (9 g) coconut oil in the microwave for up to 2 minutes, stirring every 15 seconds, until smooth.",
           "timer_minutes": 2
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Evenly spread chocolate over the mixture. Place in the freezer for 2-3 hours until set, then place into the fridge",
+          "text": "Spread the chocolate evenly over the mixture. Freeze 2–3 hours until set, then keep in the fridge.",
           "timer_minutes": 150
         }
       ],
-      "calories_per_serving": 520,
+      "calories_per_serving": 655,
       "protein_g_per_serving": 4,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 4 is this book's estimate. Salt: none listed in the source.",
+      "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 4 is this book's estimate. Salt: none listed in the source. Macros were recomputed as estimated after adding the 1/2 cup dark chocolate chips and 2 tsp coconut oil for the topping, which were in the source but missing from the book.",
       "source": "Instagram reel by @alyssacoadynutrition",
       "image": "images/peanut-butter-protein-bars.jpg",
       "url": "https://www.instagram.com/reel/Cz8Q9njPY3p/"
@@ -31065,7 +31182,7 @@
           "qty": 1.0,
           "unit": "each",
           "grams": null,
-          "item": "can biscuits (i used @pillsbury )",
+          "item": "can biscuits",
           "note": ""
         },
         {
@@ -31219,7 +31336,7 @@
         {
           "n": 11,
           "section": "Cook",
-          "text": "Sprinkle some vada pav chutney on the biscuit"
+          "text": "Sprinkle some vada pav chutney on the biscuit (the source does not list a chutney recipe or amount)."
         },
         {
           "n": 12,
@@ -31229,7 +31346,7 @@
         {
           "n": 13,
           "section": "Cook",
-          "text": "Place the stuffed biscuits on a baking sheet, seam side down and apply milk wash"
+          "text": "Place the stuffed biscuits on a baking sheet, seam side down and brush with a milk wash"
         },
         {
           "n": 14,
@@ -31239,7 +31356,7 @@
         {
           "n": 15,
           "section": "Cook",
-          "text": "Once baked, let the vada pav sit for a few minutes to cool slightly.And apply butter on the top"
+          "text": "Once baked, let the vada pav sit for a few minutes to cool slightly, then brush butter on top. on the top"
         },
         {
           "n": 16,
@@ -31665,58 +31782,58 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 10 (500 g) eggs (you can add more if you’d like). Grab 4 cup (560 g) frozen shredded hash browns. Grab 1/2 cup (56 g) cheese or choice. Grab 8 mini precooked chicken breakfast sausages. Have table salt, pepper, garlic powder, red pepper flakes ready (amount not given; source did not name a salt type, so this book assumes table salt)."
+          "text": "Grab 10 (500 g) eggs (you can add more if you'd like). Grab 4 cups (560 g) frozen shredded hash browns. Grab 1/2 cup (56 g) cheese of choice. Grab 8 mini pre-cooked chicken breakfast sausages. Have table salt, pepper, garlic powder, and red pepper flakes ready (amounts not given; source did not name a salt type, so this book assumes table salt)."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Have fresh chives ready (amount not given). Have optional: add a diced red pepper or a veggie of choice ready (amount not given)."
+          "text": "Have fresh chives ready (amount not given). Have a diced red pepper or other vegetable ready if you want (optional; amount not given). Have avocado oil spray ready."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Preheat oven to 350"
+          "text": "Preheat the oven to 350°F."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Whisk together eggs with seasoning until well combined"
+          "text": "Whisk the 10 eggs with the salt, pepper, garlic powder, and red pepper flakes until well combined."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Spray each individual glass container with avocado oil spray"
+          "text": "Spray each individual glass container with avocado oil spray (the source used 28 oz containers)."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Add 1 cup Hashbrowns to the bottom of each glass"
+          "text": "Add 1 cup hash browns to the bottom of each of the four containers."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "Cut up chicken sausage and divide between four bowls (I sautéed mine for a little before to brown it but since they are precooked you can skip this step)"
+          "text": "Cut up the 8 sausages and divide them among the four bowls. (You can sauté them first to brown, but they are pre-cooked, so you can skip that.)"
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "Divide eggs into four containers by pouring them over the Hashbrowns"
+          "text": "Divide the eggs among the four containers, pouring them over the hash browns."
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "Top with shredded cheese"
+          "text": "Top with the shredded cheese."
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "Bake for 30-35 mins at 350",
+          "text": "Bake 30–35 minutes at 350°F.",
           "timer_minutes": 32
         },
         {
           "n": 11,
           "section": "Cook",
-          "text": "Enjoy for 4 days in fridge or freeze"
+          "text": "After baking, top with fresh chives. Keeps 4 days in the fridge, or freeze."
         }
       ],
       "calories_per_serving": 465,
@@ -31797,7 +31914,7 @@
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "🧂 table salt and pepper",
+          "item": "table salt and pepper",
           "note": "amount not given; source did not name a salt type, so this book assumes table salt."
         },
         {
@@ -31818,7 +31935,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 2 tsp (9.1 g) olive oil. Have 🧂 table salt and pepper ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1 tbsp (14 g) unsalted butter."
+          "text": "Grab 2 tsp (9.1 g) olive oil. Have table salt and pepper ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1 tbsp (14 g) unsalted butter."
         },
         {
           "n": 3,
@@ -31838,7 +31955,7 @@
         {
           "n": 6,
           "section": "Cook",
-          "text": "Rinse & pat salmon dry with paper towels, season with salt and pepper,"
+          "text": "Rinse & pat salmon dry with paper towels, season with salt and pepper."
         },
         {
           "n": 7,
@@ -32012,57 +32129,52 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "In a medium sized pot heat neutral oil on medium heat"
+          "text": "In a medium sized pot heat neutral oil on medium heat."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Add onions and sauté until fragrant, around 1 minute",
+          "text": "Add onions and sauté until fragrant, around 1 minute.",
           "timer_minutes": 1
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Add sliced ribeye and turn heat up to medium-high and cook until browned on both sides, around 4 minutes",
+          "text": "Add sliced ribeye and turn heat up to medium-high and cook until browned on both sides, around 4 minutes.",
           "timer_minutes": 4
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "Add mushrooms, salt and pepper, then reduce heat to medium"
+          "text": "Add mushrooms, salt and pepper, then reduce heat to medium."
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "Once mushrooms are slightly softened, around 3 minutes, add water and cover with a lid",
+          "text": "Once mushrooms are slightly softened, around 3 minutes, add water and cover with a lid.",
           "timer_minutes": 3
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "Reduce heat to medium-low to achieve slow simmer, and simmer for around 20 minutes or until beef has softened, skimming skum occasionally",
+          "text": "Reduce heat to medium-low to achieve slow simmer, and simmer for around 20 minutes or until beef has softened, skimming scum occasionally.",
           "timer_minutes": 20
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "Add Hayashi rice cubes, and stir to dissolve"
+          "text": "Add Hayashi rice cubes, and stir to dissolve."
         },
         {
           "n": 11,
           "section": "Cook",
-          "text": "Continue to cook without the lid to evaporate and reduce the sauce into a thick gravy, around 5 minutes",
+          "text": "Continue to cook without the lid to evaporate and reduce the sauce into a thick gravy, around 5 minutes.",
           "timer_minutes": 5
         },
         {
           "n": 12,
           "section": "Cook",
-          "text": "Once thickened, serve immediately alongside cooked sushi rice, broccoli, and a drizzle of heavy cream"
-        },
-        {
-          "n": 13,
-          "section": "Cook",
-          "text": "You can purchase Hayashi rice cubes at your large asian stores, or on amazon https://amzn.to/4u287hM"
+          "text": "Once thickened, serve immediately alongside cooked sushi rice, broccoli, and a drizzle of heavy cream."
         }
       ],
       "calories_per_serving": 1065,
@@ -32169,7 +32281,7 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "Rinse and drain masoor dal and soak in water overnight or atleast 4 hours",
+          "text": "Rinse and drain masoor dal and soak in water overnight or at least 4 hours",
           "timer_minutes": 240
         },
         {
@@ -32196,7 +32308,7 @@
         {
           "n": 8,
           "section": "Cook",
-          "text": "Add drizzle some oil on the top and cook for another 2 to 3 minutes or until the chilla has light brown marks. Take the chilla out and repeat with remaining batter.",
+          "text": "Drizzle a little oil on top and cook for another 2 to 3 minutes or until the chilla has light brown marks. Take the chilla out and repeat with remaining batter.",
           "timer_minutes": 2
         }
       ],
@@ -34462,18 +34574,18 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Mix, taste & adjust to suit your liking if needed."
+          "text": "Mix the mayonnaise, Greek yogurt, dill, relish, salt, and pepper for the sauce. Taste and adjust."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Air Fry = 200 Degrees Celsius 10 - 15 Minutes",
+          "text": "Air-fry the breaded fish at 200°C (392°F) for 10–15 minutes.",
           "timer_minutes": 12
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Oven Bake = 220 Degrees Celsius 12 - 16 Minutes (flip half way)",
+          "text": "Or bake at 220°C (428°F) for 12–16 minutes, flipping halfway.",
           "timer_minutes": 14
         }
       ],
@@ -34545,7 +34657,7 @@
           "qty": 2.0,
           "unit": "tbsp",
           "grams": 15,
-          "item": "Chickpea flour(sattu",
+          "item": "chickpea flour (sattu)",
           "note": "15 g in source"
         },
         {
@@ -34614,7 +34726,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 2 tbsp (15 g) Chickpea flour(sattu (15 g in source). Grab 2 tbsp (30 g) Curd (30 g in source). Have table salt as per taste. ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1 tsp Coriander power. Grab 1 tsp (2.5 g) Garam masala."
+          "text": "Grab 2 tbsp (15 g) chickpea flour (sattu) (15 g in source). Grab 2 tbsp (30 g) Curd (30 g in source). Have table salt as per taste. ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1 tsp Coriander power. Grab 1 tsp (2.5 g) Garam masala."
         },
         {
           "n": 3,
@@ -34986,7 +35098,7 @@
           "qty": 0.25,
           "unit": "tsp",
           "grams": 0.6,
-          "item": "cardamom power (optional)",
+          "item": "cardamom powder (optional)",
           "note": ""
         },
         {
@@ -35007,12 +35119,12 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1 slice of bread, remove brown crust. Grab 1/4 tsp (0.6 g) cardamom power (optional). Have pinch of table salt (optional) ready (amount not given; source did not name a salt type, so this book assumes table salt)."
+          "text": "Grab 1 slice of bread, remove brown crust. Grab 1/4 tsp (0.6 g) cardamom powder (optional). Have pinch of table salt (optional) ready (amount not given; source did not name a salt type, so this book assumes table salt)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Blend awayyy for a whole minute"
+          "text": "Blend all of the ingredients for a full minute, until smooth."
         },
         {
           "n": 4,
@@ -35023,7 +35135,7 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "Thaw at room temperature for 10-15 mins before serving. Cut into mini pieces and serve cold. Enjoyyy! ❤️",
+          "text": "Thaw at room temperature for 10-15 mins before serving. Cut into mini pieces and serve cold. Serve cold.",
           "timer_minutes": 12
         },
         {
@@ -35246,7 +35358,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Submerge 🏊‍♀️ each rice cake ball in the chocolate and roll until throughly coated. Transfer to a lined baking sheet and top with flaky sea salt & reserved crushed peanuts. Refrigerate until chocolate has hardened, about 30-40 mins. ENJOY! make it and report back to me ❤️",
+          "text": "Submerge each rice cake ball in the chocolate and roll until thoroughly coated. Transfer to a lined baking sheet and top with flaky sea salt & reserved crushed peanuts. Refrigerate until chocolate has hardened, about 30-40 mins.",
           "timer_minutes": 35
         }
       ],
@@ -35665,7 +35777,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 7.5,
-          "item": "each curry powder, tumeric and coriander powder",
+          "item": "each curry powder, turmeric and coriander powder",
           "note": ""
         },
         {
@@ -35729,28 +35841,28 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 2.2 lb (1000 g) chicken thigh (1 kg in source). Grab 2 tbsp (31 g) tikka paste. Grab 1 tbsp (7.5 g) each curry powder, tumeric and coriander powder. Grab 1 tbsp (8.5 g) garlic ginger puree. Grab 1 tsp (2.8 g) garlic granules and onion granules."
+          "text": "Grab 2.2 lb (1000 g) chicken thighs (1 kg in source). Grab 2 tbsp (31 g) tikka paste. Grab 1 tbsp (7.5 g) each curry powder, turmeric, and coriander powder. Grab 1 tbsp (8.5 g) garlic-ginger puree. Grab 1 tsp (2.8 g) garlic granules and onion granules."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 2 tbsp (27 g) Mustard oil. Grab 1 tsp (2.5 g) nigella seeds, chilli flakes, cumin seeds. Have chopped coriander (a handful) ready (amount not given). Grab 1/2 lemon, juiced. Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 2 tbsp (27 g) mustard oil. Grab 1 tsp (2.5 g) nigella seeds, chilli flakes, and cumin seeds. Have a handful of chopped coriander ready (amount not given). Grab 1/2 lemon, juiced. Grab 1 onion (for the skewers). Have salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Marinade chicken thigh in all of the above ingredients for atleast 4hrs, preferably overnight",
+          "text": "Marinate the chicken thighs in all of the marinade ingredients for at least 4 hours, preferably overnight.",
           "timer_minutes": 240
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Poke 2 skewers through an onion and assemble the layers of chicken thigh meat"
+          "text": "Poke 2 skewers through the onion and layer the chicken thigh meat on the skewers."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Air fry chicken for 25-30mins at 180degrees, turn halfway",
+          "text": "Preheat the air fryer. Air fry the chicken for 25–30 minutes at 180°C (356°F), turning halfway.",
           "timer_minutes": 28
         }
       ],
@@ -36431,40 +36543,40 @@
           "qty": 0,
           "unit": "tsp",
           "grams": null,
-          "item": "onion table salt",
-          "note": "amount not given; source did not name a salt type, so this book assumes table salt."
+          "item": "onion salt",
+          "note": "amount not given"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 3/4 cup (170 g) fat free greek yogurt. Grab 3/4 cup (94 g) self rising flour. Grab 1/4 cup (61 g) tomato sauce. Grab 1/4 cup (28 g) low fat mozzarella. Grab 9 turkey pepperoni (8-10 in source)."
+          "text": "Grab 3/4 cup (170 g) fat-free Greek yogurt. Grab 3/4 cup (94 g) self-rising flour. Grab 1/4 cup (61 g) tomato sauce. Grab 1/4 cup (28 g) low-fat mozzarella. Grab 8–10 turkey pepperoni."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 3 light string cheese. Have basil ready (amount not given). Have onion table salt ready (amount not given; source did not name a salt type, so this book assumes table salt)."
+          "text": "Grab 3 light string cheeses. Have basil ready (amount not given). Have onion salt ready (amount not given)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "make dough"
+          "text": "Mix the 3/4 cup (170 g) fat-free Greek yogurt and 3/4 cup (94 g) self-rising flour into a dough (the source only says 'make dough'; this is the two ingredients listed for it)."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "roll dough and divide up the string cheese along the perimeter. roll the crust over."
+          "text": "Roll out the dough and lay the 3 string cheeses around the perimeter. Roll the crust over them to seal."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "add sauce, cheese, pepperoni & onion salt (at the crust)"
+          "text": "Add the 1/4 cup (61 g) tomato sauce, 1/4 cup (28 g) mozzarella, 8–10 turkey pepperoni, basil if using, and onion salt (the source puts the onion salt on the crust)."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "bake 400 for 20-25 minutes",
+          "text": "Bake at 400°F for 20–25 minutes.",
           "timer_minutes": 22
         }
       ],
@@ -36536,8 +36648,8 @@
           "qty": 0.5,
           "unit": "each",
           "grams": null,
-          "item": "Turmeric Powder",
-          "note": ""
+          "item": "turmeric powder (unit not given in the source; written as '1/2 Turmeric Powder')",
+          "note": "unit not given in the source"
         },
         {
           "section": "Ingredients",
@@ -36562,6 +36674,22 @@
           "grams": 50,
           "item": "soaked toor dal (soaked for min 4 hours; I used mixed dal)",
           "note": "50 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "curry leaves",
+          "note": "mentioned in the method; amount not given"
+        },
+        {
+          "section": "Oats dosa",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "ghee, for greasing the pan, plus 1 tsp optional to finish the chicken",
+          "note": "1 tsp optional finish is in the source"
         }
       ],
       "steps": [
@@ -36573,7 +36701,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1/2 Turmeric Powder. Have table salt ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 0.625 cup (50 g) Oats (50 g in source). Grab 1/4 cup (50 g) soaked toor dal (soaked for min 4 hours; I used mixed dal) (50 g in source)."
+          "text": "Have turmeric powder ready (the source writes '1/2 Turmeric Powder' with no unit). Have table salt ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 0.625 cup (50 g) Oats (50 g in source). Grab 1/4 cup (50 g) soaked toor dal (soaked for min 4 hours; I used mixed dal) (50 g in source)."
         },
         {
           "n": 3,
@@ -36584,29 +36712,24 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Blend Oats, Toor Dal, pinch of turmeric & salt. Add water to make it into Dosha consistency. Heat a nonstick pan, grease it lightly with ghee and make Doshas."
+          "text": "Blend Oats, Toor Dal, pinch of turmeric & salt. Add water to make it into dosa consistency. Heat a nonstick pan, grease it lightly with ghee and make dosas."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "After 20-25 mins, open the lid and let the chicken cook on medium flame till most of the gravy dries up. Turn off the flame and add coconut milk and DO NOT forget CURRY LEAVES ❤️",
+          "text": "After 20-25 mins, open the lid and let the chicken cook on medium flame till most of the gravy dries up. Turn off the flame and add coconut milk and then add curry leaves (amount not given).",
           "timer_minutes": 22
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Notes: You don’t need a non stick pan to cook without oil, you just need to cook on low flame and/ or use a lid to cover and cook."
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "You can add 1 TEASPOON (teaspoon is the smallest spoon) of ghee on top after you turn of the flame (very optional)."
+          "text": "Optionally, add 1 tsp ghee on top after you turn off the heat."
         }
       ],
       "calories_per_serving": 310,
       "protein_g_per_serving": 33,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values. Salt: table salt (to taste).",
+      "notes": "Macros are estimated from USDA-ish values. Salt: table salt (to taste). You don’t need a non stick pan to cook without oil, you just need to cook on low flame and/ or use a lid to cover and cook.",
       "source": "Instagram reel by @nithyaneelampath",
       "image": "images/kerala-chicken-roast-with-oats-dosa.jpg",
       "url": "https://www.instagram.com/reel/CpaMyLzrN4t/"
@@ -36701,7 +36824,7 @@
           "qty": 1.5,
           "unit": "tbsp",
           "grams": 20,
-          "item": "vanilla protein - I use @macromike vanilla buttercream",
+          "item": "vanilla protein powder",
           "note": "20 g in source"
         },
         {
@@ -36738,7 +36861,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1 (50 g) egg room temp. Grab 1 (17 g) egg yolk room temp. Grab 1 tsp (4.3 g) vanilla. Grab 1.1 oz (30 g) granulated zero calorie sweetener (30 g in source). Grab 1 1/2 tbsp (20 g) vanilla protein - I use @macromike vanilla buttercream (20 g in source)."
+          "text": "Grab 1 (50 g) egg room temp. Grab 1 (17 g) egg yolk room temp. Grab 1 tsp (4.3 g) vanilla. Grab 1.1 oz (30 g) granulated zero calorie sweetener (30 g in source). Grab 1 1/2 tbsp (20 g) vanilla protein buttercream (20 g in source)."
         },
         {
           "n": 3,
@@ -36748,7 +36871,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Preheat oven to 160c (320F)"
+          "text": "Preheat oven to 160°C (320°F)"
         },
         {
           "n": 5,
@@ -36796,7 +36919,7 @@
         {
           "n": 13,
           "section": "Cook",
-          "text": "melt chocolate in the microwave (in 30 second increments) & the yogurt and mix until well combined and a thick ganache is formed"
+          "text": "Melt the chocolate in the microwave in 30-second increments, then stir in the yogurt until a thick ganache forms."
         },
         {
           "n": 14,
@@ -36883,8 +37006,8 @@
           "qty": 0.25,
           "unit": "cup",
           "grams": null,
-          "item": "Spinch blanched (optional",
-          "note": ""
+          "item": "spinach, blanched (optional)",
+          "note": "source typo 'Spinch'; 1/4 cup, optional"
         },
         {
           "section": "Ingredients",
@@ -36899,32 +37022,32 @@
           "qty": 0.25,
           "unit": "cup",
           "grams": null,
-          "item": "Fenugreek leaves chopped if you have. (optional",
-          "note": ""
+          "item": "fenugreek leaves, chopped (optional)",
+          "note": "if you have them"
         },
         {
           "section": "Ingredients",
-          "qty": 0,
-          "unit": "tsp",
-          "grams": null,
-          "item": "🌶Garlic chopped 8-10",
-          "note": "amount not given"
-        },
-        {
-          "section": "Ingredients",
-          "qty": 1.0,
+          "qty": 9,
           "unit": "each",
           "grams": null,
-          "item": "Ginger, inch chopped",
+          "item": "garlic cloves, chopped (8–10 in source)",
           "note": ""
         },
         {
           "section": "Ingredients",
-          "qty": 0,
-          "unit": "tsp",
+          "qty": 1,
+          "unit": "each",
           "grams": null,
-          "item": "🌶Green chillies 4 cut into two pieces",
-          "note": "amount not given"
+          "item": "inch ginger, chopped",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4,
+          "unit": "each",
+          "grams": null,
+          "item": "green chillies, cut into two pieces",
+          "note": ""
         },
         {
           "section": "Ingredients",
@@ -36983,82 +37106,98 @@
           "note": ""
         },
         {
-          "section": "Salt",
-          "qty": 0,
+          "section": "Ingredients",
+          "qty": 2,
           "unit": "tsp",
+          "grams": 9,
+          "item": "cooking oil or spray for the air fryer",
+          "note": "2 tsp in source, or spray"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 5,
+          "unit": "each",
           "grams": null,
-          "item": "salt",
-          "note": "none listed in the source; season to taste with table salt if needed"
+          "item": "skewers",
+          "note": "4–6 in source"
+        },
+        {
+          "section": "Salt",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 6,
+          "item": "table salt",
+          "note": "1 tsp in source; source did not name a salt type, so this book assumes table salt."
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 2 lb (907 g) Chicken boneless thigh. Grab 3 tbsp (43 g) Greek yogurt. Grab 2 tbsp (30 g) Cream. Grab 3 tbsp (45 g) Lemon juice. Grab 3/4 cup (12 g) Cilantro leaves."
+          "text": "Grab 2 lb (907 g) boneless chicken thighs. Grab 3 tbsp (43 g) Greek yogurt. Grab 2 tbsp (30 g) cream. Grab 3 tbsp (45 g) lemon juice. Grab 3/4 cup (12 g) cilantro leaves."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 3/4 cup (12 g) Mint leaves. Grab 1/4 cup Spinch blanched (optional. Grab 1 tsp (0.6 g) Kasuri methi. Grab 1/4 cup Fenugreek leaves chopped if you have. (optional. Have 🌶Garlic chopped 8-10 ready (amount not given)."
+          "text": "Grab 3/4 cup (12 g) mint leaves. Grab 1/4 cup spinach, blanched (optional). Grab 1 tsp (0.6 g) kasuri methi. Grab 1/4 cup fenugreek leaves, chopped (optional). Grab 8–10 garlic cloves, chopped."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1 Ginger, inch chopped. Have 🌶Green chillies 4 cut into two pieces ready (amount not given). Grab 1/2 tsp (1.2 g) Black pepper. Grab 1/2 tsp (1.2 g) White pepper. Grab 1/4 tsp (0.6 g) Turmeric."
+          "text": "Grab 1 inch ginger, chopped. Grab 4 green chillies, cut into two pieces. Grab 1/2 tsp (1.2 g) black pepper. Grab 1/2 tsp (1.2 g) white pepper. Grab 1/4 tsp (0.6 g) turmeric."
         },
         {
           "n": 4,
           "section": "Mise en place",
-          "text": "Grab 1 1/2 tsp Roasted Coriander crushed finely. Grab 1/2 tsp (1.2 g) Chat masala. Grab 1 tsp (2.5 g) Garam masala. Grab 1 tsp (4.7 g) Ghee or butter. Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 1 1/2 tsp roasted coriander, crushed finely. Grab 1/2 tsp (1.2 g) chaat masala. Grab 1 tsp (2.5 g) garam masala. Grab 1 tsp (4.7 g) ghee or butter. Grab 1 tsp (6 g) table salt. Grab 2 tsp (9 g) cooking oil or spray. Have 4–6 skewers ready (soak wooden ones first)."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "✨Wash and dry bonless chicken and cut into medium size cubes or strips your choice."
+          "text": "Wash and dry the 2 lb (907 g) boneless chicken thighs and cut them into medium cubes or strips."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "✨Marinate in lemon juice and ginger and garlic paste and set aside for 20 mins not longer.",
+          "text": "Marinate the chicken in the 3 tbsp (45 g) lemon juice and the chopped ginger and garlic, then set aside for 20 minutes (no longer).",
           "timer_minutes": 20
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "✨Blanch spinach and methi and make a puree with cilantro, mint leaves and green chillies."
+          "text": "Blanch the optional spinach and fenugreek leaves if using, then puree them with the 3/4 cup (12 g) cilantro, 3/4 cup (12 g) mint, and 4 green chillies."
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "✨Now add the green mixture into greek yogurt and add dry masalas."
+          "text": "Stir the green puree into the 3 tbsp (43 g) Greek yogurt and 2 tbsp (30 g) cream, then add the kasuri methi, black and white pepper, turmeric, roasted coriander, chaat masala, garam masala, ghee or butter, and 1 tsp (6 g) table salt."
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "✨Now coat the chicken with the above mixture and if you want you can use fork to poke the chicken for a perfect marination."
+          "text": "Coat the chicken with this marinade. You can poke the pieces with a fork so the marinade gets in."
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "✨Arrange the pieces of chicken into presoaked skewers."
+          "text": "Thread the chicken onto the soaked skewers."
         },
         {
           "n": 11,
           "section": "Cook",
-          "text": "✨Now preheat Airfryer into 275 and add your chicken skewers."
+          "text": "Preheat the air fryer to 275°F. Add the skewers and spray or brush with the cooking oil."
         },
         {
           "n": 12,
           "section": "Cook",
-          "text": "✨Airfry for 20 mins and change the side in the middle.",
+          "text": "Air fry for 20 minutes, turning the skewers halfway through, until the chicken is cooked through. (Air-fryer temperatures vary; pull them earlier if they're done, or give them a few more minutes. The source also gives an oven option: 345°F for 18–20 minutes.)",
           "timer_minutes": 20
         }
       ],
-      "calories_per_serving": 330,
+      "calories_per_serving": 350,
       "protein_g_per_serving": 49,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Spinch blanched (optional, Ginger, inch chopped. Salt: none listed in the source. Servings not stated in the source; estimated for this book.",
+      "notes": "Macros are estimated from USDA-ish values; Optional spinach and fenugreek leaves have no weight in the source. Salt is 1 tsp table salt (source said 'salt'). Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @thechilliapron",
       "image": "images/green-air-fried-chicken.jpg",
       "url": "https://www.instagram.com/reel/Co-HakHMM-Y/"
@@ -37879,85 +38018,80 @@
         {
           "n": 15,
           "section": "Cook",
-          "text": "Filling:"
+          "text": "Make the filling: add all the veggies except the scallion greens to the warm pan."
         },
         {
           "n": 16,
-          "section": "Cook",
-          "text": "Add all the veggies except the scallion greens to the warm pan."
-        },
-        {
-          "n": 17,
           "section": "Cook",
           "text": "Saute the veggies for 2-3 mins. I like to keep them a little crunchy.",
           "timer_minutes": 2
         },
         {
-          "n": 18,
+          "n": 17,
           "section": "Cook",
           "text": "Add the pizza sauce or tomato paste and cook for 2-4 mins. The tomato paste will take longer to cook than pizza sauce.",
           "timer_minutes": 3
         },
         {
-          "n": 19,
+          "n": 18,
           "section": "Cook",
           "text": "Add the cooked paneer cubes back to the pan and give it a toss, mixing well. Let it cook for 1-2 minutes.",
           "timer_minutes": 2
         },
         {
-          "n": 20,
+          "n": 19,
           "section": "Cook",
           "text": "Add the greens of the scallions and mix."
         },
         {
-          "n": 21,
+          "n": 20,
           "section": "Cook",
           "text": "The filling is ready, let it cool for 3-4 mins.",
           "timer_minutes": 4
         },
         {
-          "n": 22,
+          "n": 21,
           "section": "Cook",
           "text": "Lightly toast slices of bread."
         },
         {
-          "n": 23,
+          "n": 22,
           "section": "Cook",
           "text": "Spread coriander chutney on half and chili sauce on the other half."
         },
         {
-          "n": 24,
+          "n": 23,
           "section": "Cook",
           "text": "Top one of the slices with the paneer veggie filling followed by some grated cheese. Sandwich it close with another slice. (Be sure to use one with coriander chutney and one with chili sauce)"
         },
         {
-          "n": 25,
+          "n": 24,
           "section": "Cook",
           "text": "Put a griddle on medium heat, I used a cast iron pan."
         },
         {
-          "n": 26,
+          "n": 25,
           "section": "Cook",
           "text": "Spread butter on the top of the sandwich and place it top-side down on a hot pan."
         },
         {
-          "n": 27,
+          "n": 26,
           "section": "Cook",
           "text": "Cook for 2-3 mins and spread butter on the other side of the sandwich.",
           "timer_minutes": 2
         },
         {
-          "n": 28,
+          "n": 27,
           "section": "Cook",
           "text": "Flip the sandwich over and cook both sides till cooked well."
         },
         {
-          "n": 29,
+          "n": 28,
           "section": "Cook",
           "text": "I like to place a lid on the pan to help the cheese melt."
         },
         {
-          "n": 30,
+          "n": 29,
           "section": "Cook",
           "text": "Slice, serve with ketchup/chili sauce and chips, and enjoy!"
         }
@@ -38246,17 +38380,17 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 2 (300 g) bell peppers. Grab 2 (240 g) tomatoes. Grab 2 (10 g) red long chillies. Grab 2 (300 g) onions. Grab 4 1/2 (18 g) garlic (4-5 clove in source)."
+          "text": "Grab 2 (300 g) bell peppers. Grab 2 (240 g) tomatoes. Grab 2 (10 g) red long chillies. Grab 2 (300 g) onions. Grab 4–5 (18 g) garlic cloves."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1 inch ginger. Grab 2 tbsp (27 g) oil. Grab 1 (150 g) sliced onion. Grab 1 tbsp (16 g) tomato paste. Have table salt & Chilli powder ready (to taste; source did not name a salt type, so this book assumes table salt)."
+          "text": "Grab 1 inch ginger. Grab 2 tbsp (27 g) oil. Grab 1 (150 g) sliced onion. Grab 1 tbsp (16 g) tomato paste. Have table salt and chilli powder ready (to taste; source did not name a salt type, so this book assumes table salt)."
         },
         {
           "n": 3,
           "section": "Mise en place",
-          "text": "Grab 1 tbsp (7.5 g) garam masala. Grab 1 tsp (2.5 g) thyme /oregano. Grab 1 tsp (2.5 g) cumin powder. Grab 1 tsp (2.5 g) coriander powder. Grab 1 1/4 cup (231 g) basmati rice."
+          "text": "Grab 1 tbsp (7.5 g) garam masala. Grab 1 tsp (2.5 g) thyme or oregano. Grab 1 tsp (2.5 g) cumin powder. Grab 1 tsp (2.5 g) coriander powder. Grab 1 1/4 cup (231 g) basmati rice."
         },
         {
           "n": 4,
@@ -38266,17 +38400,7 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "🍛 Make sure you cook the rice well but don’t overcook it."
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "🍛 Add meat if you wish to, you can also add tofu or mock meat if you prefer so."
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "🍛 Season it well with curry leaves, bay leaf and thyme to get the authentic flavour!"
+          "text": "The source does not give a full method. It only says: cook the 1 1/4 cups (231 g) basmati rice until done but not overcooked; add meat, tofu, or mock meat if you want; and season well with curry leaves, bay leaf, and the thyme (those extra aromatics are not measured in the source)."
         }
       ],
       "calories_per_serving": 510,
@@ -39258,7 +39382,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Serve over rice with sliced cucumber, shaved carrot and green onions! I like adding edamame for an extra boost of protein! 😋"
+          "text": "Serve over rice with sliced cucumber, shaved carrot and green onions! Add edamame if you like, for extra protein."
         },
         {
           "n": 5,
@@ -39745,43 +39869,43 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1/2 cup (40 g) rolled oats. Grab 1 (50 g) large egg. Grab 1/4 cup (61 g) milk of choice (I used 2%). Grab 1 (120 g) ripe banana. Grab 1/4 tsp (1.2 g) baking soda."
+          "text": "Grab 1/2 cup (40 g) rolled oats. Grab 1 (50 g) large egg. Grab 1/4 cup (61 g) milk of choice (the source used 2%). Grab 1 (120 g) ripe banana. Grab 1/4 tsp (1.2 g) baking soda."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Have fine sea salt ready (a pinch in source). Have A few dark chocolate chips ready (amount not given). Have olive oil spray ready (amount not given)."
+          "text": "Have fine sea salt ready (a pinch in source). Have a few dark chocolate chips ready (amount not given). Have olive oil spray ready (amount not given)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Preheat oven to 350"
+          "text": "Preheat the oven to 350°F."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Place all ingredients into blender @nutribullet except for the chocolate chips"
+          "text": "Put all of the ingredients except the chocolate chips into a blender and blend until smooth."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "pour into a oven safe bowl that has been sprayed lightly with olive oil"
+          "text": "Pour into an oven-safe bowl that has been sprayed lightly with olive oil."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "top with chocolate chips"
+          "text": "Top with the chocolate chips."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "bake in the oven at 350 for 15-25 minutes (toothpick test- insert toothpick into center of “cookie”, toothpick should come out clean when it’s cooked)",
+          "text": "Bake at 350°F for 15–25 minutes, until a toothpick inserted in the center comes out clean.",
           "timer_minutes": 20
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "remove from oven and enjoy it while it’s warm and gooey"
+          "text": "Remove from the oven and serve warm."
         }
       ],
       "calories_per_serving": 320,
@@ -40374,23 +40498,23 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "💡 Marinate for at least 2 hours but it’s best to marinate overnight.",
+          "text": "Marinate for at least 2 hours but it’s best to marinate overnight.",
           "timer_minutes": 120
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "💡 Tomatoes release too much water if they stay in a spicy mix for too long. When I marinate overnight, I like to hold back on the tomatoes and add them just before I’m ready to make my patties."
+          "text": "Tomatoes release too much water if they stay in a spicy mix for too long. When I marinate overnight, I like to hold back on the tomatoes and add them just before I’m ready to make my patties."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "💡 In the air fryer, brush or spray oil on top to get a nice sear & crunchy exterior. Don’t overcook so they don’t dry out."
+          "text": "In the air fryer, brush or spray oil on top to get a nice sear & crunchy exterior. Don’t overcook so they don’t dry out."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "💡You can freeze them uncooked or cooked. Cooked is better. When baking uncooked frozen kababs, the icy tomatoes can sometimes make them brittle. It’s not too bad in the airfryer though as you don’t have to touch them much."
+          "text": "You can freeze them uncooked or cooked. Cooked is better. When baking uncooked frozen kababs, the icy tomatoes can sometimes make them brittle. It’s not too bad in the airfryer though as you don’t have to touch them much."
         },
         {
           "n": 7,
@@ -41269,11 +41393,6 @@
           "section": "Cook",
           "text": "Top the rice cake with peanut butter and banana slices. Mix the chocolate chips and coconut oil in the microwave, stirring until smooth. Spread the melted chocolate over the rice cake and immediately sprinkle a little flaky sea salt. Place in the freezer for about 10-15 minutes and enjoy!",
           "timer_minutes": 12
-        },
-        {
-          "n": 4,
-          "section": "Cook",
-          "text": "You could also make this with any type of fruit. I want to try blueberries or sliced strawberries next! 🙌🏻"
         }
       ],
       "calories_per_serving": 325,
@@ -41695,7 +41814,7 @@
           "qty": 5.3,
           "unit": "oz",
           "grams": 150,
-          "item": "Greek-style Yoghurt @sojade_officiel",
+          "item": "Greek-style Yoghurt",
           "note": "150 g in source"
         },
         {
@@ -41703,7 +41822,7 @@
           "qty": 1.8,
           "unit": "oz",
           "grams": 50,
-          "item": "Cream Cheese or Soft Cheese @arladairyuk",
+          "item": "Cream Cheese or Soft Cheese",
           "note": "50 g in source"
         },
         {
@@ -41740,7 +41859,7 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1 (100 g) carrot, grated (about 100 g in source). Grab 1 cup (257 g) Milk (250 ml in source). Have Small Handful Raisins ready (amount not given). Grab 5.3 oz (150 g) Greek-style Yoghurt @sojade_officiel (150 g in source). Grab 1.8 oz (50 g) Cream Cheese or Soft Cheese @arladairyuk (50 g in source)."
+          "text": "Grab 1 (100 g) carrot, grated (about 100 g in source). Grab 1 cup (257 g) Milk (250 ml in source). Have Small Handful Raisins ready (amount not given). Grab 5.3 oz (150 g) Greek-style Yoghurt (150 g in source). Grab 1.8 oz (50 g) Cream Cheese or Soft Cheese (50 g in source)."
         },
         {
           "n": 3,
@@ -42044,27 +42163,27 @@
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1/2 tsp (2.4 g) baking soda. Have Pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1/4 cup (42 g) vegan chocolate chips."
+          "text": "Grab 1/2 tsp (2.4 g) baking soda. Have a pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1/4 cup (42 g) vegan chocolate chips."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "In a high-speed blender or food processor, blend the rinsed chickpeas, peanut butter, maple syrup and vanilla until completely smooth, scraping down the sides as needed."
+          "text": "In a high-speed blender or food processor, blend the rinsed chickpeas, peanut butter, maple syrup, and vanilla until completely smooth, scraping down the sides as needed."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "🥰Next add in your baking powder & soda and blend again until just incorporated. You don’t want to over blend here as it will make your cookies super flat!"
+          "text": "Add the 1/2 tsp (2 g) baking powder and 1/2 tsp (2.4 g) baking soda and blend again until just incorporated. Don't over-blend or the cookies will bake up flat."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "🍫 Mix in some vegan chocolate chips then divide into cookies"
+          "text": "Mix in the 1/4 cup (42 g) vegan chocolate chips, then divide into cookies."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "🔥Bake at 350f for 18-20 minutes let cool slightly and enjooooooy!!",
+          "text": "Bake at 350°F for 18–20 minutes. Let cool slightly before serving.",
           "timer_minutes": 19
         }
       ],
@@ -42363,7 +42482,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 14,
-          "item": "nut or seed butter, I used @abbysbetter cashew butter",
+          "item": "nut or seed butter",
           "note": ""
         },
         {
@@ -42387,7 +42506,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1/3 cup (27 g) oats, quick cooking works best. Grab 1/4 cup (64 g) applesauce. Grab 3/4 tsp (3 g) baking powder. Grab 1 tbsp (15 g) milk of choice. Grab 1 tbsp (14 g) nut or seed butter, I used @abbysbetter cashew butter."
+          "text": "Grab 1/3 cup (27 g) oats, quick cooking works best. Grab 1/4 cup (64 g) applesauce. Grab 3/4 tsp (3 g) baking powder. Grab 1 tbsp (15 g) milk of choice. Grab 1 tbsp (14 g) nut or seed butter."
         },
         {
           "n": 2,
@@ -42699,7 +42818,7 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "Preheat oven to 350 degrees."
+          "text": "Preheat oven to 350°F."
         },
         {
           "n": 6,
@@ -42813,7 +42932,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Add apples to your air fryer in an even layer. Air fry at 400 degrees for 10-12 minutes (shaking halfway through) until apples are browned and slightly crisped. They will still be soft and not as crisp as actual fries.",
+          "text": "Add apples to your air fryer in an even layer. Air fry at 400°F for 10-12 minutes (shaking halfway through) until apples are browned and slightly crisped. They will still be soft and not as crisp as actual fries.",
           "timer_minutes": 11
         },
         {
@@ -42912,7 +43031,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 7.4 oz (210 g) very ripe bananas (about 2 1/2) (210 g in source). Grab 7.1 oz (200 g) oats (200 g in source). Grab 2.1 oz (60 g) whey protein isolate (2 scoops) (60 g in source). Grab 2 tbsp (14 g) flaxseed (could use chia seeds). Grab 3/8 cup (103 g) Milk (any milk) (100 ml in source)."
+          "text": "Grab 7.4 oz (210 g) very ripe bananas (about 2 1/2). Grab 7.1 oz (200 g) oats. Grab 2.1 oz (60 g) whey protein isolate (2 scoops). Grab 2 tbsp (14 g) flaxseed (chia seeds work too). Grab 3/8 cup (103 g) milk (100 ml in source)."
         },
         {
           "n": 2,
@@ -42922,17 +43041,17 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "Blend to a thick consistency"
+          "text": "Blend the bananas, oats, whey protein, flaxseed, milk, egg, baking powder, and salt if using to a thick consistency. Spread into a lined baking dish."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Sprinkle your fave toppings (I used walnuts, banana and a sprinkle of chocolate)"
+          "text": "Sprinkle on toppings if you like (the source used walnuts, banana, and a little chocolate; amounts not given)."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Bake in oven at 180 degrees for 28-30 minutes until set",
+          "text": "Bake at 180°C (356°F) for 28–30 minutes, until set.",
           "timer_minutes": 29
         }
       ],
@@ -42989,7 +43108,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 14,
-          "item": "coconut oil @bionaorganic or avocado oil",
+          "item": "coconut oil or avocado oil",
           "note": ""
         },
         {
@@ -42997,7 +43116,7 @@
           "qty": 1.0,
           "unit": "tbsp",
           "grams": 15,
-          "item": "oat milk @get_mighty",
+          "item": "oat milk",
           "note": ""
         },
         {
@@ -43029,7 +43148,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1 cup (80 g) oats (80 g (1/2 cup) in source). Grab 1 (100 g) small banana (should fill 1/3 cup), mashed. Grab 1 tsp (4 g) baking powder. Grab 1 tbsp (14 g) coconut oil @bionaorganic or avocado oil. Grab 1 tbsp (15 g) oat milk @get_mighty."
+          "text": "Grab 1 cup (80 g) oats (80 g (1/2 cup) in source). Grab 1 (100 g) small banana (should fill 1/3 cup), mashed. Grab 1 tsp (4 g) baking powder. Grab 1 tbsp (14 g) coconut oil or avocado oil. Grab 1 tbsp (15 g) oat milk."
         },
         {
           "n": 2,
@@ -43054,13 +43173,13 @@
         {
           "n": 6,
           "section": "Cook",
-          "text": "Preheat airfryer and cook for 6 minutes on 180c, or oven for 10-11 minutes, rest for a few minutes. @ninjakitchenuk",
+          "text": "Preheat airfryer and cook for 6 minutes at 180°C (356°F), or oven for 10-11 minutes, rest for a few minutes.",
           "timer_minutes": 6
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "Optional, highly recommended a drizzle of maple syrup as oats can get very dry! 🤌🏽"
+          "text": "Optional, highly recommended a drizzle of maple syrup as oats can get very dry!"
         },
         {
           "n": 8,
@@ -44181,17 +44300,22 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1/2 cup (40 g) Oats. Grab 1 scoop Vanilla Whey Casein Protein. Grab 1 (50 g) Large egg. Grab 2 tbsp (30 g) milk of choice. Grab 2 1/2 tbsp (49 g) Allulose or 0 cal maple syrup."
+          "text": "Grab 1/2 cup (40 g) oats. Grab 1 scoop vanilla whey-casein protein. Grab 1 (50 g) large egg. Grab 2 tbsp (30 g) milk of choice. Grab 2 1/2 tbsp (49 g) allulose or 0-cal maple syrup."
         },
         {
           "n": 2,
           "section": "Mise en place",
-          "text": "Grab 1/2 tbsp (7.1 g) light butter. Grab 1 tsp (4.3 g) Vanilla. Have Pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt)."
+          "text": "Grab 1/2 tbsp (7.1 g) light butter. Grab 1 tsp (4.3 g) vanilla. Have a pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt)."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Bake at 325 for 15-18 minutes … I like mine just a little underdone in the center.",
+          "text": "Mix the 1/2 cup (40 g) oats, 1 scoop protein, 1 egg, 2 tbsp (30 g) milk, 2 1/2 tbsp (49 g) allulose or 0-cal maple syrup, 1/2 tbsp (7.1 g) light butter, 1 tsp vanilla, and the pinch of table salt in an oven-safe dish."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Bake at 325°F for 15–18 minutes. The source likes these a little underdone in the center.",
           "timer_minutes": 16
         }
       ],
@@ -44334,7 +44458,7 @@
         {
           "n": 4,
           "section": "Cook",
-          "text": "Chop the garlic, spring onions and dice the spam into small piece"
+          "text": "Chop the garlic and spring onions, and dice the spam into small pieces."
         },
         {
           "n": 5,
@@ -44350,12 +44474,12 @@
         {
           "n": 7,
           "section": "Cook",
-          "text": "Heat roughly 4-6 tbsp of oil"
+          "text": "Heat about 4–6 tbsp oil until hot."
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "Pour Hot oil over the rice, let the oil sizzle and mix"
+          "text": "Pour the hot oil over the rice, let it sizzle, and mix."
         },
         {
           "n": 9,
@@ -45166,12 +45290,17 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 1/2 cup (62 g) Almond Flour. Grab 1 (50 g) egg. Grab 2 tbsp (28 g) plain Greek yogurt. Grab 1/2 tsp (2 g) baking powder. Have salt ready (none listed in the source; season to taste with table salt if needed)."
+          "text": "Grab 1/2 cup (62 g) almond flour. Grab 1 (50 g) egg. Grab 2 tbsp (28 g) plain Greek yogurt. Grab 1/2 tsp (2 g) baking powder. Have salt ready (none listed in the source; season to taste with table salt if needed)."
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Mix in a microwave safe bowl for 90 seconds. Will be super fluffy. Cut into 2 or 4 pieces depending on thickness desired. Pan fry with a very light coat of oil for 30 seconds on both sides to make it crispy. 😋"
+          "text": "Mix the 1/2 cup (62 g) almond flour, egg, 2 tbsp (28 g) yogurt, 1/2 tsp (2 g) baking powder, and salt if using in a microwave-safe bowl."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Microwave for 90 seconds. It will be very fluffy. Cut into 2 or 4 pieces, depending on how thick you want them. Pan-fry with a very light coat of oil for 30 seconds per side if you want the slices crispy."
         }
       ],
       "calories_per_serving": 450,
@@ -45483,42 +45612,32 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "season with salt, pepper, garlic powder, onion powder"
+          "text": "Bake the 8 biscuits following the package directions."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "each serving includes 1 biscuit and 1 cup of gravy*"
+          "text": "Brown the 2 lb (907 g) turkey sausage in a large pan."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Bake the biscuits following the package directions."
+          "text": "When it is browned, stir in the whole 16 oz (454 g) container of cottage cheese; it melts into a creamy base."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "Brown the turkey sausage in a large pan."
+          "text": "Add the 1/4 cup (31 g) flour and the 3 cups (732 g) milk, and season with onion powder, garlic powder, salt, and plenty of pepper."
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "When it is browned, stir in the whole 16 oz container of cottage cheese; it melts into a creamy base."
-        },
-        {
-          "n": 8,
-          "section": "Cook",
-          "text": "Add the flour and the milk, and season with onion powder, garlic powder, salt and plenty of pepper."
-        },
-        {
-          "n": 9,
-          "section": "Cook",
           "text": "Let it cook and thicken."
         },
         {
-          "n": 10,
-          "section": "Cook",
-          "text": "Split a biscuit in half and top with about 1 cup of the gravy. The creator serves it with over-easy eggs, green onion and Cholula."
+          "n": 8,
+          "section": "Serve",
+          "text": "Split a biscuit in half and top with about 1 cup of the gravy. Each serving is 1 biscuit and 1 cup of gravy. The creator serves it with over-easy eggs, green onion, and Cholula."
         }
       ],
       "calories_per_serving": 450,
@@ -46638,45 +46757,39 @@
         {
           "n": 5,
           "section": "Cook",
-          "text": "Wrap in paper towel, microwave 1:15, flip and microwave another 1:15. It should be defrosted but not warmed all the way through. Add to oven or air fryer at 400 degrees until tortilla begins to brown and is slightly crispy, 6-10 minutes (will be faster in air fryer)",
-          "timer_minutes": 8
+          "text": "Put the chicken thighs in the slow cooker with the taco seasoning, lime juice, chicken bouillon and green enchilada sauce, plus garlic and salt to taste. Mix well."
         },
         {
           "n": 6,
           "section": "Cook",
-          "text": "These will stay good in the freezer for 3+ months!"
+          "text": "Slow cook on High for 2–3 hours or Low for 3–4 hours, then shred.",
+          "timer_minutes": 150
         },
         {
           "n": 7,
           "section": "Cook",
-          "text": "Put the chicken thighs in the slow cooker with the taco seasoning, lime juice, chicken bouillon and green enchilada sauce, plus garlic and salt to taste. Mix well."
+          "text": "Add the RightRice and 2 cups (474 g) water, cover and cook about 20 minutes, until the rice is cooked. (If using regular white rice, cook about 400 g dry rice separately.)",
+          "timer_minutes": 20
         },
         {
           "n": 8,
           "section": "Cook",
-          "text": "Slow cook on High for 2-3 hours or Low for 3-4 hours, then shred.",
-          "timer_minutes": 150
+          "text": "Stir in the tomatoes, jalapeños, onions, cilantro and lime juice, then the Greek yogurt, cheddar and mozzarella, until combined."
         },
         {
           "n": 9,
           "section": "Cook",
-          "text": "Add the RightRice and water, cover and cook about 20 minutes, until the rice is cooked. (If using regular white rice, cook about 400 g dry rice separately.)",
-          "timer_minutes": 20
+          "text": "If the filling is hot or loose, chill it until thick. Weigh the filling and divide by 18, then fill and roll the tortillas."
         },
         {
           "n": 10,
           "section": "Cook",
-          "text": "Stir in the tomatoes, jalapeños, onions, cilantro and lime juice, then the Greek yogurt, cheddar and mozzarella, until combined."
+          "text": "Freeze for up to 3 months."
         },
         {
           "n": 11,
-          "section": "Cook",
-          "text": "If the filling is hot or loose, chill it until thick. Weigh the filling and divide by 18, then fill and roll the tortillas."
-        },
-        {
-          "n": 12,
-          "section": "Cook",
-          "text": "Freeze for up to 3 months. To reheat: wrap in a paper towel, microwave 1:15, flip and microwave another 1:15, then crisp in a 400°F oven or air fryer for 6-10 minutes.",
+          "section": "Reheat",
+          "text": "To reheat: wrap in a paper towel, microwave 1:15, flip and microwave another 1:15 (it should be defrosted but not warmed all the way through), then crisp in a 400°F oven or air fryer for 6–10 minutes, until the tortilla begins to brown.",
           "timer_minutes": 8
         }
       ],
@@ -47598,7 +47711,7 @@
         {
           "n": 1,
           "section": "Mise en place",
-          "text": "Grab 400 F for 1 Hour. Grab 10 (1200 g) Chicken Thighs. Grab 1 (150 g) Bell Pepper. Grab 3 Habanero Peppers. Grab 1 Whole Branch of Cilantro."
+          "text": "Grab 10 (1200 g) chicken thighs. Grab 1 (150 g) bell pepper. Grab 3 habanero peppers. Grab 1 whole branch of cilantro."
         },
         {
           "n": 2,

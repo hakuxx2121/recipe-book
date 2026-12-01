@@ -11,17 +11,11 @@ html, body, #app {
 }
 body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
 
-.cta-bar {
-  bottom: 0;
-  padding-bottom: calc(12px + env(safe-area-inset-bottom));
-  background: var(--bg);
-}
 .tabbar {
   bottom: 0;
   padding-bottom: env(safe-area-inset-bottom);
   height: calc(var(--tab) + env(safe-area-inset-bottom));
 }
-.cook-exit { padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
 
 .about-btn {
   color: var(--accent);
@@ -45,3 +39,11 @@ body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inse
 .about-lead { color: var(--muted); margin: 0 0 16px; }
 
 .top-actions { display: flex; align-items: center; gap: 8px; }
+
+@media (min-width: 1024px) {
+  .tabbar {
+    bottom: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    height: calc(var(--tab) + env(safe-area-inset-bottom));
+  }
+}

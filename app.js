@@ -4,6 +4,68 @@ const DATA_CANDIDATES = ["./recipes.json"];
 const FAV_KEY = "recipe-app:favorites";
 const CHECK_KEY = "recipe-app:checked:";
 const SERV_KEY = "recipe-app:servings:";
+const FILTER_KEY = "recipe-app:filters";
+
+// Curated from recipe tags. Within a group, picks are OR; across groups, AND.
+const FILTER_GROUPS = [
+  {
+    id: "meal",
+    label: "Meal type",
+    options: [
+      { id: "breakfast", label: "Breakfast", tags: ["breakfast"] },
+      { id: "dinner", label: "Lunch & dinner", tags: ["dinner"] },
+      { id: "snack", label: "Snack", tags: ["snack", "appetizer"] },
+      { id: "dessert", label: "Dessert", tags: ["dessert"] },
+      { id: "side", label: "Side", tags: ["side"] },
+    ],
+  },
+  {
+    id: "protein",
+    label: "Protein",
+    options: [
+      { id: "chicken", label: "Chicken", tags: ["chicken"] },
+      { id: "beef", label: "Beef", tags: ["beef"] },
+      { id: "pork", label: "Pork", tags: ["pork"] },
+      { id: "seafood", label: "Seafood", tags: ["seafood", "fish", "shrimp", "salmon"] },
+      { id: "vegetarian", label: "Vegetarian", tags: ["vegetarian", "vegan"] },
+      { id: "eggs", label: "Eggs", tags: ["eggs"] },
+    ],
+  },
+  {
+    id: "style",
+    label: "Style",
+    options: [
+      { id: "meal-prep", label: "Meal prep", tags: ["meal prep"] },
+      { id: "high-protein", label: "High protein", tags: ["high protein"] },
+      { id: "quick", label: "Quick", tags: ["quick", "no cook"] },
+    ],
+  },
+  {
+    id: "cuisine",
+    label: "Cuisine",
+    more: true,
+    options: [
+      { id: "indian", label: "Indian", tags: ["indian"] },
+      { id: "asian", label: "Asian", tags: ["asian", "chinese", "korean", "japanese", "thai"] },
+      { id: "mexican", label: "Mexican", tags: ["mexican"] },
+      { id: "middle-eastern", label: "Middle Eastern", tags: ["middle eastern"] },
+      { id: "jamaican", label: "Jamaican", tags: ["jamaican"] },
+    ],
+  },
+  {
+    id: "method",
+    label: "Method",
+    more: true,
+    options: [
+      { id: "baking", label: "Baking", tags: ["baking", "bake"] },
+      { id: "air-fryer", label: "Air fryer", tags: ["air fryer"] },
+      { id: "sheet-pan", label: "Sheet pan", tags: ["sheet pan"] },
+      { id: "slow-cooker", label: "Slow cooker", tags: ["slow cooker", "crockpot"] },
+      { id: "one-pot", label: "One pot", tags: ["one pot", "instant pot", "pressure cooker"] },
+    ],
+  },
+];
+const FILTER_OPTION_IDS = new Set(FILTER_GROUPS.flatMap((g) => g.options.map((o) => o.id)));
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
@@ -11,9 +73,19 @@ const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 let recipes = [];
 let favs = new Set(loadJson(FAV_KEY, []));
 let query = "";
-let activeTags = new Set();
+let activeFilters = new Set((loadJson(FILTER_KEY, []) || []).filter((id) => FILTER_OPTION_IDS.has(id)));
+let sheetOpen = false;
+let draftFilters = new Set();
+let openDrop = null;
 let route = { name: "browse" };
-let awakeHintOn = true;
+
+const QUICK_FILTERS = [
+  { id: "breakfast", label: "Breakfast" },
+  { id: "dinner", label: "Dinner" },
+  { id: "high-protein", label: "High protein" },
+  { id: "meal-prep", label: "Meal prep" },
+];
+const FILTER_ICON = '<svg class="filter-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 5 21 5 14 13 14 20 10 22 10 13 3 5"/></svg>';
 
 function loadJson(key, fallback) {
   try {
@@ -161,38 +233,162 @@ function matchesQuery(r) {
   return blob.includes(q);
 }
 
+function recipeHasOption(r, opt) {
+  const tags = r.tags || [];
+  return opt.tags.some((t) => tags.includes(t));
+}
+function optionById(id) {
+  for (const group of FILTER_GROUPS) {
+    const hit = group.options.find((o) => o.id === id);
+    if (hit) return hit;
+  }
+  return null;
+}
+function selectedInGroupFrom(group, set) {
+  return group.options.filter((o) => set.has(o.id));
+}
+function selectedInGroup(group) {
+  return selectedInGroupFrom(group, activeFilters);
+}
+function matchesFiltersFrom(r, set) {
+  for (const group of FILTER_GROUPS) {
+    const sel = selectedInGroupFrom(group, set);
+    if (!sel.length) continue;
+    if (!sel.some((o) => recipeHasOption(r, o))) return false;
+  }
+  return true;
+}
+function matchesFilters(r) {
+  return matchesFiltersFrom(r, activeFilters);
+}
+function setFilters(next) {
+  activeFilters = next;
+  saveJson(FILTER_KEY, [...activeFilters]);
+}
+function toggleInSet(set, id) {
+  const next = new Set(set);
+  if (next.has(id)) next.delete(id);
+  else next.add(id);
+  return next;
+}
+
 function filtered(list, { favOnly = false, tags = true } = {}) {
   return list.filter((r) => {
     if (favOnly && !favs.has(r.id)) return false;
-    if (tags && activeTags.size) {
-      for (const t of activeTags) if (!r.tags.includes(t)) return false;
-    }
+    if (tags && !matchesFilters(r)) return false;
     return matchesQuery(r);
   });
 }
 
-function chipModel(favOnly) {
+function filterCountsFrom(set, favOnly) {
   const tab = favOnly ? recipes.filter((r) => favs.has(r.id)) : recipes;
   const searched = tab.filter(matchesQuery);
-  const tagSet = new Set();
-  tab.forEach((r) => r.tags.forEach((t) => tagSet.add(t)));
   const counts = {};
-  for (const t of tagSet) {
-    counts[t] = searched.filter((r) => {
-      for (const s of activeTags) {
-        if (s !== t && !r.tags.includes(s)) return false;
-      }
-      return r.tags.includes(t);
-    }).length;
+  for (const group of FILTER_GROUPS) {
+    for (const opt of group.options) {
+      counts[opt.id] = searched.filter((r) => {
+        if (!recipeHasOption(r, opt)) return false;
+        for (const g of FILTER_GROUPS) {
+          if (g.id === group.id) continue;
+          const sel = selectedInGroupFrom(g, set);
+          if (sel.length && !sel.some((o) => recipeHasOption(r, o))) return false;
+        }
+        return true;
+      }).length;
+    }
   }
-  const tags = [...tagSet]
-    .filter((t) => activeTags.has(t) || counts[t] > 0)
-    .sort((a, b) => {
-      const sa = isSourceTag(a), sb = isSourceTag(b);
-      if (sa !== sb) return sa ? 1 : -1;
-      return (counts[b] - counts[a]) || a.localeCompare(b);
-    });
-  return { tags, counts };
+  return counts;
+}
+function resultCountFrom(set, favOnly) {
+  const tab = favOnly ? recipes.filter((r) => favs.has(r.id)) : recipes;
+  return tab.filter((r) => matchesFiltersFrom(r, set) && matchesQuery(r)).length;
+}
+
+function renderCheckList(group, set, counts, attr) {
+  const opts = group.options.filter((o) => set.has(o.id) || (counts[o.id] || 0) > 0);
+  if (!opts.length) return `<p class="filter-empty-group">Nothing in this group matches.</p>`;
+  return opts.map((o) => {
+    const on = set.has(o.id);
+    const n = counts[o.id] || 0;
+    return `<label class="filter-check${on ? " on" : ""}">
+      <input type="checkbox" ${attr}="${escapeAttr(o.id)}" ${on ? "checked" : ""}>
+      <span class="filter-check-label">${escapeHtml(o.label)}</span>
+      <span class="filter-check-n">${n}</span>
+    </label>`;
+  }).join("");
+}
+
+function renderDropPanel(group, favOnly) {
+  const counts = filterCountsFrom(activeFilters, favOnly);
+  return `<div class="filter-drop-panel" role="listbox" aria-label="${escapeAttr(group.label)}">
+    ${renderCheckList(group, activeFilters, counts, "data-toggle-filter")}
+  </div>`;
+}
+
+function renderFilterSheet(favOnly) {
+  const counts = filterCountsFrom(draftFilters, favOnly);
+  const n = resultCountFrom(draftFilters, favOnly);
+  const applyLabel = n === 0 ? "No recipes match" : `Show ${n} ${n === 1 ? "recipe" : "recipes"}`;
+  const groups = FILTER_GROUPS.map((g) => `
+    <section class="filter-sheet-group" aria-labelledby="fs-${g.id}">
+      <h3 class="filter-label" id="fs-${g.id}">${escapeHtml(g.label)}</h3>
+      ${renderCheckList(g, draftFilters, counts, "data-toggle-draft")}
+    </section>`).join("");
+  return `<div class="filter-sheet-root">
+    <div class="filter-scrim" data-close-filters></div>
+    <div class="filter-sheet" role="dialog" aria-modal="true" aria-labelledby="filter-sheet-title" tabindex="-1">
+      <div class="filter-sheet-handle" aria-hidden="true"></div>
+      <header class="filter-sheet-head">
+        <h2 id="filter-sheet-title">Filters</h2>
+        <button type="button" class="text-btn" data-clear-draft ${draftFilters.size ? "" : "disabled"}>Clear all</button>
+      </header>
+      <div class="filter-sheet-body">${groups}</div>
+      <footer class="filter-sheet-foot">
+        <button type="button" class="filter-apply" data-apply-filters ${n === 0 ? "disabled" : ""}>${escapeHtml(applyLabel)}</button>
+      </footer>
+    </div>
+  </div>`;
+}
+
+function filterBar(favOnly) {
+  const counts = filterCountsFrom(activeFilters, favOnly);
+  const nOn = activeFilters.size;
+  const quick = QUICK_FILTERS.map((q) => {
+    const on = activeFilters.has(q.id);
+    const n = counts[q.id] || 0;
+    if (!on && n === 0) return "";
+    return `<button type="button" class="filter-quick-chip${on ? " on" : ""}" data-quick="${escapeAttr(q.id)}" aria-pressed="${on}">${escapeHtml(q.label)}</button>`;
+  }).join("");
+  const drops = FILTER_GROUPS.map((g) => {
+    const sel = selectedInGroupFrom(g, activeFilters);
+    const open = openDrop === g.id;
+    const label = sel.length === 1 ? sel[0].label : g.label;
+    return `<div class="filter-drop-wrap">
+      <button type="button" class="filter-drop-btn${sel.length ? " on" : ""}" data-open-drop="${escapeAttr(g.id)}" aria-expanded="${open}" aria-haspopup="listbox">
+        <span>${escapeHtml(label)}</span>
+        ${sel.length > 1 ? `<span class="filter-badge">${sel.length}</span>` : ""}
+        <span class="filter-caret" aria-hidden="true"></span>
+      </button>
+    </div>`;
+  }).join("");
+  const pills = [...activeFilters].map((id) => {
+    const o = optionById(id);
+    if (!o) return "";
+    return `<button type="button" class="filter-pill" data-remove-filter="${escapeAttr(id)}" aria-label="Remove ${escapeAttr(o.label)} filter">${escapeHtml(o.label)}<span aria-hidden="true">×</span></button>`;
+  }).join("");
+  const openGroup = FILTER_GROUPS.find((g) => g.id === openDrop);
+  return `<div class="filters" aria-label="Filter recipes">
+    <div class="filter-toolbar">
+      <button type="button" class="filter-open-btn${nOn ? " on" : ""}" data-open-filters aria-haspopup="dialog" aria-expanded="${sheetOpen}">
+        ${FILTER_ICON}<span>Filters</span>
+        ${nOn ? `<span class="filter-badge">${nOn}</span>` : ""}
+      </button>
+      <div class="filter-quick" role="list">${quick}</div>
+      <div class="filter-drops">${drops}</div>
+    </div>
+    ${nOn ? `<div class="filter-applied" aria-label="Applied filters">${pills}<button type="button" class="text-btn filter-clear-all" data-clear-cats>Clear all</button></div>` : ""}
+    ${openGroup ? renderDropPanel(openGroup, favOnly) : ""}
+  </div>`;
 }
 
 function stepIngredients(recipe, step) {
@@ -239,17 +435,13 @@ function parseRoute() {
   if (parts[0] === "favorites") return { name: "favorites" };
   if (parts[0] === "about" || parts[0] === "credits") return { name: "about" };
   if (parts[0] === "r" && parts[1]) return { name: "detail", id: decodeURIComponent(parts[1]) };
-  if (parts[0] === "cook" && parts[1]) {
-    return { name: "cook", id: decodeURIComponent(parts[1]), step: Math.max(1, parseInt(parts[2] || "1", 10) || 1) };
-  }
+  // Old cook-mode links land on the recipe page (cook mode was removed).
+  if (parts[0] === "cook" && parts[1]) return { name: "detail", id: decodeURIComponent(parts[1]), legacyCook: true };
   return { name: "browse" };
 }
 let listHash = "#/";
 function go(hash) {
-  // Cook-mode moves (step to step, closing cook) replace history so Back never loops into cook.
-  const fromCook = location.hash.startsWith("#/cook/");
-  if (fromCook) location.replace(hash);
-  else location.hash = hash;
+  location.hash = hash;
 }
 
 function findRecipe(id) {
@@ -295,15 +487,6 @@ function heartBtn(id, extra = "") {
   </button>`;
 }
 
-function chips(tags, counts) {
-  if (!tags.length) return "";
-  return `<div class="chips" role="list" aria-label="Filter by tag">${tags.map((t) => {
-    const on = activeTags.has(t);
-    const n = counts[t] || 0;
-    return `<button type="button" class="chip ${on ? "on" : ""}" role="listitem" data-tag="${escapeAttr(t)}" aria-pressed="${on}">${escapeHtml(t)}<span class="chip-n">${n}</span></button>`;
-  }).join("")}</div>`;
-}
-
 function mediaHtml(r, kind) {
   const fill = kind === "detail" ? "detail-hero-fill" : "";
   const fallback = `<div class="${heroClass(r.id)} ${fill}" aria-hidden="true"><span class="hero-letter">${escapeHtml(mono(r.title))}</span></div>`;
@@ -341,7 +524,7 @@ function heroClass(id) {
 }
 
 function cardGrid(list) {
-  if (!list.length) return emptyState(query || activeTags.size ? "No recipes match those filters." : "No recipes yet.");
+  if (!list.length) return emptyState(query || activeFilters.size ? "No recipes match those filters." : "No recipes yet.");
   return `<div class="grid">${list.map((r) => {
     return `<article class="card" data-open="${r.id}">
       <div class="card-media">${mediaHtml(r, "card")}${heartBtn(r.id, "on-media")}</div>
@@ -355,7 +538,7 @@ function cardGrid(list) {
 }
 
 function listRows(list) {
-  if (!list.length) return emptyState(query || activeTags.size ? "No recipes match those filters." : "No recipes yet.");
+  if (!list.length) return emptyState(query || activeFilters.size ? "No recipes match those filters." : "No recipes yet.");
   return `<div class="rows">${list.map((r) => {
     const right = [];
     if (totalMins(r)) right.push(formatMins(totalMins(r)));
@@ -408,8 +591,10 @@ function ingredientList(r) {
       <h3>Ingredients</h3>
       <button type="button" class="text-btn" data-clear-check="${r.id}">Clear checks</button>
     </div>
-    ${groups.map((g) => `<div class="ing-group">
-      <h4 class="ing-sec">${escapeHtml(g.section)}</h4>
+    ${groups.map((g) => {
+      const showSec = groups.length > 1 || (g.section && g.section !== "Ingredients");
+      return `<div class="ing-group">
+      ${showSec ? `<h4 class="ing-sec">${escapeHtml(g.section)}</h4>` : ""}
       ${g.items.map(({ ing, i }) => {
         const key = ingKey(ing, i);
         const on = checked.has(key);
@@ -419,7 +604,8 @@ function ingredientList(r) {
           <span class="ing-text"><span class="ing-amt">${escapeHtml(formatAmount(ing, factor))}</span>${note}</span>
         </label>`;
       }).join("")}
-    </div>`).join("")}
+    </div>`;
+    }).join("")}
   </section>`;
 }
 
@@ -438,10 +624,9 @@ function servingsBar(r) {
 
 function renderBrowse(favOnly) {
   const list = filtered(recipes, { favOnly });
-  const { tags, counts } = chipModel(favOnly);
   const pool = favOnly ? favs.size : recipes.length;
   const title = favOnly ? "Favorites" : (VARIANT === "list" ? "What are we cooking?" : "Recipes");
-  const filtering = !!(query.trim() || activeTags.size);
+  const filtering = !!(query.trim() || activeFilters.size);
   let sub;
   if (favOnly && !favs.size && !filtering) sub = "Tap a heart to save a recipe.";
   else if (filtering) sub = list.length + " of " + pool + (pool === 1 ? " recipe" : " recipes");
@@ -463,12 +648,13 @@ function renderBrowse(favOnly) {
         </div>
         <div class="top-sticky">
           ${searchBar(favOnly ? "Search favorites" : "Search recipes, tags, ingredients")}
-          ${emptyFav ? "" : chips(tags, counts)}
+          ${emptyFav ? "" : filterBar(favOnly)}
         </div>
       </div>
       ${emptyFav ? emptyState("Nothing saved yet. Open a recipe and tap the heart.") : body}
     </main>
-    ${tabBar(favOnly ? "favorites" : "browse")}`;
+    ${tabBar(favOnly ? "favorites" : "browse")}
+    ${sheetOpen ? renderFilterSheet(favOnly) : ""}`;
 }
 
 function renderDetail(r) {
@@ -493,15 +679,54 @@ function renderDetail(r) {
         <div class="detail-tags">${r.tags.map((t) => `<span class="mini-chip">${escapeHtml(t)}</span>`).join("")}</div>
         ${macrosBlock(r)}
         ${servingsBar(r)}
-        ${ingredientList(r)}
+        <div class="detail-split">
+          ${ingredientList(r)}
+          ${stepsList(r)}
+        </div>
         ${sourceLink(r)}
         ${r.notes ? `<section class="notes"><h3>Notes</h3><p>${escapeHtml(r.notes)}</p></section>` : ""}
       </div>
     </main>
-    ${r.steps && r.steps.length ? `<div class="cta-bar">
-      <button type="button" class="cta" data-go="#/cook/${encodeURIComponent(r.id)}/1">Start cooking</button>
-    </div>` : ""}
     <div class="home-pill" aria-hidden="true"></div>`;
+}
+
+function stepsList(r) {
+  if (!r.steps || !r.steps.length) return "";
+  const factor = factorFor(r);
+  let lastSec = null;
+  const items = r.steps.map((step) => {
+    const n = step.n || 0;
+    const text = scaleStepText(step.text || "", r, factor);
+    const used = stepIngredients(r, step);
+    const amounts = used.length
+      ? `<ul class="step-amts">${used.map((ing) => `<li>${escapeHtml(formatAmount(ing, factor))}</li>`).join("")}</ul>`
+      : "";
+    const timer = step.timer_minutes
+      ? `<div class="timer" aria-label="Suggested time">${escapeHtml(formatMins(step.timer_minutes))}</div>`
+      : "";
+    const showSec = step.section && step.section !== lastSec;
+    lastSec = step.section || lastSec;
+    const sec = showSec ? `<h4 class="step-sec">${escapeHtml(step.section)}</h4>` : "";
+    return `<li class="step">
+        ${sec}
+        <div class="step-row">
+          <div class="step-num" aria-hidden="true">${n}</div>
+          <div class="step-main">
+            <p class="step-text">${escapeHtml(text)}</p>
+            ${timer}
+            ${amounts ? `<div class="amts-block"><p class="amts-label">In this step</p>${amounts}</div>` : ""}
+          </div>
+        </div>
+      </li>`;
+  }).join("");
+  const scale = Math.abs(factor - 1) >= 1e-9
+    ? `<p class="scale-note">Amounts scaled to ${getServings(r)} servings (written for ${r.servings}).</p>`
+    : "";
+  return `<section class="steps">
+    <div class="steps-head"><h3>Instructions</h3></div>
+    ${scale}
+    <ol class="step-list">${items}</ol>
+  </section>`;
 }
 
 function sourceLink(r) {
@@ -519,57 +744,8 @@ function sourceLink(r) {
   } catch (e) { return ""; }
   return `<a class="src-link" href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">View original recipe<span>${escapeHtml(host)}</span></a>`;
 }
-function homeIcon() {
-  return `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></svg>`;
-}
 function backIcon() {
   return `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M15.4 4.6 8 12l7.4 7.4 1.4-1.4L10.8 12l6-6z"/></svg>`;
-}
-
-function renderCook(r, stepN) {
-  if (!r || !r.steps.length) return renderMissing();
-  const n = Math.min(Math.max(1, stepN), r.steps.length);
-  const step = r.steps[n - 1];
-  const factor = factorFor(r);
-  const used = stepIngredients(r, step);
-  const text = scaleStepText(step.text || "", r, factor);
-  const prev = n > 1 ? `#/cook/${encodeURIComponent(r.id)}/${n - 1}` : "";
-  const next = n < r.steps.length ? `#/cook/${encodeURIComponent(r.id)}/${n + 1}` : "";
-  const amounts = used.length
-    ? `<ul class="step-amts">${used.map((ing) => `<li>${escapeHtml(formatAmount(ing, factor))}</li>`).join("")}</ul>`
-    : "";
-  const timer = step.timer_minutes
-    ? `<div class="timer" aria-label="Suggested time">${escapeHtml(formatMins(step.timer_minutes))}</div>`
-    : "";
-  return `${statusBar()}
-    <div class="cook">
-      <div class="cook-top">
-        <button type="button" class="icon-btn" data-go="#/r/${encodeURIComponent(r.id)}" aria-label="Close cook mode">${backIcon()}</button>
-        <div class="cook-prog">
-          <span>Step ${n} of ${r.steps.length}</span>
-          <div class="prog" aria-hidden="true"><i style="width:${(n / r.steps.length) * 100}%"></i></div>
-        </div>
-        <button type="button" class="icon-btn" data-go="${listHash}" aria-label="All recipes">${homeIcon()}</button>
-      </div>
-      ${awakeHintOn ? `<p class="awake-hint" role="note">The screen will stay on while you cook. <button type="button" class="text-btn" data-dismiss-awake>Got it</button></p>` : ""}
-      <div class="cook-body">
-        ${step.section ? `<p class="cook-sec">${escapeHtml(step.section)}</p>` : ""}
-        <p class="cook-step">${escapeHtml(text)}</p>
-        ${timer}
-        ${amounts ? `<div class="amts-block"><h3>In this step</h3>${amounts}</div>` : ""}
-        ${factor !== 1 ? `<p class="scale-note">Amounts scaled to ${getServings(r)} servings (written for ${r.servings}).</p>` : ""}
-      </div>
-      <div class="cook-nav">
-        <button type="button" class="btn-back" ${prev ? `data-go="${prev}"` : "disabled"}>Back</button>
-        ${next
-          ? `<button type="button" class="btn-next" data-go="${next}">Next</button>`
-          : `<button type="button" class="btn-next" data-go="#/r/${encodeURIComponent(r.id)}">Done</button>`}
-      </div>
-      <div class="cook-exit">
-        <button type="button" class="text-btn" data-go="${listHash}">Exit to all recipes</button>
-      </div>
-    </div>
-    <div class="home-pill" aria-hidden="true"></div>`;
 }
 
 function renderMissing() {
@@ -584,18 +760,26 @@ function escapeAttr(s) {
 }
 
 function render() {
+  rememberScroll();
   route = parseRoute();
   if (route.name === "browse") listHash = "#/";
   else if (route.name === "favorites") listHash = location.hash || "#/favorites";
   const app = document.getElementById("app");
   document.body.dataset.view = route.name;
   document.body.dataset.variant = VARIANT;
+  if (route.legacyCook && route.id) {
+    const clean = "#/r/" + encodeURIComponent(route.id);
+    if (location.hash !== clean) {
+      location.replace(clean);
+      return;
+    }
+  }
   if (route.name === "favorites") app.innerHTML = renderBrowse(true);
   else if (route.name === "detail") app.innerHTML = renderDetail(findRecipe(route.id));
-  else if (route.name === "cook") app.innerHTML = renderCook(findRecipe(route.id), route.step);
   else if (route.name === "about") app.innerHTML = renderAbout();
   else app.innerHTML = renderBrowse(false);
-  if (window.syncWakeLock) window.syncWakeLock(route.name === "cook");
+  const screen = app.querySelector(".screen");
+  const sheetBody = app.querySelector(".filter-sheet-body");
   const q = $("#q", app);
   if (q) {
     q.addEventListener("input", () => {
@@ -609,6 +793,39 @@ function render() {
       }
     });
   }
+  if (screen && typeof render._scroll === "number") screen.scrollTop = render._scroll;
+  if (sheetBody && typeof render._sheetScroll === "number") sheetBody.scrollTop = render._sheetScroll;
+  if (sheetOpen) {
+    const sheet = app.querySelector(".filter-sheet");
+    if (sheet && render._focusSheet) {
+      sheet.focus();
+      render._focusSheet = false;
+    }
+    document.body.classList.add("filters-open");
+  } else {
+    document.body.classList.remove("filters-open");
+  }
+  const panel = app.querySelector(".filter-drop-panel");
+  const dropBtn = openDrop ? app.querySelector(`[data-open-drop="${openDrop}"]`) : null;
+  const filters = app.querySelector(".filters");
+  if (panel && dropBtn && filters) {
+    const fr = filters.getBoundingClientRect();
+    const br = dropBtn.getBoundingClientRect();
+    const width = panel.offsetWidth;
+    let left = br.left - fr.left;
+    const max = Math.max(0, fr.width - width);
+    if (left > max) left = max;
+    if (left < 0) left = 0;
+    panel.style.left = Math.round(left) + "px";
+  }
+}
+
+function rememberScroll() {
+  const app = document.getElementById("app");
+  const screen = app && app.querySelector(".screen");
+  const sheetBody = app && app.querySelector(".filter-sheet-body");
+  render._scroll = screen ? screen.scrollTop : 0;
+  render._sheetScroll = sheetBody ? sheetBody.scrollTop : 0;
 }
 
 function onClick(e) {
@@ -631,15 +848,63 @@ function onClick(e) {
   }
   const back = e.target.closest("[data-back]");
   if (back) {
-    // Back from a recipe always returns to the list you came from, never into cook mode.
+    // Back from a recipe always returns to the list you came from.
     go(listHash);
     return;
   }
-  const tag = e.target.closest("[data-tag]");
-  if (tag) {
-    const t = tag.dataset.tag;
-    if (activeTags.has(t)) activeTags.delete(t);
-    else activeTags.add(t);
+  if (e.target.closest(".filter-drop-panel")) e.stopPropagation();
+  const openFilters = e.target.closest("[data-open-filters]");
+  if (openFilters) {
+    e.stopPropagation();
+    draftFilters = new Set(activeFilters);
+    sheetOpen = true;
+    openDrop = null;
+    render._focusSheet = true;
+    render();
+    return;
+  }
+  const closeFilters = e.target.closest("[data-close-filters]");
+  if (closeFilters) {
+    sheetOpen = false;
+    draftFilters = new Set();
+    render();
+    return;
+  }
+  const applyFilters = e.target.closest("[data-apply-filters]");
+  if (applyFilters) {
+    if (applyFilters.disabled) return;
+    setFilters(new Set(draftFilters));
+    sheetOpen = false;
+    render();
+    return;
+  }
+  const clearDraft = e.target.closest("[data-clear-draft]");
+  if (clearDraft) {
+    if (clearDraft.disabled) return;
+    draftFilters = new Set();
+    render();
+    return;
+  }
+  const quick = e.target.closest("[data-quick]");
+  if (quick) {
+    setFilters(toggleInSet(activeFilters, quick.dataset.quick));
+    render();
+    return;
+  }
+  const dropBtn = e.target.closest("[data-open-drop]");
+  if (dropBtn) {
+    e.stopPropagation();
+    const id = dropBtn.dataset.openDrop;
+    openDrop = openDrop === id ? null : id;
+    sheetOpen = false;
+    render();
+    return;
+  }
+  const removeFilter = e.target.closest("[data-remove-filter]");
+  if (removeFilter) {
+    const next = new Set(activeFilters);
+    next.delete(removeFilter.dataset.removeFilter);
+    setFilters(next);
     render();
     return;
   }
@@ -649,10 +914,22 @@ function onClick(e) {
     render();
     return;
   }
+  const clearCats = e.target.closest("[data-clear-cats]");
+  if (clearCats) {
+    setFilters(new Set());
+    draftFilters = new Set();
+    sheetOpen = false;
+    openDrop = null;
+    render();
+    return;
+  }
   const clearF = e.target.closest("[data-clear-filters]");
   if (clearF) {
     query = "";
-    activeTags = new Set();
+    setFilters(new Set());
+    draftFilters = new Set();
+    sheetOpen = false;
+    openDrop = null;
     render();
     return;
   }
@@ -669,20 +946,49 @@ function onClick(e) {
     render();
     return;
   }
-  const awake = e.target.closest("[data-dismiss-awake]");
-  if (awake) {
-    awakeHintOn = false;
-    render();
-    return;
-  }
 }
 
 function onChange(e) {
+  const draft = e.target.closest("[data-toggle-draft]");
+  if (draft) {
+    const id = draft.dataset.toggleDraft;
+    if (draft.checked) draftFilters.add(id);
+    else draftFilters.delete(id);
+    draftFilters = new Set(draftFilters);
+    render();
+    return;
+  }
+  const filt = e.target.closest("[data-toggle-filter]");
+  if (filt) {
+    e.stopPropagation();
+    setFilters(toggleInSet(activeFilters, filt.dataset.toggleFilter));
+    render();
+    return;
+  }
   const ck = e.target.closest("[data-check]");
   if (ck) {
     toggleChecked(ck.dataset.check, ck.dataset.ckey);
     const lab = ck.closest(".ing");
     if (lab) lab.classList.toggle("checked", ck.checked);
+  }
+}
+
+function onDocClick(e) {
+  if (!openDrop) return;
+  if (e.target.closest && e.target.closest(".filter-drop-wrap")) return;
+  openDrop = null;
+  render();
+}
+
+function onKeydown(e) {
+  if (e.key !== "Escape") return;
+  if (sheetOpen) {
+    sheetOpen = false;
+    draftFilters = new Set();
+    render();
+  } else if (openDrop) {
+    openDrop = null;
+    render();
   }
 }
 
@@ -709,6 +1015,8 @@ function bootError(err) {
 
 document.getElementById("app").addEventListener("click", onClick);
 document.getElementById("app").addEventListener("change", onChange);
+document.addEventListener("click", onDocClick);
+document.addEventListener("keydown", onKeydown);
 window.addEventListener("hashchange", render);
 
 window.imgFallback = function (el) {
@@ -777,26 +1085,3 @@ function renderAbout() {
     .catch(() => { window.CREDITS = []; });
 })();
 
-(function wakeLock() {
-  let lock = null;
-  async function release() {
-    if (!lock) return;
-    try { await lock.release(); } catch (e) {}
-    lock = null;
-  }
-  async function request() {
-    if (!("wakeLock" in navigator)) return;
-    try { lock = await navigator.wakeLock.request("screen"); }
-    catch (e) { lock = null; }
-  }
-  window.syncWakeLock = function (on) {
-    if (on) request();
-    else release();
-  };
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible" && window.syncWakeLock) {
-      const h = location.hash || "";
-      if (h.indexOf("#/cook/") === 0) window.syncWakeLock(true);
-    }
-  });
-})();
