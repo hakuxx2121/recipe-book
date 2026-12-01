@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "recipes": [
     {
       "id": "sweet-and-sticky-chicken",
@@ -45181,6 +45181,2782 @@
       "source": "Instagram post by @tiffanyymagee",
       "image": "images/90-second-microwave-bread.jpg",
       "url": "https://www.instagram.com/p/Bo7283tBWQm/"
+    },
+    {
+      "id": "moong-dal-chilla-lentil-pancakes",
+      "title": "Moong Dal Chilla (Lentil Pancakes)",
+      "tags": [
+        "dessert",
+        "breakfast",
+        "indian",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 14,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 200,
+          "item": "moong dal",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 3.1,
+          "item": "fresh ginger",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 5.0,
+          "item": "green chilli, chopped",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Pinch of turmeric (haldi)",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Pinch of hing",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 6.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "chat masala",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 118,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 0.3,
+          "item": "cilantro",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1 cup (200 g) moong dal. Grab 1 tsp (3.1 g) fresh ginger. Grab 1 (5 g) green chilli, chopped. Have Pinch of turmeric (haldi) ready (amount not given). Have Pinch of hing ready (amount not given)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1 tsp (6 g) table salt (source did not name a salt type, so this book assumes table salt). Grab 1 tsp (2.5 g) chat masala. Grab 1/2 cup (118 g) water. Grab 1 tsp (0.3 g) cilantro."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Wash the moong dal 3-4 times and soak it overnight. Drain."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Put it in a food processor with the ginger, green chilli, turmeric, hing, salt and chaat masala and blend fine, adding about 1/2 cup water. Add a little more water if needed to get a pourable batter."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Heat a pan on medium-high until nice and hot and grease it with a little ghee."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Spread a ladle of batter with a light hand, sprinkle cilantro on top and drizzle a little ghee."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Flip, cook until slightly crisp, and serve."
+        }
+      ],
+      "calories_per_serving": 235,
+      "protein_g_per_serving": 16,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values. Salt: table salt 6 g. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; estimated for this book.",
+      "source": "Instagram reel by @frommaskitchen",
+      "image": "images/moong-dal-chilla-lentil-pancakes.jpg",
+      "url": "https://www.instagram.com/reel/DGCrju-xk2H/"
+    },
+    {
+      "id": "high-protein-tofu-rotis",
+      "title": "High-Protein Tofu Rotis",
+      "tags": [
+        "tofu",
+        "dinner",
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 8,
+      "prep_minutes": 12,
+      "cook_minutes": 38,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 4.2,
+          "unit": "oz",
+          "grams": 120,
+          "item": "whole wheat flour",
+          "note": "120 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.5,
+          "unit": "oz",
+          "grams": 100,
+          "item": "extra firm tofu (I use Trader Joe’s high protein tofu)",
+          "note": "100 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 118,
+          "item": "water (more if dough is dry, but use it sparingly)",
+          "note": ""
+        },
+        {
+          "section": "Salt",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "salt",
+          "note": "none listed in the source; season to taste with table salt if needed"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 4.2 oz (120 g) whole wheat flour (120 g in source). Grab 3 1/2 oz (100 g) extra firm tofu (I use Trader Joe’s high protein tofu) (100 g in source). Grab 1/2 cup (118 g) water (more if dough is dry, but use it sparingly). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Blend the tofu with the water."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Add the mixture to the whole wheat flour with some salt and knead for 7-8 minutes.",
+          "timer_minutes": 8
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Let the dough rest for about 30 minutes; it should be soft.",
+          "timer_minutes": 30
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Divide and roll each roti out as thin as possible."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Cook on a cast iron pan, then finish over the stove flame."
+        }
+      ],
+      "calories_per_serving": 75,
+      "protein_g_per_serving": 4,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values. Salt: none listed in the source. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. The caption says the recipe makes 8 rotis; the voiceover says to divide the dough into 6.",
+      "source": "Instagram reel by @anupriya.vats",
+      "image": "images/high-protein-tofu-rotis.jpg",
+      "url": "https://www.instagram.com/reel/DV6q-Z5uILz/"
+    },
+    {
+      "id": "high-protein-biscuits-and-sausage-gravy",
+      "title": "High-Protein Biscuits and Sausage Gravy",
+      "tags": [
+        "high protein",
+        "from Instagram"
+      ],
+      "servings": 8,
+      "prep_minutes": 13,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 16.0,
+          "unit": "oz",
+          "grams": 454,
+          "item": "low fat Good Culture cottage cheese",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 31,
+          "item": "All-purpose flour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "cup",
+          "grams": 732,
+          "item": "low fat ultrafiltered milk",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "lb",
+          "grams": 907,
+          "item": "ground turkey sausage",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 8,
+          "unit": "each",
+          "grams": null,
+          "item": "Pillsbury Grands buttermilk biscuits (8-count can)",
+          "note": "1 per serving"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "",
+          "grams": null,
+          "item": "pepper, garlic powder and onion powder",
+          "note": "amounts not given"
+        },
+        {
+          "section": "Salt",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "salt",
+          "note": "none listed in the source; season to taste with table salt if needed"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 16 oz (454 g) low fat Good Culture cottage cheese. Grab 1/4 cup (31 g) All-purpose flour. Grab 3 cup (732 g) low fat ultrafiltered milk. Grab 2 lb (907 g) ground turkey sausage. Grab 8 Pillsbury Grands buttermilk biscuits (8-count can) (1 per serving)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Have pepper, garlic powder and onion powder ready (amounts not given). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "season with salt, pepper, garlic powder, onion powder"
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "each serving includes 1 biscuit and 1 cup of gravy*"
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Bake the biscuits following the package directions."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Brown the turkey sausage in a large pan."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "When it is browned, stir in the whole 16 oz container of cottage cheese; it melts into a creamy base."
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Add the flour and the milk, and season with onion powder, garlic powder, salt and plenty of pepper."
+        },
+        {
+          "n": 9,
+          "section": "Cook",
+          "text": "Let it cook and thicken."
+        },
+        {
+          "n": 10,
+          "section": "Cook",
+          "text": "Split a biscuit in half and top with about 1 cup of the gravy. The creator serves it with over-easy eggs, green onion and Cholula."
+        }
+      ],
+      "calories_per_serving": 450,
+      "protein_g_per_serving": 40,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 450 kcal and 40 g protein per serving. Salt: none listed in the source. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @smaller_sam.pcos",
+      "image": "images/high-protein-biscuits-and-sausage-gravy.jpg",
+      "url": "https://www.instagram.com/reel/DUMkQenjZgt/"
+    },
+    {
+      "id": "2-minute-microwave-broccoli-bread",
+      "title": "2-Minute Microwave Broccoli Bread",
+      "tags": [
+        "eggs",
+        "baking",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 12,
+      "cook_minutes": 2,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": null,
+          "item": "broccoli florets",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 50,
+          "item": "egg",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "oat flour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 2.0,
+          "item": "baking powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Pinch of table salt",
+          "note": "amount not given; source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 3 broccoli florets. Grab 1 (50 g) egg. Grab 2 tbsp (16 g) oat flour. Grab 1/2 tsp (2 g) baking powder. Have Pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt)."
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Blitz the broccoli florets in a food processor until fine."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Add the egg, oat flour, salt and baking powder and blend again until combined."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Pour into a microwave-safe container greased with olive oil."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Microwave for 2 minutes. It rises and releases easily.",
+          "timer_minutes": 2
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Slice in half and fill as you like (the creator used salad and cheese). You can also toast it."
+        }
+      ],
+      "calories_per_serving": 135,
+      "protein_g_per_serving": 8,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: broccoli florets. Salt: Pinch of table salt (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Caption and voiceover are in Portuguese; translated for this book.",
+      "source": "Instagram reel by @jarllesgois",
+      "image": "images/2-minute-microwave-broccoli-bread.jpg",
+      "url": "https://www.instagram.com/reel/DT04LlYkVC1/"
+    },
+    {
+      "id": "flourless-high-protein-chicken-calzone",
+      "title": "Flourless High-Protein Chicken Calzone",
+      "tags": [
+        "chicken",
+        "eggs",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 14,
+      "cook_minutes": 15,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 450,
+          "item": "chicken breasts, ground",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 29,
+          "item": "cream cheese",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "slices mozzarella",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 120,
+          "item": "tomato, sliced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "slices cooked ham",
+          "note": ""
+        },
+        {
+          "section": "Coating",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 50,
+          "item": "egg, beaten",
+          "note": ""
+        },
+        {
+          "section": "Coating",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 100,
+          "item": "grated Parmesan",
+          "note": "100 g in source"
+        },
+        {
+          "section": "Salt",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "salt",
+          "note": "none listed in the source; season to taste with table salt if needed"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 2 (450 g) chicken breasts, ground. Grab 2 tbsp (29 g) cream cheese. Grab 2 slices mozzarella. Grab 1 (120 g) tomato, sliced. Grab 2 slices cooked ham."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1 (50 g) egg, beaten. Grab 1 cup (100 g) grated Parmesan (100 g in source). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Spread the ground chicken on baking paper and shape it into a round."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Add the cream cheese, tomato slices, cooked ham and mozzarella, then fold it closed like an envelope."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Coat with the beaten egg and the grated Parmesan."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Air fry for 15 minutes at 195°C (383°F), or bake for 20 minutes at 195°C.",
+          "timer_minutes": 15
+        }
+      ],
+      "calories_per_serving": 580,
+      "protein_g_per_serving": 75,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: slices mozzarella, slices cooked ham. Salt: none listed in the source. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Caption and voiceover are in Spanish; translated for this book.",
+      "source": "Instagram reel by @ma_petite_bouchee",
+      "image": "images/flourless-high-protein-chicken-calzone.jpg",
+      "url": "https://www.instagram.com/reel/DQjWu6kjSbW/"
+    },
+    {
+      "id": "bacon-smashed-potatoes",
+      "title": "Bacon Smashed Potatoes",
+      "tags": [
+        "pork",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 47,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "lb",
+          "grams": 454,
+          "item": "red baby potatoes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "olive oil, to coat",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "table salt and pepper",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "lb",
+          "grams": 227,
+          "item": "bacon",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 40,
+          "item": "shallot, minced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 5.0,
+          "unit": "each",
+          "grams": 20,
+          "item": "garlic cloves, minced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 20,
+          "item": "maple syrup",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "Dijon mustard",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "lemon, juiced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 450,
+          "item": "green onions, thinly sliced",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1 lb (454 g) red baby potatoes. Have olive oil, to coat ready (amount not given). Have table salt and pepper ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 1/2 lb (227 g) bacon. Grab 1 (40 g) shallot, minced."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 5 (20 g) garlic cloves, minced. Grab 1 tbsp (20 g) maple syrup. Grab 1 tbsp Dijon mustard. Grab 1/2 lemon, juiced. Grab 3 (450 g) green onions, thinly sliced."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Preheat the oven to 400°F."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Boil a medium pot of water and season with a few large pinches of salt. Add the potatoes and boil until fork-tender, 14-20 minutes. Drain and dry.",
+          "timer_minutes": 17
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Smash each potato with a flat object like a bench scraper. Place on a parchment-lined sheet tray. Coat each side with an even layer of olive oil, salt, and pepper."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Roast for 20 minutes, flip, and roast another 10-20 minutes until crispy.",
+          "timer_minutes": 20
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Add the bacon to a large pan over medium heat. Cook until crispy, about 5-10 minutes per side. Remove the bacon and set aside.",
+          "timer_minutes": 8
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Add the shallot to the pan over medium heat, salt, and cook for 2 minutes. Stir in the garlic and saute for another 2 minutes. Turn off the heat and transfer the bacon fat and shallot-garlic mixture to a bowl.",
+          "timer_minutes": 2
+        },
+        {
+          "n": 9,
+          "section": "Cook",
+          "text": "Whisk the maple syrup and Dijon into the bowl, then whisk in the lemon juice until smooth. Season with salt and pepper to taste."
+        },
+        {
+          "n": 10,
+          "section": "Cook",
+          "text": "Pour the vinaigrette over the crispy smashed potatoes and garnish with the green onions and the cooked bacon, crumbled or chopped. Enjoy."
+        }
+      ],
+      "calories_per_serving": 390,
+      "protein_g_per_serving": 11,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Dijon mustard, lemon, juiced. Salt: table salt and pepper (to taste). Recipe from the creator's blog, linked in the post. Servings not stated in the source; estimated for this book.",
+      "source": "Instagram reel by @kellyscleankitchen; recipe from the creator's blog, https://kellyscleankitchen.com/2025/06/04/bacon-smashed-potatoes/",
+      "image": "images/bacon-smashed-potatoes.jpg",
+      "url": "https://www.instagram.com/reel/DKe5qmyxf5l/"
+    },
+    {
+      "id": "chipotle-honey-chicken-bowl",
+      "title": "Chipotle Honey Chicken Bowl",
+      "tags": [
+        "chicken",
+        "rice",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 23,
+      "cook_minutes": 20,
+      "marinate_minutes": 30,
+      "ingredients": [
+        {
+          "section": "Chicken Marinade",
+          "qty": 2.0,
+          "unit": "lb",
+          "grams": 907,
+          "item": "boneless, skinless chicken thighs",
+          "note": ""
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": null,
+          "item": "chipotle peppers in adobo sauce",
+          "note": "2-3 in source"
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 12,
+          "item": "garlic cloves, crushed",
+          "note": ""
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "oregano",
+          "note": ""
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "cumin",
+          "note": ""
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "lime, juiced",
+          "note": ""
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 12.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "black pepper",
+          "note": ""
+        },
+        {
+          "section": "Chicken Marinade",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 54,
+          "item": "neutral oil",
+          "note": ""
+        },
+        {
+          "section": "For the next step",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "chipotle peppers in adobo sauce",
+          "note": ""
+        },
+        {
+          "section": "For the next step",
+          "qty": 0,
+          "unit": "",
+          "grams": null,
+          "item": "honey",
+          "note": "\"1/4\" in source with no unit; the voiceover calls it \"a mountain of honey\""
+        },
+        {
+          "section": "For the next step",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "lime, juiced",
+          "note": ""
+        },
+        {
+          "section": "For the next step",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "paprika",
+          "note": ""
+        },
+        {
+          "section": "Mild Salsa",
+          "qty": 5.5,
+          "unit": "each",
+          "grams": 660,
+          "item": "plum tomatoes, deseeded and diced",
+          "note": "5-6 in source"
+        },
+        {
+          "section": "Mild Salsa",
+          "qty": 0.25,
+          "unit": "each",
+          "grams": 38,
+          "item": "red onion, diced",
+          "note": ""
+        },
+        {
+          "section": "Mild Salsa",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 3.0,
+          "item": "cilantro, chopped",
+          "note": ""
+        },
+        {
+          "section": "Mild Salsa",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "jalapeño, diced Juice from 1/2 lime",
+          "note": ""
+        },
+        {
+          "section": "Corn Salsa",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 140,
+          "item": "frozen white corn",
+          "note": ""
+        },
+        {
+          "section": "Corn Salsa",
+          "qty": 0.25,
+          "unit": "each",
+          "grams": 38,
+          "item": "red onion, diced",
+          "note": ""
+        },
+        {
+          "section": "Corn Salsa",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 3.0,
+          "item": "cilantro, chopped",
+          "note": ""
+        },
+        {
+          "section": "Corn Salsa",
+          "qty": 0.25,
+          "unit": "each",
+          "grams": 3.5,
+          "item": "jalapeño, diced",
+          "note": ""
+        },
+        {
+          "section": "Corn Salsa",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "roasted poblano pepper, diced",
+          "note": ""
+        },
+        {
+          "section": "Guacamole",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "ripe hass avocados",
+          "note": ""
+        },
+        {
+          "section": "Guacamole",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 40,
+          "item": "red onion, diced",
+          "note": ""
+        },
+        {
+          "section": "Guacamole",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 3.0,
+          "item": "cilantro, chopped",
+          "note": ""
+        },
+        {
+          "section": "Guacamole",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "lime, juiced",
+          "note": ""
+        },
+        {
+          "section": "Guacamole",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 6.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 2 lb (907 g) boneless, skinless chicken thighs. Grab 2 1/2 chipotle peppers in adobo sauce (2-3 in source). Grab 3 (12 g) garlic cloves, crushed. Grab 1 tsp (2.5 g) oregano. Grab 1 tsp (2.5 g) cumin."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1 lime, juiced. Grab 2 tsp (12 g) table salt (source did not name a salt type, so this book assumes table salt). Grab 1/2 tsp (1.2 g) black pepper. Grab 1/4 cup (54 g) neutral oil. Grab 2 chipotle peppers in adobo sauce."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Have honey ready (\"1/4\" in source with no unit; the voiceover calls it \"a mountain of honey\"). Grab 1 lime, juiced. Grab 1 tsp (2.5 g) paprika. Grab 5 1/2 (660 g) plum tomatoes, deseeded and diced (5-6 in source). Grab 1/4 (38 g) red onion, diced."
+        },
+        {
+          "n": 4,
+          "section": "Mise en place",
+          "text": "Grab 3 tbsp (3 g) cilantro, chopped. Grab 2 tbsp (30 g) jalapeño, diced Juice from 1/2 lime. Grab 1 cup (140 g) frozen white corn. Grab 1/4 (38 g) red onion, diced. Grab 3 tbsp (3 g) cilantro, chopped."
+        },
+        {
+          "n": 5,
+          "section": "Mise en place",
+          "text": "Grab 1/4 (3.5 g) jalapeño, diced. Grab 1/2 roasted poblano pepper, diced. Grab 2 (300 g) ripe hass avocados. Grab 1/4 cup (40 g) red onion, diced. Grab 3 tbsp (3 g) cilantro, chopped."
+        },
+        {
+          "n": 6,
+          "section": "Mise en place",
+          "text": "Grab 1 lime, juiced. Grab 1 tsp (6 g) table salt (source did not name a salt type, so this book assumes table salt)."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Blend all ingredients until smooth & add it to the chicken. Marinate for at least 30 minutes.",
+          "timer_minutes": 30
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Blend more chipotle peppers in adobo sauce, honey, lime and paprika. Use this sauce to toss coated diced chicken."
+        },
+        {
+          "n": 9,
+          "section": "Cook",
+          "text": "Cook the marinated chicken thighs until charred on both sides, dice, and toss in the chipotle honey sauce."
+        },
+        {
+          "n": 10,
+          "section": "Cook",
+          "text": "Mild salsa, corn salsa and guacamole: combine each set of ingredients and season with salt and pepper."
+        },
+        {
+          "n": 11,
+          "section": "Cook",
+          "text": "To serve, the creator makes Chipotle-style rice: cook rice with oil and bay leaves, then season heavily with salt, cilantro, lime and more oil (amounts not given)."
+        }
+      ],
+      "calories_per_serving": 595,
+      "protein_g_per_serving": 50,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: lime, juiced, lime, juiced, lime, juiced. Servings are not stated in the post; 4 is this book's estimate. Salt: table salt 12 g; table salt 6 g. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @alexrioscooks",
+      "image": "images/chipotle-honey-chicken-bowl.jpg",
+      "url": "https://www.instagram.com/reel/DIUUJSEPjq1/"
+    },
+    {
+      "id": "korean-fire-chicken-cheese-buldak-meal-prep",
+      "title": "Korean Fire Chicken (Cheese Buldak) Meal Prep",
+      "tags": [
+        "chicken",
+        "rice",
+        "meal prep",
+        "korean",
+        "asian",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 8,
+      "prep_minutes": 16,
+      "cook_minutes": 4,
+      "ingredients": [
+        {
+          "section": "Buldak Marinade",
+          "qty": 48.0,
+          "unit": "oz",
+          "grams": 1344,
+          "item": "diced boneless skinless chicken thighs",
+          "note": "1344 g in source"
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 7.0,
+          "unit": "tbsp",
+          "grams": 100,
+          "item": "gochujang",
+          "note": "100 g in source"
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 4.0,
+          "unit": "tbsp",
+          "grams": 80,
+          "item": "honey",
+          "note": "80 g in source"
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 4.0,
+          "unit": "tbsp",
+          "grams": 60,
+          "item": "soy sauce",
+          "note": "60 g in source"
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "avocado oil",
+          "note": "30 g in source"
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 20,
+          "item": "garlic paste",
+          "note": "20 g in source"
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 11,
+          "item": "gochugaru (or red chili flakes)",
+          "note": ""
+        },
+        {
+          "section": "Buldak Marinade",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "table salt and black pepper",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Mix-ins",
+          "qty": 1.4,
+          "unit": "oz",
+          "grams": 40,
+          "item": "American cheese (2 slices)",
+          "note": "40 g in source"
+        },
+        {
+          "section": "Mix-ins",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 150,
+          "item": "blended cottage cheese",
+          "note": "150 g in source"
+        },
+        {
+          "section": "Topping",
+          "qty": 6.0,
+          "unit": "oz",
+          "grams": 170,
+          "item": "Monterey Jack",
+          "note": "170 g in source"
+        },
+        {
+          "section": "Topping",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "chopped green onions",
+          "note": ""
+        },
+        {
+          "section": "Rice Bowls",
+          "qty": 2.5,
+          "unit": "cup",
+          "grams": 480,
+          "item": "rice of choice (dry weight)",
+          "note": "480 g in source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 48 oz (1344 g) diced boneless skinless chicken thighs (1344 g in source). Grab 7 tbsp (100 g) gochujang (100 g in source). Grab 4 tbsp (80 g) honey (80 g in source). Grab 4 tbsp (60 g) soy sauce (60 g in source). Grab 2 tbsp (30 g) avocado oil (30 g in source)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1 tbsp (20 g) garlic paste (20 g in source). Grab 2 tbsp (11 g) gochugaru (or red chili flakes). Have table salt and black pepper ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 1.4 oz (40 g) American cheese (2 slices) (40 g in source). Grab 1/2 cup (150 g) blended cottage cheese (150 g in source)."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Grab 6 oz (170 g) Monterey Jack (170 g in source). Grab 2 (300 g) chopped green onions. Grab 2 1/2 cup (480 g) rice of choice (dry weight) (480 g in source)."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Mix the diced chicken with the gochujang, honey, soy sauce, avocado oil, garlic paste, gochugaru, salt and pepper."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Cook the chicken in a large pan (the creator cooked it all at once rather than in batches)."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Toss in the 2 slices of American cheese to help emulsify the sauce, then turn off the heat completely."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Stir in the blended cottage cheese and the green onions."
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Top with the Monterey Jack (or mozzarella) and put it under the broiler until the cheese bubbles and browns."
+        },
+        {
+          "n": 9,
+          "section": "Cook",
+          "text": "Cook the rice. Divide the chicken and rice across 8 containers and freeze. Reheat in the microwave for 4-5 minutes.",
+          "timer_minutes": 4
+        }
+      ],
+      "calories_per_serving": 615,
+      "protein_g_per_serving": 46,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 615 kcal and 46 g protein per serving. Salt: table salt and black pepper (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @stealth_health_life",
+      "image": "images/korean-fire-chicken-cheese-buldak-meal-prep.jpg",
+      "url": "https://www.instagram.com/reel/DGa8OMIJmwC/"
+    },
+    {
+      "id": "cauliflower-rice-hash-browns",
+      "title": "Cauliflower Rice Hash Browns",
+      "tags": [
+        "rice",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 12,
+      "cook_minutes": 35,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "bag frozen cauliflower rice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 226,
+          "item": "cottage cheese (blended)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 28,
+          "item": "lite mozzarella",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 6.2,
+          "item": "Parmesan cheese (optional)",
+          "note": ""
+        },
+        {
+          "section": "Salt",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "salt",
+          "note": "none listed in the source; season to taste with table salt if needed"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1 bag frozen cauliflower rice. Grab 1 cup (226 g) cottage cheese (blended). Grab 1/4 cup (28 g) lite mozzarella. Grab 1 tbsp (6.2 g) Parmesan cheese (optional). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Sauté the bag of cauliflower rice, season it well and set aside."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Blend the cottage cheese, then mix in the mozzarella and the Parmesan if using."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Combine everything and bake at 400°F for 35 minutes.",
+          "timer_minutes": 35
+        }
+      ],
+      "calories_per_serving": 75,
+      "protein_g_per_serving": 8,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: bag frozen cauliflower rice. Salt: none listed in the source. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; estimated for this book. The creator says each hash brown is about 35 calories.",
+      "source": "Instagram reel by @jasminemays",
+      "image": "images/cauliflower-rice-hash-browns.jpg",
+      "url": "https://www.instagram.com/reel/C9OJ6mlylqo/"
+    },
+    {
+      "id": "frozen-cheesy-chicken-and-rice-burritos",
+      "title": "Frozen Cheesy Chicken and Rice Burritos",
+      "tags": [
+        "chicken",
+        "rice",
+        "air fryer",
+        "slow cooker",
+        "meal prep",
+        "wraps",
+        "mexican",
+        "from Instagram"
+      ],
+      "servings": 18,
+      "prep_minutes": 18,
+      "cook_minutes": 186,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 48.0,
+          "unit": "oz",
+          "grams": 1361,
+          "item": "boneless skinless chicken thighs",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "taco seasoning packets",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "lime juice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "chicken bouillon",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 15.0,
+          "unit": "oz",
+          "grams": 425,
+          "item": "can of green enchilada sauce (~420g)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Garlic and table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "bags RightRice (I used cilantro lime)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": 474,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 5.0,
+          "unit": "each",
+          "grams": 600,
+          "item": "diced roma tomatoes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 42,
+          "item": "diced jalapeños",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "diced white onions",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "bunch chopped cilantro",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "limes, juiced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.1,
+          "unit": "lb",
+          "grams": 500,
+          "item": "0% Greek yogurt (I recommend FAGE)",
+          "note": "500 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 5.3,
+          "unit": "oz",
+          "grams": 150,
+          "item": "reduced fat cheddar",
+          "note": "150 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4.2,
+          "unit": "oz",
+          "grams": 120,
+          "item": "reduced fat mozzarella",
+          "note": "120 g in source"
+        },
+        {
+          "section": "To roll",
+          "qty": 18,
+          "unit": "each",
+          "grams": null,
+          "item": "large flour tortillas",
+          "note": "size not given"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 48 oz (1361 g) boneless skinless chicken thighs. Grab 2 taco seasoning packets. Grab 1 tbsp (15 g) lime juice. Grab 1 tbsp chicken bouillon. Grab 15 oz (425 g) can of green enchilada sauce (~420g)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Have Garlic and table salt ready (to taste; source did not name a salt type, so this book assumes table salt). Grab 2 bags RightRice (I used cilantro lime). Grab 2 cup (474 g) water. Grab 5 (600 g) diced roma tomatoes. Grab 3 (42 g) diced jalapeños."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Grab 2 (300 g) diced white onions. Grab 1 bunch chopped cilantro. Grab 2 limes, juiced. Grab 1.1 lb (500 g) 0% Greek yogurt (I recommend FAGE) (500 g in source). Grab 5.3 oz (150 g) reduced fat cheddar (150 g in source)."
+        },
+        {
+          "n": 4,
+          "section": "Mise en place",
+          "text": "Grab 4.2 oz (120 g) reduced fat mozzarella (120 g in source). Grab 18 large flour tortillas (size not given)."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Wrap in paper towel, microwave 1:15, flip and microwave another 1:15. It should be defrosted but not warmed all the way through. Add to oven or air fryer at 400 degrees until tortilla begins to brown and is slightly crispy, 6-10 minutes (will be faster in air fryer)",
+          "timer_minutes": 8
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "These will stay good in the freezer for 3+ months!"
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Put the chicken thighs in the slow cooker with the taco seasoning, lime juice, chicken bouillon and green enchilada sauce, plus garlic and salt to taste. Mix well."
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Slow cook on High for 2-3 hours or Low for 3-4 hours, then shred.",
+          "timer_minutes": 150
+        },
+        {
+          "n": 9,
+          "section": "Cook",
+          "text": "Add the RightRice and water, cover and cook about 20 minutes, until the rice is cooked. (If using regular white rice, cook about 400 g dry rice separately.)",
+          "timer_minutes": 20
+        },
+        {
+          "n": 10,
+          "section": "Cook",
+          "text": "Stir in the tomatoes, jalapeños, onions, cilantro and lime juice, then the Greek yogurt, cheddar and mozzarella, until combined."
+        },
+        {
+          "n": 11,
+          "section": "Cook",
+          "text": "If the filling is hot or loose, chill it until thick. Weigh the filling and divide by 18, then fill and roll the tortillas."
+        },
+        {
+          "n": 12,
+          "section": "Cook",
+          "text": "Freeze for up to 3 months. To reheat: wrap in a paper towel, microwave 1:15, flip and microwave another 1:15, then crisp in a 400°F oven or air fryer for 6-10 minutes.",
+          "timer_minutes": 8
+        }
+      ],
+      "calories_per_serving": 445,
+      "protein_g_per_serving": 32.0,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 445 kcal and 32 g protein per serving. Salt: Garlic and table salt (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @stealth_health_life",
+      "image": "images/frozen-cheesy-chicken-and-rice-burritos.jpg",
+      "url": "https://www.instagram.com/reel/C5MJTHcvUYo/"
+    },
+    {
+      "id": "hari-chutney-premix-instant-green-chutney",
+      "title": "Hari Chutney Premix (Instant Green Chutney)",
+      "tags": [
+        "breakfast",
+        "sandwich",
+        "indian",
+        "from Instagram"
+      ],
+      "servings": 8,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "Fresh coriander",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Mint/Pudina -1/3rd cup",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "Ginger, inch",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Green chilli-2",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "Amchur powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "Coriander powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "table salt",
+          "note": "amount not given; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 100,
+          "item": "Soaked overnight and Roasted dry Chana Dal",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "Cumin seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Lime as needed",
+          "note": "amount not given"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1/2 cup Fresh coriander. Have Mint/Pudina -1/3rd cup ready (amount not given). Grab 1/2 Ginger, inch. Have Green chilli-2 ready (amount not given). Grab 1 tsp (2.5 g) Amchur powder."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1 tsp (2.5 g) Coriander powder. Have table salt ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1/2 cup (100 g) Soaked overnight and Roasted dry Chana Dal. Grab 1 tsp (2.5 g) Cumin seeds. Have Lime as needed ready (amount not given)."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Wash the coriander and mint and pat them dry with a cloth. Do not add water when grinding."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Grind the coriander, mint, ginger, green chilies, amchur, coriander powder, salt, roasted chana dal and cumin seeds into a dry mix."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "To serve, mix some of the premix with lime and water or curd."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Store the dry premix in an airtight container in a cold place for up to two weeks."
+        }
+      ],
+      "calories_per_serving": 45,
+      "protein_g_per_serving": 3,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Fresh coriander, Ginger, inch. Salt: table salt (to taste). Servings not stated in the source; estimated for this book. The source does not give amounts for salt or lime, or for the water or curd you add when serving.",
+      "source": "Instagram reel by @homechefalison",
+      "image": "images/hari-chutney-premix-instant-green-chutney.jpg",
+      "url": "https://www.instagram.com/reel/C2O7EewPVxr/"
+    },
+    {
+      "id": "crunchy-spicy-tahini-chickpeas",
+      "title": "Crunchy Spicy Tahini Chickpeas",
+      "tags": [
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 12,
+      "cook_minutes": 25,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "(15oz) can chickpeas (or 1 ½ cups cooked chickpeas) (250 g)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 60,
+          "item": "tahini",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 9.0,
+          "item": "black sesame seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "paprika powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 3.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1 (15oz) can chickpeas (or 1 ½ cups cooked chickpeas) (250 g). Grab 1/4 cup (60 g) tahini. Grab 1 tbsp (9 g) black sesame seeds. Grab 1 tsp (2.5 g) paprika powder. Grab 1/2 tsp (3 g) table salt (source did not name a salt type, so this book assumes table salt)."
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Drain and rinse the chickpeas and put them in a bowl."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "In another bowl mix the tahini, paprika, black sesame seeds and salt, then combine with the chickpeas."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Spread on a baking sheet and bake at 400°F for 25 minutes.",
+          "timer_minutes": 25
+        }
+      ],
+      "calories_per_serving": 105,
+      "protein_g_per_serving": 3,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: (15oz) can chickpeas (or 1 ½ cups cooked chickpeas) (250 g). Salt: table salt 3 g. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; estimated for this book.",
+      "source": "Instagram reel by @epicmintleaves",
+      "image": "images/crunchy-spicy-tahini-chickpeas.jpg",
+      "url": "https://www.instagram.com/reel/C1pRImtqRfw/"
+    },
+    {
+      "id": "cinnamon-roll-chickpea-snack",
+      "title": "Cinnamon Roll Chickpea Snack",
+      "tags": [
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 12,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 250,
+          "item": "can (15 oz) chickpeas, drained and rinsed (or 1 1/2 cups cooked)",
+          "note": "250 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 130,
+          "item": "dates, pitted",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 240,
+          "item": "hot water",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "cinnamon (Ceylon)",
+          "note": ""
+        },
+        {
+          "section": "Salt",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "salt",
+          "note": "none listed in the source; season to taste with table salt if needed"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1 (250 g) can (15 oz) chickpeas, drained and rinsed (or 1 1/2 cups cooked) (250 g in source). Grab 1 cup (130 g) dates, pitted. Grab 1 cup (240 g) hot water. Grab 1 tbsp (7.5 g) cinnamon (Ceylon). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Drain and rinse the chickpeas and put them in a bowl."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Blend the dates, cinnamon and hot water in a powerful blender until smooth, then combine with the chickpeas."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Spread on a baking sheet and bake at 400°F for 20 minutes.",
+          "timer_minutes": 20
+        }
+      ],
+      "calories_per_serving": 170,
+      "protein_g_per_serving": 5,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values. Salt: none listed in the source. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; estimated for this book.",
+      "source": "Instagram reel by @epicmintleaves",
+      "image": "images/cinnamon-roll-chickpea-snack.jpg",
+      "url": "https://www.instagram.com/reel/CzB5bH-qn7Y/"
+    },
+    {
+      "id": "chipotle-chicken-bacon-burritos",
+      "title": "Chipotle Chicken Bacon Burritos",
+      "tags": [
+        "chicken",
+        "pork",
+        "mexican",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 17,
+      "cook_minutes": 15,
+      "ingredients": [
+        {
+          "section": "Full Macros",
+          "qty": 0.4,
+          "unit": "oz",
+          "grams": 12,
+          "item": "Fat",
+          "note": "11.8 g in source"
+        },
+        {
+          "section": "Full Macros",
+          "qty": 1.5,
+          "unit": "oz",
+          "grams": 42,
+          "item": "Carbs",
+          "note": "41.5 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 226,
+          "item": "Cottage Cheese 0%",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": null,
+          "item": "Enchilada Sauce",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Chipotle Pepper and Adobo Sauce (Canned)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 450,
+          "item": "Chicken Breasts",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 113,
+          "item": "Fat Free Mozzarella",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 172,
+          "item": "Black Beans",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Cooked Bacon Strips",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Chives",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Garlic table salt",
+          "note": "amount not given; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Smoked Paprika",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Onion Powder",
+          "note": "amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4.0,
+          "unit": "each",
+          "grams": 180,
+          "item": "XL Carb Counter Tortillas",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 0.4 oz (12 g) Fat (11.8 g in source). Grab 1 1/2 oz (42 g) Carbs (41.5 g in source). Grab 1 cup (226 g) Cottage Cheese 0%. Grab 1/4 cup Enchilada Sauce. Grab 1 Chipotle Pepper and Adobo Sauce (Canned)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 2 (450 g) Chicken Breasts. Grab 1 cup (113 g) Fat Free Mozzarella. Grab 1 cup (172 g) Black Beans. Grab 6 Cooked Bacon Strips. Have Chives ready (amount not given)."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Have Garlic table salt ready (amount not given; source did not name a salt type, so this book assumes table salt). Have Smoked Paprika ready (amount not given). Have Onion Powder ready (amount not given). Grab 4 (180 g) XL Carb Counter Tortillas."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Blend the cottage cheese, enchilada sauce and chipotle pepper with adobo until completely smooth."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Season the chicken breasts with garlic salt, smoked paprika and onion powder and air fry at 400°F for 15 minutes.",
+          "timer_minutes": 15
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Dice the chicken and mix it in a bowl with the sauce, mozzarella, black beans, bacon and chives."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Divide the filling across the 4 tortillas, fold into burritos and toast on both sides. They freeze well."
+        }
+      ],
+      "calories_per_serving": 400,
+      "protein_g_per_serving": 48,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 400 kcal and 48 g protein per serving. Salt: Garlic table salt (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @fairfiteats",
+      "image": "images/chipotle-chicken-bacon-burritos.jpg",
+      "url": "https://www.instagram.com/reel/CoX55eMNnW0/"
+    },
+    {
+      "id": "high-protein-pepperoni-calzone",
+      "title": "High-Protein Pepperoni Calzone",
+      "tags": [
+        "eggs",
+        "high protein",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 13,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 0.75,
+          "unit": "cup",
+          "grams": 94,
+          "item": "Self Rising Flour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 114,
+          "item": "0% Fat Greek Yogurt",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.125,
+          "unit": "cup",
+          "grams": 31,
+          "item": "Tomato Sauce",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 56,
+          "item": "Fat Free Mozzarella",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Servings Turkey Pepperoni",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Egg Wash",
+          "note": "amount not given"
+        },
+        {
+          "section": "Salt",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "salt",
+          "note": "none listed in the source; season to taste with table salt if needed"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 3/4 cup (94 g) Self Rising Flour. Grab 1/2 cup (114 g) 0% Fat Greek Yogurt. Grab 1/8 cup (31 g) Tomato Sauce. Grab 1/2 cup (56 g) Fat Free Mozzarella. Grab 2 Servings Turkey Pepperoni."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Have Egg Wash ready (amount not given). Have salt ready (none listed in the source; season to taste with table salt if needed)."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Mix the self-rising flour and Greek yogurt into a dough."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Roll out the dough. Add the tomato sauce, half the mozzarella, a layer of turkey pepperoni, the rest of the mozzarella and another layer of pepperoni."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Fold the dough over, seal the edges and cut 3 slits in the top."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Brush with egg wash, sprinkle with Italian seasoning and bake at 400°F for 20 minutes.",
+          "timer_minutes": 20
+        }
+      ],
+      "calories_per_serving": 620,
+      "protein_g_per_serving": 58,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 620 kcal and 58 g protein per serving. Salt: none listed in the source. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @fairfiteats",
+      "image": "images/high-protein-pepperoni-calzone.jpg",
+      "url": "https://www.instagram.com/reel/CnxSRwiokCa/"
+    },
+    {
+      "id": "macro-friendly-homemade-gyro-meat",
+      "title": "Macro-Friendly Homemade Gyro Meat",
+      "tags": [
+        "beef",
+        "lamb",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 8,
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "lb",
+          "grams": 454,
+          "item": "96/4 ground beef",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "lb",
+          "grams": 454,
+          "item": "ground lamb",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": 75,
+          "item": "onion, minced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.9,
+          "unit": "oz",
+          "grams": 25,
+          "item": "minced garlic",
+          "note": "25 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "water",
+          "note": "30 ml in source"
+        },
+        {
+          "section": "Seasoning",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 5.0,
+          "item": "oregano",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 5.0,
+          "item": "black pepper",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 5.0,
+          "item": "thyme",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "rosemary",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "marjoram (optional)",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 0.875,
+          "unit": "tbsp",
+          "grams": 15.8,
+          "item": "table salt",
+          "note": "3/4-1 tbsp in source; source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1 lb (454 g) 96/4 ground beef. Grab 1 lb (454 g) ground lamb. Grab 1/2 (75 g) onion, minced. Grab 0.9 oz (25 g) minced garlic (25 g in source). Grab 2 tbsp (30 g) water (30 ml in source)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 2 tsp (5 g) oregano. Grab 2 tsp (5 g) black pepper. Grab 2 tsp (5 g) thyme. Grab 2 tsp rosemary. Grab 2 tsp marjoram (optional)."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Grab 0.875 tbsp (15.8 g) table salt (3/4-1 tbsp in source; source did not name a salt type, so this book assumes table salt)."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Blend the onion, garlic and water, then combine in a bowl with the ground lamb, ground beef and seasonings."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Pat the mixture down into a baking pan."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Bake at 350°F for 1 hour 30 minutes to 1 hour 45 minutes.",
+          "timer_minutes": 60
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Let it rest, slice thin, and sear the slices before serving in wraps, on pizzas or over fries."
+        }
+      ],
+      "calories_per_serving": 176,
+      "protein_g_per_serving": 23,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 176 kcal and 23 g protein per serving. Salt: table salt 15.8 g. Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Creator's macros are per 4 oz (112 g); the batch is 2 lb, so about 8 portions. The creator says to season as you like; the 2 tsp each and 3/4-1 tbsp salt are the amounts given for anyone who wants measurements. Salt type not named; this book assumes table salt. The caption says 350°F; the voiceover says 325°F.",
+      "source": "Instagram reel by @cooklikeimbook",
+      "image": "images/macro-friendly-homemade-gyro-meat.jpg",
+      "url": "https://www.instagram.com/reel/Cnkl8pgKOB3/"
+    },
+    {
+      "id": "herb-marinated-chicken-thighs",
+      "title": "Herb-Marinated Chicken Thighs",
+      "tags": [
+        "chicken",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 400.0,
+          "unit": "each",
+          "grams": null,
+          "item": "F for 1 Hour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 10.0,
+          "unit": "each",
+          "grams": 1200,
+          "item": "Chicken Thighs",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 150,
+          "item": "Bell Pepper",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Habanero Peppers",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Whole Branch of Cilantro",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Sprigs of Rosemary",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Sprigs of Thyme",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Whole Lemon",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 10.0,
+          "unit": "each",
+          "grams": 40,
+          "item": "Garlic",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 30,
+          "item": "Whole Scallions",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 19,
+          "item": "Ginger",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 80,
+          "item": "Shallots",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": 80,
+          "item": "Red Wine Vinegar",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 8.5,
+          "item": "Garlic Powder",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 10,
+          "item": "Onion Powder",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Pinch of table salt",
+          "note": "amount not given; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Seasoning",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "Paprika",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "Peppercorn",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "All Spice",
+          "note": ""
+        },
+        {
+          "section": "Marinade",
+          "qty": 0,
+          "unit": "",
+          "grams": null,
+          "item": "olive oil",
+          "note": "amount not given"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 400 F for 1 Hour. Grab 10 (1200 g) Chicken Thighs. Grab 1 (150 g) Bell Pepper. Grab 3 Habanero Peppers. Grab 1 Whole Branch of Cilantro."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 2 Sprigs of Rosemary. Grab 2 Sprigs of Thyme. Grab 1 Whole Lemon. Grab 10 (40 g) Garlic. Grab 2 (30 g) Whole Scallions."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Grab 2 tbsp (19 g) Ginger. Grab 2 (80 g) Shallots. Grab 1/3 cup (80 g) Red Wine Vinegar. Grab 1 tbsp (8.5 g) Garlic Powder. Grab 1 tbsp (10 g) Onion Powder."
+        },
+        {
+          "n": 4,
+          "section": "Mise en place",
+          "text": "Have Pinch of table salt ready (amount not given; source did not name a salt type, so this book assumes table salt). Grab 1 tbsp (7.5 g) Paprika. Grab 1 tsp (2.5 g) Peppercorn. Grab 1 tsp (2.5 g) All Spice. Have olive oil ready (amount not given)."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Blend the shallots, habaneros, bell pepper, scallions, ginger, garlic, rosemary, thyme and cilantro with the juice of the whole lemon."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Add the garlic powder, onion powder, salt, paprika, peppercorns, allspice and some olive oil, blend, then add the red wine vinegar and blend again."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Put the chicken in a bowl, pour the marinade over and massage it in. Marinate overnight."
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Lay the chicken on a sheet tray and bake at 400°F for 30 minutes, flip, and bake 30 minutes more. Serve with lime juice and rice.",
+          "timer_minutes": 30
+        }
+      ],
+      "calories_per_serving": 325,
+      "protein_g_per_serving": 49,
+      "macros_estimated": true,
+      "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (80 g) are left out; these have no weight in the source and are left out: F for 1 Hour, Whole Branch of Cilantro, Sprigs of Rosemary, Sprigs of Thyme. Salt: Pinch of table salt (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; estimated for this book.",
+      "source": "Instagram reel by @thatsavagekitchen",
+      "image": "images/herb-marinated-chicken-thighs.jpg",
+      "url": "https://www.instagram.com/reel/CnSSbCSqb0S/"
+    },
+    {
+      "id": "shrimp-and-rice-with-mango-salsa",
+      "title": "Shrimp and Rice with Mango Salsa",
+      "tags": [
+        "seafood",
+        "rice",
+        "meal prep",
+        "mexican",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 15,
+      "cook_minutes": 2,
+      "ingredients": [
+        {
+          "section": "Mango Salsa",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 82,
+          "item": "mango, diced",
+          "note": ""
+        },
+        {
+          "section": "Mango Salsa",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "tomato, diced",
+          "note": ""
+        },
+        {
+          "section": "Mango Salsa",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 70,
+          "item": "small onion, chopped",
+          "note": ""
+        },
+        {
+          "section": "Mango Salsa",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 4.0,
+          "item": "cilantro, chopped",
+          "note": ""
+        },
+        {
+          "section": "Mango Salsa",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "lime, juiced",
+          "note": "or more if needed"
+        },
+        {
+          "section": "Mango Salsa",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 1.5,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Mango Salsa",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 3.5,
+          "item": "honey",
+          "note": ""
+        },
+        {
+          "section": "Shrimp",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": 283,
+          "item": "shrimp, peeled and deveined",
+          "note": "2 cups (about 10 oz) in source"
+        },
+        {
+          "section": "Shrimp",
+          "qty": 0,
+          "unit": "",
+          "grams": null,
+          "item": "olive oil, salt, pepper, garlic powder, onion powder, paprika, chili powder and a touch of cinnamon",
+          "note": "amounts not given"
+        },
+        {
+          "section": "Rice",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 95,
+          "item": "uncooked brown or white rice",
+          "note": "makes about 1 1/2-2 cups cooked"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1/2 cup (82 g) mango, diced. Grab 1/2 cup tomato, diced. Grab 1 (70 g) small onion, chopped. Grab 1/4 cup (4 g) cilantro, chopped. Grab 1/2 lime, juiced (or more if needed)."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1/4 tsp (1.5 g) table salt (source did not name a salt type, so this book assumes table salt). Grab 1/2 tsp (3.5 g) honey. Grab 2 cup (283 g) shrimp, peeled and deveined (2 cups (about 10 oz) in source). Have olive oil, salt, pepper, garlic powder, onion powder, paprika, chili powder and a touch of cinnamon ready (amounts not given). Grab 1/2 cup (95 g) uncooked brown or white rice (makes about 1 1/2-2 cups cooked)."
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Season with salt, pepper, garlic powder, onion powder, paprika, chili powder and a touch of cinnamon"
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Rice: I use 1/2 cup uncooked Brown or White Rice, which yields approx. 1 and a half to 2 cups of cooked rice."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Optional sauce is a mix of fat free yogurt or mayo, hot sauce, pinch of salt and any lime you have remaining."
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "When meal prepping, store the mango salsa separately so you are not heating it with the shrimp and rice."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Instead of rice, you may serve the mango salsa shrimp with tortillas to make tacos."
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Mix the mango, tomato, onion, cilantro, lime juice, salt and honey for the salsa."
+        },
+        {
+          "n": 9,
+          "section": "Cook",
+          "text": "Toss the shrimp with olive oil and the seasonings."
+        },
+        {
+          "n": 10,
+          "section": "Cook",
+          "text": "Spread in a pan over high heat and cook 1-2 minutes per side.",
+          "timer_minutes": 2
+        },
+        {
+          "n": 11,
+          "section": "Cook",
+          "text": "Serve over the cooked rice with the mango salsa. Optional sauce: fat-free yogurt or mayo mixed with hot sauce, a pinch of salt and any leftover lime."
+        }
+      ],
+      "calories_per_serving": 405,
+      "protein_g_per_serving": 45.0,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 405 kcal and 45 g protein per serving. Salt: table salt 1.5 g; olive oil, salt, pepper, garlic powder, onion powder, paprika, chili powder and a touch of cinnamon (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @raziyyz",
+      "image": "images/shrimp-and-rice-with-mango-salsa.jpg",
+      "url": "https://www.instagram.com/reel/CmUnPXyjv30/"
+    },
+    {
+      "id": "chicken-shawarma-rice-plate-with-garlic-sauce",
+      "title": "Chicken Shawarma Rice Plate with Garlic Sauce",
+      "tags": [
+        "chicken",
+        "rice",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "ingredients": [
+        {
+          "section": "Rice",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 92,
+          "item": "rice (the creator used brown), washed, uncooked",
+          "note": ""
+        },
+        {
+          "section": "Rice",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 237,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "chicken breasts, cubed (about 300 g total)",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 150,
+          "item": "medium onion, sliced",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.5,
+          "item": "olive oil",
+          "note": ""
+        },
+        {
+          "section": "Garlic sauce",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 122,
+          "item": "plain yogurt (0% for low calorie)",
+          "note": ""
+        },
+        {
+          "section": "Garlic sauce",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.8,
+          "item": "minced garlic",
+          "note": ""
+        },
+        {
+          "section": "Garlic sauce",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "lemon, juiced",
+          "note": ""
+        },
+        {
+          "section": "Garlic sauce",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "chopped cucumbers",
+          "note": ""
+        },
+        {
+          "section": "Garlic sauce",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "chopped tomatoes",
+          "note": ""
+        },
+        {
+          "section": "Seasoning",
+          "qty": 0,
+          "unit": "",
+          "grams": null,
+          "item": "salt, turmeric (rice); salt, pepper, paprika, garlic powder, cumin and a touch of cinnamon (chicken)",
+          "note": "amounts not given"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mise en place",
+          "text": "Grab 1/2 cup (92 g) rice (the creator used brown), washed, uncooked. Grab 1 cup (237 g) water. Grab 2 (300 g) chicken breasts, cubed (about 300 g total). Grab 1 (150 g) medium onion, sliced. Grab 1 tsp (4.5 g) olive oil."
+        },
+        {
+          "n": 2,
+          "section": "Mise en place",
+          "text": "Grab 1/2 cup (122 g) plain yogurt (0% for low calorie). Grab 1 tsp (2.8 g) minced garlic. Grab 1/2 lemon, juiced. Grab 1/2 cup chopped cucumbers. Grab 1/2 cup chopped tomatoes."
+        },
+        {
+          "n": 3,
+          "section": "Mise en place",
+          "text": "Have salt, turmeric (rice); salt, pepper, paprika, garlic powder, cumin and a touch of cinnamon (chicken) ready (amounts not given)."
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Bring the rice and water to a boil, add salt and turmeric, then cover and cook on low heat for 25 minutes.",
+          "timer_minutes": 25
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Meanwhile, mix the chicken, onion, olive oil and spices and cook in a pan over medium heat, about 5 minutes per side.",
+          "timer_minutes": 5
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "For the sauce, mix the yogurt, garlic, lemon juice, cucumbers, tomatoes and a pinch of salt. Serve it cold."
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Plate the rice and chicken with the garlic sauce. For meal prep, store the sauce separately."
+        }
+      ],
+      "calories_per_serving": 400,
+      "protein_g_per_serving": 40,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 400 kcal and 40 g protein per serving. Salt: salt, turmeric (rice); salt, pepper, paprika, garlic powder, cumin and a touch of cinnamon (chicken) (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned.",
+      "source": "Instagram reel by @raziyyz",
+      "image": "images/chicken-shawarma-rice-plate-with-garlic-sauce.jpg",
+      "url": "https://www.instagram.com/reel/CnM_8r1qvN4/"
     }
   ]
 }
