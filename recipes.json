@@ -1617,7 +1617,8 @@
         "jamaican",
         "dinner",
         "beans",
-        "coconut"
+        "coconut",
+        "vegetarian"
       ],
       "servings": 6,
       "prep_minutes": 10,
@@ -2347,6 +2348,7 @@
       "id": "berries-and-cream-baked-oatmeal",
       "title": "Berries and Cream Baked Oatmeal",
       "tags": [
+        "vegetarian",
         "breakfast",
         "meal prep",
         "oatmeal"
@@ -3871,6 +3873,7 @@
       "id": "double-chocolate-chip-pancake-bites",
       "title": "Double Chocolate Chip Pancake Bites",
       "tags": [
+        "vegetarian",
         "breakfast",
         "dessert",
         "snack",
@@ -5134,6 +5137,7 @@
       "id": "peanut-butter-chocolate-chip-baked-oatmeal",
       "title": "Peanut Butter Chocolate Chip Baked Oatmeal",
       "tags": [
+        "vegetarian",
         "breakfast",
         "meal prep",
         "oatmeal"
@@ -5345,6 +5349,7 @@
       "id": "pumpkin-pie-baked-oatmeal",
       "title": "Pumpkin Pie Baked Oatmeal",
       "tags": [
+        "vegetarian",
         "breakfast",
         "meal prep",
         "oatmeal"
@@ -5555,6 +5560,7 @@
       "id": "berry-cheesecake-overnight-oats",
       "title": "Berry Cheesecake Overnight Oats",
       "tags": [
+        "vegetarian",
         "breakfast",
         "meal prep",
         "oats",
@@ -7941,6 +7947,7 @@
       "id": "panda-express-super-greens",
       "title": "Panda Express Super Greens (Copycat Recipe)",
       "tags": [
+        "vegetarian",
         "side",
         "vegetables",
         "meal prep"
@@ -11210,6 +11217,7 @@
       "id": "high-protein-yogurt-bagels",
       "title": "High-Protein Yogurt Bagels",
       "tags": [
+        "vegetarian",
         "breakfast",
         "high protein",
         "meal prep",
@@ -11516,8 +11524,7 @@
         "soup",
         "dinner",
         "coconut",
-        "noodles",
-        "vegetarian"
+        "noodles"
       ],
       "servings": 4,
       "prep_minutes": 10,
@@ -11961,6 +11968,7 @@
       "id": "green-beans-aloo-ki-sabzi",
       "title": "Green Beans Aloo ki Sabzi",
       "tags": [
+        "vegan",
         "vegetarian",
         "indian",
         "side",
@@ -12482,6 +12490,7 @@
       "id": "banana-cheesecake-protein-pudding",
       "title": "Banana Cheesecake Protein Pudding",
       "tags": [
+        "vegetarian",
         "dessert",
         "breakfast",
         "high protein",
@@ -15661,6 +15670,7 @@
         "baking",
         "gluten free",
         "fall",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 10,
@@ -15854,6 +15864,7 @@
         "baking",
         "breakfast",
         "fall",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 12,
@@ -16668,6 +16679,7 @@
         "dessert",
         "baking",
         "cookies",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 12,
@@ -17210,6 +17222,7 @@
         "dessert",
         "baking",
         "cookies",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 9,
@@ -17415,6 +17428,7 @@
         "dessert",
         "baking",
         "small batch",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -17621,6 +17635,7 @@
         "dessert",
         "baking",
         "french",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -18165,6 +18180,7 @@
         "no bake",
         "indian",
         "make ahead",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 20,
@@ -19377,7 +19393,6 @@
       "title": "Turkish Ezme",
       "tags": [
         "side",
-        "salad",
         "vegan",
         "turkish",
         "no cook",
@@ -20040,7 +20055,6 @@
         "chicken",
         "indian",
         "air fryer",
-        "high protein",
         "dinner",
         "from Instagram"
       ],
@@ -20638,6 +20652,7 @@
         "dessert",
         "indian",
         "fried",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 15,
@@ -20844,7 +20859,6 @@
         "indian",
         "eggs",
         "paneer",
-        "high protein",
         "vegetarian",
         "dinner",
         "from Instagram"
@@ -22482,6 +22496,7 @@
         "indian",
         "vegetarian",
         "air fryer",
+        "vegan",
         "from Instagram"
       ],
       "servings": 3,
@@ -22953,7 +22968,6 @@
         "indian",
         "paneer",
         "vegetarian",
-        "high protein",
         "dinner",
         "from Instagram"
       ],
@@ -23254,6 +23268,8 @@
         "frozen",
         "indian",
         "low calorie",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 6,
@@ -23507,7 +23523,7 @@
       "title": "Kesar Badam Milk",
       "tags": [
         "dessert",
-        "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -24315,6 +24331,7 @@
       "id": "blender-condensed-milk",
       "title": "Blender Condensed Milk",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -24467,6 +24484,8 @@
       "id": "reshmi-aloo-paratha",
       "title": "Reshmi Aloo Paratha",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 12,
@@ -25774,6 +25793,7 @@
         "air fryer",
         "meal prep",
         "mexican",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 20,
@@ -26028,6 +26048,7 @@
         "baking",
         "korean",
         "asian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 5,
@@ -26326,7 +26347,6 @@
       "id": "coconut-milk-fish-curry",
       "title": "Coconut Milk Fish Curry",
       "tags": [
-        "chicken",
         "fish",
         "rice",
         "curry",
@@ -27200,13 +27220,11 @@
       "id": "crispy-smashed-potato-pancake-with-cheesy-garlic-sauce",
       "title": "Crispy Smashed Potato Pancake with Cheesy Garlic Sauce",
       "tags": [
-        "chicken",
         "paneer",
         "tofu",
         "eggs",
-        "air fryer",
-        "dessert",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -27677,6 +27695,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 7,
@@ -28003,6 +28022,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -28260,11 +28280,11 @@
       "title": "Paneer Popcorn",
       "tags": [
         "paneer",
-        "eggs",
         "air fryer",
         "indian",
         "dinner",
         "vegetarian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 3,
@@ -28574,7 +28594,6 @@
         "paneer",
         "rice",
         "curry",
-        "baking",
         "indian",
         "dinner",
         "vegetarian",
@@ -28861,6 +28880,7 @@
       "title": "Shanghai Ginger Milk Pudding (Jiang Zhuang Nai)",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -29046,6 +29066,7 @@
       "tags": [
         "dessert",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -29242,6 +29263,7 @@
         "dessert",
         "baking",
         "japanese",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 7,
@@ -29491,6 +29513,7 @@
       "id": "jamaican-carrot-juice-with-guinness",
       "title": "Jamaican Carrot Juice with Guinness",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -29665,6 +29688,7 @@
         "baking",
         "breakfast",
         "high protein",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -29781,7 +29805,6 @@
       "id": "dump-bake-spicy-peanut-ramen",
       "title": "Dump & Bake Spicy Peanut Ramen",
       "tags": [
-        "chicken",
         "eggs",
         "noodles",
         "curry",
@@ -30029,6 +30052,8 @@
       "title": "Apple Pie Cinnamon Roll Casserole",
       "tags": [
         "baking",
+        "dessert",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -30172,6 +30197,8 @@
       "title": "Air fryer PB & Banana Pastry",
       "tags": [
         "air fryer",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -30256,8 +30283,8 @@
         "beef",
         "eggs",
         "rice",
-        "soup",
         "asian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 4,
@@ -30677,6 +30704,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -30895,7 +30923,6 @@
         "rice",
         "sheet pan",
         "baking",
-        "wraps",
         "high protein",
         "dinner",
         "from Instagram"
@@ -31206,9 +31233,11 @@
       "id": "lauki-rava-dosa",
       "title": "Lauki Rava Dosa",
       "tags": [
-        "rice",
         "curry",
         "dinner",
+        "vegetarian",
+        "vegan",
+        "high protein",
         "from Instagram"
       ],
       "servings": 1,
@@ -31632,7 +31661,6 @@
       "tags": [
         "beef",
         "eggs",
-        "baking",
         "dinner",
         "from Instagram"
       ],
@@ -31796,7 +31824,6 @@
       "title": "Chicken Tikka Stuffed Naan",
       "tags": [
         "chicken",
-        "baking",
         "indian",
         "dinner",
         "from Instagram"
@@ -32047,6 +32074,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -32583,9 +32611,9 @@
       "title": "McChicken Smash Tacos",
       "tags": [
         "chicken",
-        "baking",
         "mexican",
         "dinner",
+        "high protein",
         "from Instagram"
       ],
       "servings": 5,
@@ -32981,11 +33009,11 @@
       "tags": [
         "chicken",
         "eggs",
-        "rice",
         "curry",
         "air fryer",
         "baking",
         "indian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 4,
@@ -33320,7 +33348,6 @@
       "title": "One-Dish Butter Chicken Pie",
       "tags": [
         "chicken",
-        "eggs",
         "curry",
         "baking",
         "indian",
@@ -34705,6 +34732,7 @@
         "baking",
         "indian",
         "asian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 4,
@@ -34934,6 +34962,8 @@
       "tags": [
         "air fryer",
         "indian",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -35133,7 +35163,8 @@
       "tags": [
         "rice",
         "dessert",
-        "baking",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -35243,11 +35274,11 @@
       "tags": [
         "chicken",
         "eggs",
-        "rice",
         "curry",
         "air fryer",
         "baking",
         "indian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 4,
@@ -35396,8 +35427,8 @@
       "id": "chocolate-hazelnut-rice-cake-tiramisu",
       "title": "Chocolate Hazelnut Rice Cake Tiramisu",
       "tags": [
-        "rice",
         "dessert",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -35519,6 +35550,7 @@
       "tags": [
         "dessert",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 6,
@@ -35640,8 +35672,6 @@
       "id": "gluten-free-scallion-pancake-focaccia",
       "title": "Gluten-Free Scallion Pancake Focaccia",
       "tags": [
-        "chicken",
-        "dessert",
         "baking",
         "breakfast",
         "from Instagram"
@@ -35803,6 +35833,8 @@
       "title": "Gluten-Free Chilli Oil and Spring Onion Focaccia",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -35934,6 +35966,7 @@
         "eggs",
         "baking",
         "high protein",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -36039,6 +36072,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -36202,6 +36236,8 @@
       "title": "Air Fryer Cinnamon Donuts",
       "tags": [
         "air fryer",
+        "dessert",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -36360,6 +36396,7 @@
       "tags": [
         "baking",
         "wraps",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 8,
@@ -36554,6 +36591,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -36761,6 +36799,9 @@
         "curry",
         "indian",
         "dinner",
+        "vegetarian",
+        "vegan",
+        "high protein",
         "from Instagram"
       ],
       "servings": 1,
@@ -36920,6 +36961,7 @@
         "dessert",
         "baking",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 6,
@@ -37048,6 +37090,7 @@
       "tags": [
         "rice",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -37189,6 +37232,8 @@
       "tags": [
         "baking",
         "indian",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -37452,6 +37497,7 @@
       "id": "frozen-chocolate-yogurt-banana-bites",
       "title": "Frozen Chocolate Yogurt Banana Bites",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -37550,7 +37596,6 @@
       "id": "buffalo-chickpea-salad-sandwich-with-ranch-slaw",
       "title": "Buffalo Chickpea Salad Sandwich with Ranch Slaw",
       "tags": [
-        "baking",
         "salad",
         "sandwich",
         "vegetarian",
@@ -38008,10 +38053,7 @@
       "id": "honey-balsamic-pan-seared-salmon",
       "title": "Honey Balsamic Pan-Seared Salmon",
       "tags": [
-        "chicken",
         "fish",
-        "eggs",
-        "rice",
         "meal prep",
         "high protein",
         "dinner",
@@ -38218,6 +38260,7 @@
         "rice",
         "high protein",
         "dinner",
+        "beef",
         "from Instagram"
       ],
       "servings": 2,
@@ -38431,12 +38474,11 @@
       "id": "masoor-dal-chilla-red-lentil-pancakes",
       "title": "Masoor Dal Chilla (Red Lentil Pancakes)",
       "tags": [
-        "curry",
-        "dessert",
         "baking",
         "breakfast",
         "indian",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -38596,6 +38638,8 @@
       "id": "apple-cold-brew-earl-grey-tea",
       "title": "Apple Cold Brew Earl Grey Tea",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 3,
@@ -38694,7 +38738,6 @@
       "title": "Flourless Fake Tequeños",
       "tags": [
         "eggs",
-        "rice",
         "air fryer",
         "baking",
         "wraps",
@@ -38810,8 +38853,7 @@
       "id": "rice-paper-burek-gluten-free-feta-pie",
       "title": "Rice Paper Burek (Gluten-Free Feta Pie)",
       "tags": [
-        "rice",
-        "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -38957,7 +38999,7 @@
       "tags": [
         "eggs",
         "dessert",
-        "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 8,
@@ -39943,6 +39985,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 10,
@@ -40139,6 +40182,7 @@
       "title": "Pindi Chole (Amla and Tea Chickpeas)",
       "tags": [
         "indian",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -40398,8 +40442,8 @@
       "id": "andhra-style-sambar",
       "title": "Andhra-Style Sambar",
       "tags": [
-        "fish",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -40856,7 +40900,7 @@
       "tags": [
         "dessert",
         "baking",
-        "sandwich",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -41361,6 +41405,7 @@
         "indian",
         "dinner",
         "vegetarian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 1,
@@ -41580,6 +41625,8 @@
         "rice",
         "indian",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -41748,9 +41795,10 @@
       "id": "high-protein-creamy-tomato-pasta-cottage-cheese",
       "title": "High-Protein Creamy Tomato Pasta (Cottage Cheese)",
       "tags": [
-        "eggs",
         "pasta",
         "dinner",
+        "vegetarian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 4,
@@ -41882,6 +41930,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 10,
@@ -42028,6 +42077,7 @@
       "tags": [
         "dessert",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -42139,7 +42189,6 @@
       "id": "chocolate-peanut-crunch-balls",
       "title": "Chocolate Peanut Crunch Balls",
       "tags": [
-        "rice",
         "dessert",
         "baking",
         "vegetarian",
@@ -42263,6 +42312,8 @@
       "id": "date-snickers",
       "title": "Date Snickers",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -42383,12 +42434,11 @@
       "id": "basic-indian-curry-gravy",
       "title": "Basic Indian Curry Gravy",
       "tags": [
-        "chicken",
-        "pork",
         "curry",
         "meal prep",
         "indian",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -42863,6 +42913,7 @@
       "id": "seeni-sambol-puff-pastry-rolls",
       "title": "Seeni Sambol Puff Pastry Rolls",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 12,
@@ -43097,6 +43148,8 @@
       "id": "aloo-shimla-mirch-ki-sabzi-potato-bell-pepper-stir-fry",
       "title": "Aloo Shimla Mirch ki Sabzi (Potato Bell Pepper Stir-Fry)",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -43382,8 +43435,8 @@
       "id": "gulab-jamun-cheesecake",
       "title": "Gulab Jamun Cheesecake",
       "tags": [
-        "eggs",
         "dessert",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -43897,6 +43950,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 8,
@@ -44140,7 +44194,6 @@
       "title": "Green Air-Fried Chicken",
       "tags": [
         "chicken",
-        "eggs",
         "air fryer",
         "baking",
         "indian",
@@ -44889,11 +44942,9 @@
       "id": "korean-pajeon-vegetable-pancake",
       "title": "Korean Pajeon (Vegetable Pancake)",
       "tags": [
-        "eggs",
-        "rice",
-        "dessert",
         "breakfast",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -45097,12 +45148,11 @@
       "title": "Chatpata Paneer Sandwich",
       "tags": [
         "paneer",
-        "eggs",
         "meal prep",
-        "baking",
         "sandwich",
         "indian",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -45555,9 +45605,7 @@
       "id": "pan-kebabs-with-rice",
       "title": "Pan Kebabs with Rice",
       "tags": [
-        "chicken",
         "beef",
-        "lamb",
         "rice",
         "meal prep",
         "high protein",
@@ -45701,12 +45749,12 @@
       "id": "jollof-rice",
       "title": "Jollof Rice",
       "tags": [
-        "tofu",
         "rice",
         "curry",
         "indian",
         "dinner",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 3,
@@ -46170,6 +46218,7 @@
       "title": "Sweet Potato Hash Brown Waffles",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 8,
@@ -46301,7 +46350,6 @@
       "title": "Chicken Kababs",
       "tags": [
         "chicken",
-        "dessert",
         "high protein",
         "from Instagram"
       ],
@@ -47057,7 +47105,6 @@
       "id": "649-calorie-12-inch-pepperoni-pizza",
       "title": "649-Calorie 12-Inch Pepperoni Pizza",
       "tags": [
-        "chicken",
         "eggs",
         "baking",
         "high protein",
@@ -47393,8 +47440,8 @@
       "title": "Oatmeal Protein Pancakes",
       "tags": [
         "eggs",
-        "dessert",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -47515,6 +47562,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -48050,7 +48098,6 @@
       "tags": [
         "beef",
         "rice",
-        "salad",
         "korean",
         "asian",
         "high protein",
@@ -48381,6 +48428,7 @@
         "dessert",
         "baking",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 12,
@@ -48931,6 +48979,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 12,
@@ -49133,6 +49182,7 @@
         "dessert",
         "baking",
         "sandwich",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 5,
@@ -49312,8 +49362,9 @@
       "id": "peanut-butter-cup-rice-cake",
       "title": "Peanut Butter Cup Rice Cake",
       "tags": [
-        "rice",
         "dessert",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -49408,6 +49459,7 @@
         "dessert",
         "baking",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 12,
@@ -49637,6 +49689,7 @@
         "dessert",
         "baking",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 20,
@@ -50337,6 +50390,7 @@
         "eggs",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -50480,6 +50534,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -50604,6 +50659,7 @@
         "air fryer",
         "dessert",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -50723,6 +50779,7 @@
         "baking",
         "breakfast",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -50881,6 +50938,7 @@
         "baking",
         "breakfast",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 9,
@@ -51086,6 +51144,7 @@
         "air fryer",
         "dessert",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -51196,6 +51255,7 @@
         "eggs",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -51321,12 +51381,12 @@
       "id": "6-minute-air-fryer-oat-cookie",
       "title": "6-Minute Air Fryer Oat Cookie",
       "tags": [
-        "eggs",
         "air fryer",
         "dessert",
         "baking",
         "breakfast",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -51479,6 +51539,7 @@
       "tags": [
         "dessert",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -51833,6 +51894,7 @@
       "tags": [
         "eggs",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -51958,6 +52020,7 @@
       "title": "Sweet Potato Quinoa Bowls with Almond Sauce",
       "tags": [
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -52272,6 +52335,7 @@
         "baking",
         "breakfast",
         "high protein",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -52418,6 +52482,7 @@
       "title": "Air Fryer Pretzel Bites with Cheese Dip",
       "tags": [
         "air fryer",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -52552,6 +52617,7 @@
       "tags": [
         "eggs",
         "air fryer",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -52688,6 +52754,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -52807,7 +52874,6 @@
       "title": "Chili Oil Spam Rice Bowl",
       "tags": [
         "eggs",
-        "noodles",
         "rice",
         "asian",
         "dinner",
@@ -53011,9 +53077,10 @@
       "tags": [
         "eggs",
         "meal prep",
-        "baking",
         "breakfast",
         "sandwich",
+        "vegetarian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 2,
@@ -53181,9 +53248,7 @@
       "id": "high-protein-pancake-tacos",
       "title": "High-Protein Pancake Tacos",
       "tags": [
-        "pork",
         "eggs",
-        "dessert",
         "breakfast",
         "mexican",
         "from Instagram"
@@ -53339,6 +53404,7 @@
         "baking",
         "breakfast",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -53461,6 +53527,7 @@
       "tags": [
         "baking",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -53720,7 +53787,7 @@
       "title": "Creamy Coconut Chickpeas with Rice",
       "tags": [
         "rice",
-        "dessert",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -53892,6 +53959,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -53979,9 +54047,10 @@
       "id": "moong-dal-chilla-lentil-pancakes",
       "title": "Moong Dal Chilla (Lentil Pancakes)",
       "tags": [
-        "dessert",
         "breakfast",
         "indian",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 3,
@@ -54385,6 +54454,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -55390,6 +55460,7 @@
       "tags": [
         "rice",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -55494,6 +55565,7 @@
         "meal prep",
         "wraps",
         "mexican",
+        "high protein",
         "from Instagram"
       ],
       "servings": 18,
@@ -55746,9 +55818,9 @@
       "id": "hari-chutney-premix-instant-green-chutney",
       "title": "Hari Chutney Premix (Instant Green Chutney)",
       "tags": [
-        "breakfast",
-        "sandwich",
         "indian",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 8,
@@ -55906,6 +55978,7 @@
       "title": "Crunchy Spicy Tahini Chickpeas",
       "tags": [
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -56004,6 +56077,7 @@
       "title": "Cinnamon Roll Chickpea Snack",
       "tags": [
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -57244,12 +57318,12 @@
       "title": "Korean BBQ Chicken Wraps",
       "tags": [
         "chicken",
-        "rice",
         "sheet pan",
         "meal prep",
         "baking",
         "wraps",
         "korean",
+        "high protein",
         "from Instagram"
       ],
       "servings": 10,
@@ -58084,6 +58158,7 @@
       "id": "jamaican-carrot-juice",
       "title": "Jamaican Carrot Juice",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -58422,7 +58497,6 @@
       "title": "High-Protein Chicken Biryani (60 g Protein)",
       "tags": [
         "chicken",
-        "eggs",
         "rice",
         "meal prep",
         "indian",
@@ -58587,7 +58661,7 @@
       "id": "fermented-banana-beverage-banana-root-beer",
       "title": "Fermented Banana Beverage (Banana Root Beer)",
       "tags": [
-        "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -58744,7 +58818,6 @@
         "pork",
         "eggs",
         "salad",
-        "wraps",
         "from Instagram"
       ],
       "servings": 2,
@@ -58976,6 +59049,8 @@
       "id": "homemade-sprite-lemon-lime-soda",
       "title": "Homemade Sprite (Lemon Lime Soda)",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -59114,6 +59189,7 @@
         "curry",
         "indian",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -59381,6 +59457,7 @@
         "curry",
         "dinner",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -59601,6 +59678,7 @@
       "id": "jamaican-peanut-punch",
       "title": "Jamaican Peanut Punch",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -59779,10 +59857,9 @@
       "id": "halal-guys-style-white-sauce-low-calorie",
       "title": "Halal Guys-Style White Sauce (Low-Calorie)",
       "tags": [
-        "chicken",
-        "beef",
         "rice",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 7,
@@ -59910,9 +59987,7 @@
       "title": "Tandoori Paneer Tikka Bowl",
       "tags": [
         "paneer",
-        "eggs",
         "rice",
-        "wraps",
         "indian",
         "dinner",
         "vegetarian",
@@ -60387,7 +60462,6 @@
       "tags": [
         "chicken",
         "pasta",
-        "noodles",
         "curry",
         "baking",
         "indian",
@@ -60714,7 +60788,6 @@
       "id": "rice-cooker-bibimbap",
       "title": "Rice Cooker Bibimbap",
       "tags": [
-        "eggs",
         "rice",
         "korean",
         "asian",
@@ -61193,7 +61266,6 @@
       "id": "oven-baked-samosa-pot-pie",
       "title": "Oven-Baked Samosa Pot Pie",
       "tags": [
-        "rice",
         "baking",
         "dinner",
         "vegetarian",
@@ -61543,7 +61615,6 @@
       "tags": [
         "paneer",
         "noodles",
-        "baking",
         "indian",
         "asian",
         "dinner",
@@ -61774,7 +61845,8 @@
       "id": "dalgona-coffee-sugar-free-whipped-coffee",
       "title": "Dalgona Coffee (Sugar-Free Whipped Coffee)",
       "tags": [
-        "indian",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -62093,9 +62165,8 @@
       "title": "Fluffy Buttermilk Pancakes",
       "tags": [
         "eggs",
-        "dessert",
         "breakfast",
-        "wraps",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 4,
@@ -62273,7 +62344,6 @@
       "title": "Beef and Anchovy Bulking Meal",
       "tags": [
         "beef",
-        "breakfast",
         "high protein",
         "from Instagram"
       ],
@@ -62459,6 +62529,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 9,
@@ -62642,9 +62713,9 @@
       "id": "imo-mochi-potato-mochi",
       "title": "Imo Mochi (Potato Mochi)",
       "tags": [
-        "rice",
         "asian",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -62794,6 +62865,7 @@
       "tags": [
         "air fryer",
         "breakfast",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 3,
@@ -62894,6 +62966,7 @@
         "baking",
         "indian",
         "dinner",
+        "high protein",
         "from Instagram"
       ],
       "servings": 3,
@@ -63335,7 +63408,7 @@
       "tags": [
         "lamb",
         "baking",
-        "salad",
+        "high protein",
         "from Instagram"
       ],
       "servings": 5,
@@ -63659,6 +63732,8 @@
       "title": "Sourdough Pizza Dough (Two-Day Ferment)",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 1,
@@ -63790,6 +63865,7 @@
       "tags": [
         "rice",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 2,
@@ -63953,6 +64029,7 @@
       "tags": [
         "air fryer",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 8,
@@ -64164,6 +64241,8 @@
       "id": "15-minute-samosas-roti-shortcut",
       "title": "15-Minute Samosas (Roti Shortcut)",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -64345,6 +64424,7 @@
         "eggs",
         "indian",
         "high protein",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -64602,9 +64682,9 @@
       "id": "gulab-jamun-churro",
       "title": "Gulab Jamun Churro",
       "tags": [
-        "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 5,
@@ -65243,6 +65323,8 @@
         "curry",
         "indian",
         "dinner",
+        "vegetarian",
+        "high protein",
         "from Instagram"
       ],
       "servings": 5,
@@ -65924,6 +66006,7 @@
       "id": "vanilla-cardamom-shaken-coffee",
       "title": "Vanilla Cardamom Shaken Coffee",
       "tags": [
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -66500,6 +66583,7 @@
       "tags": [
         "curry",
         "dinner",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -66720,6 +66804,7 @@
         "pasta",
         "dinner",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 4,
@@ -66849,7 +66934,6 @@
       "title": "Smashed Paneer Kathi Roll Taco",
       "tags": [
         "paneer",
-        "eggs",
         "mexican",
         "indian",
         "dinner",
@@ -67249,6 +67333,7 @@
       "title": "Extra-Crispy Feta Fried Eggs",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 1,
@@ -67612,13 +67697,10 @@
       "id": "macro-friendly-pizza-rolls",
       "title": "Macro-Friendly Pizza Rolls",
       "tags": [
-        "chicken",
-        "rice",
         "meal prep",
-        "dessert",
-        "breakfast",
         "sandwich",
         "mexican",
+        "high protein",
         "from Instagram"
       ],
       "servings": 8,
@@ -67757,6 +67839,7 @@
       "tags": [
         "breakfast",
         "indian",
+        "vegetarian",
         "from Instagram"
       ],
       "servings": 6,
@@ -68044,8 +68127,6 @@
       "id": "halloumi-fajita-traybake",
       "title": "Halloumi Fajita Traybake",
       "tags": [
-        "chicken",
-        "eggs",
         "baking",
         "wraps",
         "high protein",
@@ -68255,7 +68336,6 @@
       "title": "High-Protein Chicken Fajita Rice",
       "tags": [
         "chicken",
-        "eggs",
         "rice",
         "meal prep",
         "high protein",
@@ -68478,11 +68558,11 @@
       "id": "bisi-bele-bath",
       "title": "Bisi Bele Bath",
       "tags": [
-        "eggs",
         "rice",
         "curry",
         "dinner",
         "vegetarian",
+        "vegan",
         "from Instagram"
       ],
       "servings": 2,
@@ -69005,9 +69085,7 @@
       "title": "Chicken Stroganoff with Veggies",
       "tags": [
         "chicken",
-        "beef",
         "pasta",
-        "soup",
         "from Google Drive"
       ],
       "servings": 4,
@@ -69166,7 +69244,6 @@
       "title": "Sticky Chicken",
       "tags": [
         "chicken",
-        "rice",
         "asian",
         "high protein",
         "dinner",
@@ -69806,6 +69883,7 @@
         "chicken",
         "slow cooker",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 9,
@@ -70129,6 +70207,7 @@
       "tags": [
         "chicken",
         "salad",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 3,
@@ -70557,6 +70636,7 @@
       "tags": [
         "chicken",
         "soup",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 6,
@@ -70982,6 +71062,7 @@
       "tags": [
         "beef",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 3,
@@ -71415,6 +71496,7 @@
       "tags": [
         "beef",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 6,
@@ -71528,6 +71610,7 @@
         "eggs",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 4,
@@ -72104,7 +72187,6 @@
       "title": "Herb Breaded Salmon",
       "tags": [
         "fish",
-        "rice",
         "baking",
         "high protein",
         "dinner",
@@ -72305,9 +72387,9 @@
       "title": "Glazed Salmon",
       "tags": [
         "fish",
-        "rice",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 4,
@@ -72655,7 +72737,6 @@
       "id": "best-fish-ever",
       "title": "Best Fish Ever",
       "tags": [
-        "chicken",
         "fish",
         "high protein",
         "dinner",
@@ -72860,6 +72941,7 @@
       "id": "crab-roll",
       "title": "Crab Roll",
       "tags": [
+        "seafood",
         "from Google Drive"
       ],
       "servings": 5,
@@ -73015,6 +73097,7 @@
         "eggs",
         "rice",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -73141,6 +73224,7 @@
       "tags": [
         "eggs",
         "wraps",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -73663,6 +73747,7 @@
         "rice",
         "japanese",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 8,
@@ -73901,6 +73986,9 @@
         "noodles",
         "rice",
         "dinner",
+        "vegetarian",
+        "vegan",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 1,
@@ -74061,8 +74149,8 @@
       "id": "italian-grilled-cheese",
       "title": "Italian Grilled Cheese",
       "tags": [
-        "baking",
         "sandwich",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -74217,7 +74305,7 @@
       "id": "salt-amp-vinegar-smashed-potatoes",
       "title": "Salt & Vinegar Smashed Potatoes",
       "tags": [
-        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -74339,6 +74427,8 @@
       "title": "Sweet Potato Fries",
       "tags": [
         "air fryer",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -74456,6 +74546,7 @@
       "title": "Air Fryer Garlicky Spinach Artichoke Dip",
       "tags": [
         "high protein",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -74606,6 +74697,8 @@
       "id": "broccoli-slaw",
       "title": "Broccoli Slaw",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -74750,7 +74843,6 @@
       "id": "sweet-pea-soup",
       "title": "Sweet Pea Soup",
       "tags": [
-        "chicken",
         "soup",
         "from Google Drive"
       ],
@@ -74932,7 +75024,6 @@
       "id": "no-bean-chili",
       "title": "No-Bean Chili",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -75148,7 +75239,6 @@
       "id": "mexi-cauli-soup",
       "title": "Mexi-Cauli Soup",
       "tags": [
-        "chicken",
         "rice",
         "soup",
         "high protein",
@@ -75385,7 +75475,6 @@
       "id": "basic-marinara",
       "title": "Basic Marinara",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -75553,8 +75642,9 @@
       "id": "quick-salad-dressing",
       "title": "Quick Salad Dressing",
       "tags": [
-        "rice",
         "salad",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -75654,6 +75744,8 @@
       "id": "orange-balsamic-glaze",
       "title": "Orange Balsamic Glaze",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 16,
@@ -75763,6 +75855,7 @@
       "id": "greens-smoothie",
       "title": "Greens Smoothie",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -75874,7 +75967,7 @@
       "title": "Cinnamon Bun French Toast",
       "tags": [
         "eggs",
-        "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 3,
@@ -76021,6 +76114,7 @@
       "tags": [
         "eggs",
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -76176,9 +76270,10 @@
       "id": "slow-cooker-blueberry-banana-granola",
       "title": "Slow Cooker Blueberry Banana Granola",
       "tags": [
-        "rice",
         "slow cooker",
         "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 16,
@@ -76401,6 +76496,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 17,
@@ -76591,6 +76687,8 @@
       "tags": [
         "eggs",
         "baking",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -76773,6 +76871,7 @@
       "title": "Fruit Fluff",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -76883,9 +76982,9 @@
       "id": "slow-cooker-ooey-gooey-chocolate-cake",
       "title": "Slow Cooker Ooey Gooey Chocolate Cake",
       "tags": [
-        "rice",
         "slow cooker",
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 18,
@@ -77106,6 +77205,8 @@
       "tags": [
         "eggs",
         "baking",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -77386,6 +77487,8 @@
       "id": "chocolate-raspberry-protein-sorbet",
       "title": "Chocolate Raspberry Protein Sorbet",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -77477,7 +77580,7 @@
         "eggs",
         "breakfast",
         "sandwich",
-        "wraps",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 6,
@@ -77625,6 +77728,8 @@
         "sheet pan",
         "baking",
         "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -77843,11 +77948,11 @@
       "id": "tofu-scramble",
       "title": "Tofu Scramble",
       "tags": [
-        "chicken",
         "tofu",
         "curry",
-        "wraps",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 3,
@@ -78211,12 +78316,11 @@
       "id": "mrb-meal-replacement-bars",
       "title": "MRB (Meal Replacement Bars)",
       "tags": [
-        "eggs",
         "pasta",
-        "rice",
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 7,
@@ -79378,7 +79482,6 @@
         "chicken",
         "pasta",
         "baking",
-        "soup",
         "high protein",
         "from Google Drive"
       ],
@@ -79588,7 +79691,6 @@
       "id": "steak-squash-amp-lentil-enchilada-bake",
       "title": "Steak, Squash & Lentil Enchilada Bake",
       "tags": [
-        "chicken",
         "beef",
         "baking",
         "wraps",
@@ -79959,7 +80061,6 @@
         "chicken",
         "pasta",
         "slow cooker",
-        "breakfast",
         "from Google Drive"
       ],
       "servings": 6,
@@ -80329,6 +80430,8 @@
       "id": "balsamic-oranges",
       "title": "Balsamic Oranges",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -80448,6 +80551,8 @@
       "tags": [
         "pasta",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 17,
@@ -80634,6 +80739,8 @@
       "id": "glazed-carrots",
       "title": "Glazed Carrots",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -80778,6 +80885,8 @@
         "rice",
         "wraps",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 7,
@@ -80930,6 +81039,8 @@
       "tags": [
         "rice",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 6,
@@ -81043,8 +81154,9 @@
       "id": "frozen-banana-bites",
       "title": "Frozen Banana Bites",
       "tags": [
-        "rice",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 15,
@@ -81175,6 +81287,8 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 16,
@@ -81500,9 +81614,9 @@
       "id": "raw-spring-rolls",
       "title": "Raw Spring Rolls",
       "tags": [
-        "eggs",
-        "rice",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -81624,7 +81738,6 @@
       "id": "coconut-pasta",
       "title": "Coconut Pasta",
       "tags": [
-        "fish",
         "pasta",
         "dinner",
         "from Google Drive"
@@ -81814,6 +81927,8 @@
         "pasta",
         "air fryer",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -81931,10 +82046,10 @@
       "title": "Creamy Coleslaw",
       "tags": [
         "tofu",
-        "rice",
         "japanese",
         "dinner",
         "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -82053,8 +82168,6 @@
       "id": "roasted-tomato-bread-pudding",
       "title": "Roasted Tomato Bread Pudding",
       "tags": [
-        "eggs",
-        "dessert",
         "baking",
         "from Google Drive"
       ],
@@ -82271,7 +82384,6 @@
       "id": "big-batch-tomato-chipotle-red-sauce",
       "title": "Big Batch Tomato Chipotle Red Sauce",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -82491,6 +82603,8 @@
       "id": "veggie-rollups",
       "title": "Veggie Rollups",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 16,
@@ -82654,6 +82768,8 @@
       "id": "oven-roasted-mushrooms",
       "title": "Oven Roasted Mushrooms",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -82786,6 +82902,7 @@
       "title": "Cheezy Bread",
       "tags": [
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -82950,6 +83067,7 @@
         "tofu",
         "dinner",
         "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -83118,8 +83236,9 @@
       "id": "triple-chocolate-bread",
       "title": "Triple Chocolate Bread",
       "tags": [
-        "eggs",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 12,
@@ -83351,8 +83470,6 @@
       "id": "dark-cherry-bread-pudding",
       "title": "Dark Cherry Bread Pudding",
       "tags": [
-        "chicken",
-        "eggs",
         "dessert",
         "baking",
         "from Google Drive"
@@ -83561,9 +83678,7 @@
       "tags": [
         "chicken",
         "beef",
-        "eggs",
         "baking",
-        "wraps",
         "dinner",
         "from Google Drive"
       ],
@@ -83821,7 +83936,6 @@
       "id": "curry-pasta",
       "title": "Curry Pasta",
       "tags": [
-        "chicken",
         "pasta",
         "noodles",
         "curry",
@@ -84045,6 +84159,8 @@
       "id": "power-snack",
       "title": "Power Snack",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -84116,6 +84232,7 @@
       "title": "Ham and Cheese Tart",
       "tags": [
         "baking",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 4,
@@ -84312,8 +84429,8 @@
       "id": "meat-and-cheese-pockets",
       "title": "Meat and Cheese Pockets",
       "tags": [
-        "eggs",
         "baking",
+        "pork",
         "from Google Drive"
       ],
       "servings": 9,
@@ -85116,10 +85233,7 @@
       "id": "cod-chowdah",
       "title": "Cod Chowdah",
       "tags": [
-        "chicken",
-        "pork",
         "fish",
-        "wraps",
         "high protein",
         "dinner",
         "from Google Drive"
@@ -85626,9 +85740,10 @@
       "id": "pb-chocolate-brownie-cake",
       "title": "PB Chocolate Brownie Cake",
       "tags": [
-        "eggs",
         "dessert",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 12,
@@ -85823,7 +85938,6 @@
       "id": "pumpkin-pb-chocolate-chip-cookie-pops",
       "title": "Pumpkin PB Chocolate Chip Cookie Pops",
       "tags": [
-        "eggs",
         "dessert",
         "baking",
         "vegetarian",
@@ -86202,6 +86316,7 @@
       "title": "Chocolate Chip Cookie Dough Bars",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 36,
@@ -86413,6 +86528,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 7,
@@ -86537,7 +86653,8 @@
       "tags": [
         "dessert",
         "baking",
-        "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 10,
@@ -86709,9 +86826,7 @@
       "title": "Eat Your Greens Chicken Stew",
       "tags": [
         "chicken",
-        "beef",
         "curry",
-        "dessert",
         "indian",
         "high protein",
         "from Google Drive"
@@ -86936,7 +87051,6 @@
       "id": "lemon-pepper-halibut",
       "title": "Lemon Pepper Halibut",
       "tags": [
-        "chicken",
         "fish",
         "high protein",
         "dinner",
@@ -87429,6 +87543,7 @@
       "tags": [
         "fish",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 7,
@@ -87672,7 +87787,6 @@
       "id": "tomato-basil-tilapia",
       "title": "Tomato Basil Tilapia",
       "tags": [
-        "chicken",
         "fish",
         "high protein",
         "dinner",
@@ -87856,9 +87970,9 @@
       "title": "Asian Fish Packets",
       "tags": [
         "fish",
-        "rice",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
@@ -88094,7 +88208,6 @@
       "title": "Salmon Cakes",
       "tags": [
         "fish",
-        "dessert",
         "baking",
         "from Google Drive"
       ],
@@ -88307,6 +88420,7 @@
         "fish",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -88475,6 +88589,7 @@
         "curry",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 7,
@@ -88851,6 +88966,7 @@
       "tags": [
         "eggs",
         "high protein",
+        "seafood",
         "from Google Drive"
       ],
       "servings": 3,
@@ -89042,6 +89158,7 @@
         "curry",
         "high protein",
         "dinner",
+        "seafood",
         "from Google Drive"
       ],
       "servings": 2,
@@ -89232,6 +89349,7 @@
         "eggs",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 4,
@@ -90920,6 +91038,7 @@
       "tags": [
         "chicken",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -91087,6 +91206,7 @@
       "tags": [
         "chicken",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -91242,6 +91362,7 @@
       "tags": [
         "beef",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 1,
@@ -91376,7 +91497,6 @@
       "id": "slow-cooker-adobo-turkey-breast",
       "title": "Slow Cooker Adobo Turkey Breast",
       "tags": [
-        "chicken",
         "slow cooker",
         "high protein",
         "dinner",
@@ -91591,6 +91711,7 @@
         "eggs",
         "baking",
         "sandwich",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
@@ -91757,8 +91878,6 @@
       "id": "slow-cooker-rosemary-fennel-turkey-breast",
       "title": "Slow Cooker Rosemary Fennel Turkey Breast",
       "tags": [
-        "chicken",
-        "pork",
         "slow cooker",
         "high protein",
         "dinner",
@@ -92015,7 +92134,6 @@
       "id": "my-favorite-red-sauce-with-ground-turkey",
       "title": "My Favorite Red Sauce with Ground Turkey",
       "tags": [
-        "chicken",
         "high protein",
         "dinner",
         "from Google Drive"
@@ -92857,6 +92975,7 @@
         "beef",
         "mexican",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 3,
@@ -93027,7 +93146,6 @@
       "tags": [
         "beef",
         "eggs",
-        "pasta",
         "baking",
         "dinner",
         "from Google Drive"
@@ -93634,10 +93752,9 @@
       "id": "beef-on-a-stick",
       "title": "Beef on a Stick",
       "tags": [
-        "chicken",
         "beef",
-        "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -93817,7 +93934,6 @@
       "id": "skillet-tacos",
       "title": "Skillet Tacos",
       "tags": [
-        "chicken",
         "beef",
         "mexican",
         "high protein",
@@ -93986,8 +94102,8 @@
       "title": "Tamari Eggs",
       "tags": [
         "eggs",
-        "rice",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -94092,6 +94208,7 @@
         "sheet pan",
         "baking",
         "high protein",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -94264,6 +94381,7 @@
       "tags": [
         "eggs",
         "salad",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -94359,6 +94477,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -94506,6 +94625,7 @@
         "curry",
         "mexican",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -94664,6 +94784,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -94767,6 +94888,7 @@
       "title": "Egg White Avocado Scramble",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -94895,6 +95017,8 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
@@ -95262,6 +95386,7 @@
       "title": "Poached Egg Whites",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -95370,7 +95495,6 @@
       "id": "pan-saut-ed-mushrooms",
       "title": "Pan Sautéed Mushrooms",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -95513,6 +95637,8 @@
       "title": "Oven Baked Crispy Green Beans",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -95653,6 +95779,8 @@
       "tags": [
         "sheet pan",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -95824,7 +95952,8 @@
       "title": "Kale Chips",
       "tags": [
         "baking",
-        "salad",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -96034,6 +96163,8 @@
       "title": "Cucumber Salad",
       "tags": [
         "salad",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 3,
@@ -96129,9 +96260,10 @@
       "id": "sesame-broccoli-and-cauliflower",
       "title": "Sesame Broccoli and Cauliflower",
       "tags": [
-        "rice",
         "baking",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 10,
@@ -96342,6 +96474,8 @@
       "id": "oven-roasted-tomatoes",
       "title": "Oven Roasted Tomatoes",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -96433,7 +96567,6 @@
       "id": "asparagus-soup",
       "title": "Asparagus (Soup!)",
       "tags": [
-        "chicken",
         "soup",
         "from Google Drive"
       ],
@@ -96643,6 +96776,7 @@
       "title": "Zucchini Chips",
       "tags": [
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -96816,8 +96950,8 @@
       "title": "Flavored Nut Butter",
       "tags": [
         "dessert",
-        "baking",
-        "sandwich",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 2,
@@ -96912,6 +97046,8 @@
       "title": "Oven Roasted Nuts",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 19,
@@ -97053,7 +97189,8 @@
       "id": "guac-spread",
       "title": "Guac Spread",
       "tags": [
-        "wraps",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 5,
@@ -97197,7 +97334,7 @@
       "id": "ranch-dressing",
       "title": "Ranch Dressing",
       "tags": [
-        "salad",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 16,
@@ -97329,6 +97466,8 @@
       "id": "basil-oil",
       "title": "Basil Oil",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 2,
@@ -97563,6 +97702,7 @@
       "id": "kale-spinach-pesto",
       "title": "Kale Spinach Pesto",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 16,
@@ -97732,6 +97872,8 @@
         "pasta",
         "noodles",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 2,
@@ -97868,6 +98010,8 @@
       "tags": [
         "sheet pan",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 10,
@@ -98030,6 +98174,8 @@
       "tags": [
         "dessert",
         "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -98151,6 +98297,7 @@
       "title": "Fruit Cream",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -98247,6 +98394,7 @@
       "title": "Basic Crepes",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -98378,6 +98526,8 @@
       "title": "Apple Chips",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 2,
@@ -98524,6 +98674,8 @@
       "title": "Baked Strawberry Mint Applesauce",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 3,
@@ -98698,6 +98850,7 @@
         "eggs",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 18,
@@ -98922,7 +99075,6 @@
       "id": "quinoa-tabbouleh",
       "title": "Quinoa Tabbouleh",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -99066,6 +99218,7 @@
       "tags": [
         "pasta",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -99249,6 +99402,8 @@
       "title": "Banana Pecan Crisps",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 2,
@@ -99429,6 +99584,7 @@
       "title": "Quinoa Pudding with Strawberries and Pistachios",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 5,
@@ -99595,6 +99751,7 @@
         "baking",
         "breakfast",
         "wraps",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -99773,6 +99930,7 @@
       "title": "Peanut Butter Strawberry Banana Pancakes",
       "tags": [
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -99953,7 +100111,6 @@
       "id": "quinoa-protein-bowl",
       "title": "Quinoa Protein Bowl",
       "tags": [
-        "chicken",
         "eggs",
         "dinner",
         "from Google Drive"
@@ -100073,7 +100230,6 @@
       "id": "turkey-provolone-rosemary-spiedini",
       "title": "Turkey Provolone Rosemary Spiedini",
       "tags": [
-        "dessert",
         "baking",
         "sandwich",
         "from Google Drive"
@@ -100437,6 +100593,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -100827,6 +100984,8 @@
       "title": "Hot Crab Dip with Homemade Tortilla Chips",
       "tags": [
         "baking",
+        "seafood",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -101059,6 +101218,8 @@
       "title": "Homemade Tortilla Chips",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -101179,6 +101340,7 @@
       "id": "deviled-strawberries",
       "title": "Deviled Strawberries",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -101284,6 +101446,8 @@
       "title": "Roasted Strawberry Vanilla Bean Fro-Yo",
       "tags": [
         "baking",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -101434,6 +101598,7 @@
         "dessert",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -101593,9 +101758,8 @@
       "title": "Egg White in a Hole with Kale",
       "tags": [
         "eggs",
-        "dessert",
-        "baking",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -101754,6 +101918,7 @@
       "id": "iced-coffee-protein-smoothie",
       "title": "Iced Coffee Protein Smoothie",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -101851,6 +102016,7 @@
       "tags": [
         "eggs",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -102031,6 +102197,7 @@
         "eggs",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -102270,6 +102437,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -102455,9 +102623,9 @@
       "title": "Pumpkin Apple Protein Muffins",
       "tags": [
         "eggs",
-        "rice",
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -102675,6 +102843,7 @@
       "title": "Casein Pudding",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -102755,8 +102924,8 @@
       "title": "Five Spice Salmon",
       "tags": [
         "fish",
-        "rice",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 3,
@@ -103139,6 +103308,7 @@
       "tags": [
         "fish",
         "salad",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
@@ -103249,7 +103419,6 @@
       "title": "Spicy Baked Haddock",
       "tags": [
         "fish",
-        "rice",
         "curry",
         "baking",
         "japanese",
@@ -103626,9 +103795,9 @@
       "id": "white-fish-and-roasted-veggies-in-sauce",
       "title": "White Fish and Roasted Veggies in Sauce",
       "tags": [
-        "chicken",
         "fish",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -104700,6 +104869,7 @@
       "tags": [
         "eggs",
         "baking",
+        "seafood",
         "from Google Drive"
       ],
       "servings": 5,
@@ -104878,10 +105048,10 @@
       "id": "parmesan-scallops-with-asparagus-puree",
       "title": "Parmesan Scallops with Asparagus Puree",
       "tags": [
-        "chicken",
         "baking",
         "high protein",
         "dinner",
+        "seafood",
         "from Google Drive"
       ],
       "servings": 2,
@@ -105155,6 +105325,7 @@
       "tags": [
         "seafood",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
@@ -106098,6 +106269,7 @@
       "tags": [
         "chicken",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 7,
@@ -106359,7 +106531,6 @@
       "title": "(Not) Fried Chicken",
       "tags": [
         "chicken",
-        "rice",
         "dinner",
         "from Google Drive"
       ],
@@ -106576,7 +106747,6 @@
       "title": "Tahini Chicken with Tahini Mint Dressing",
       "tags": [
         "chicken",
-        "rice",
         "curry",
         "baking",
         "high protein",
@@ -106892,6 +107062,7 @@
       "tags": [
         "chicken",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -107121,7 +107292,6 @@
       "tags": [
         "chicken",
         "baking",
-        "wraps",
         "high protein",
         "dinner",
         "from Google Drive"
@@ -107375,7 +107545,6 @@
       "title": "BBQ Chicken",
       "tags": [
         "chicken",
-        "rice",
         "baking",
         "high protein",
         "dinner",
@@ -108213,7 +108382,6 @@
       "title": "Turkey Mushroom Muffins",
       "tags": [
         "curry",
-        "dessert",
         "baking",
         "from Google Drive"
       ],
@@ -109114,9 +109282,7 @@
       "id": "bison-meatballs",
       "title": "Bison Meatballs",
       "tags": [
-        "dessert",
         "baking",
-        "breakfast",
         "high protein",
         "from Google Drive"
       ],
@@ -109600,6 +109766,7 @@
         "wraps",
         "mexican",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
@@ -109825,6 +109992,7 @@
         "beef",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 10,
@@ -110504,7 +110672,6 @@
       "tags": [
         "beef",
         "baking",
-        "soup",
         "from Google Drive"
       ],
       "servings": 3,
@@ -110752,7 +110919,6 @@
       "id": "egg-drop-soup",
       "title": "Egg Drop Soup",
       "tags": [
-        "chicken",
         "eggs",
         "soup",
         "from Google Drive"
@@ -110910,6 +111076,7 @@
       "title": "4 Minute Eggs",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -111037,6 +111204,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -111190,6 +111358,8 @@
       "tags": [
         "eggs",
         "baking",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -111735,7 +111905,6 @@
       "id": "skillet-mushrooms-in-sauce",
       "title": "Skillet Mushrooms in Sauce",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -111919,8 +112088,9 @@
       "id": "asian-roasted-brussels-sprouts",
       "title": "Asian Roasted Brussels Sprouts",
       "tags": [
-        "rice",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -112115,6 +112285,8 @@
       "id": "caramelized-onions-and-leeks",
       "title": "Caramelized Onions and Leeks",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -112284,6 +112456,8 @@
         "pasta",
         "noodles",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 5,
@@ -112530,6 +112704,8 @@
       "id": "pistachio-mint-cucumbers",
       "title": "Pistachio Mint Cucumbers",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 4,
@@ -112641,6 +112817,8 @@
       "tags": [
         "pasta",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 6,
@@ -112804,10 +112982,11 @@
       "id": "thai-curry-veggies",
       "title": "Thai Curry Veggies",
       "tags": [
-        "rice",
         "curry",
         "japanese",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 6,
@@ -113045,6 +113224,8 @@
       "id": "roasted-squash-with-spinach",
       "title": "Roasted Squash with Spinach",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 6,
@@ -113205,9 +113386,9 @@
       "id": "eggplant-crisps",
       "title": "Eggplant Crisps",
       "tags": [
-        "pork",
         "baking",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -113371,8 +113552,8 @@
       "id": "frozen-lime-mini-pies",
       "title": "Frozen Lime Mini Pies",
       "tags": [
-        "rice",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 5,
@@ -113612,6 +113793,7 @@
       "id": "avocado-crema",
       "title": "Avocado Crema",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 16,
@@ -113679,6 +113861,7 @@
       "title": "Stovetop Pumpkin Pie",
       "tags": [
         "eggs",
+        "dessert",
         "from Google Drive"
       ],
       "servings": 12,
@@ -113899,6 +114082,8 @@
       "title": "Spicy Tamari Cashews",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 26,
@@ -114050,7 +114235,6 @@
       "id": "enchilada-sauce",
       "title": "Enchilada Sauce",
       "tags": [
-        "chicken",
         "dinner",
         "from Google Drive"
       ],
@@ -114217,6 +114401,8 @@
       "title": "Almond Tamari Salad Dressing",
       "tags": [
         "salad",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 26,
@@ -114378,6 +114564,8 @@
       "id": "cashew-cream",
       "title": "Cashew Cream",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 32,
@@ -114491,6 +114679,7 @@
       "id": "peanut-butter-caramel-dip-with-chocolate-chips",
       "title": "Peanut Butter Caramel Dip with Chocolate Chips",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -114609,6 +114798,7 @@
       "id": "sundried-tomato-basil-spread",
       "title": "Sundried Tomato Basil Spread",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 28,
@@ -114753,6 +114943,8 @@
       "id": "chocolate-whipped-coconut-cream",
       "title": "Chocolate Whipped Coconut Cream",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 11,
@@ -114875,7 +115067,6 @@
       "id": "one-pan-creamy-pasta",
       "title": "One Pan Creamy Pasta",
       "tags": [
-        "chicken",
         "pasta",
         "dinner",
         "from Google Drive"
@@ -115092,7 +115283,6 @@
       "id": "parsley-pistachio-brown-rice",
       "title": "Parsley Pistachio Brown Rice",
       "tags": [
-        "chicken",
         "rice",
         "dinner",
         "from Google Drive"
@@ -115244,9 +115434,9 @@
       "id": "fruit-and-oat-bars",
       "title": "Fruit and Oat Bars",
       "tags": [
-        "rice",
         "breakfast",
-        "wraps",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -115483,6 +115673,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -115686,9 +115877,9 @@
       "id": "sweet-and-nutty-oat-bars",
       "title": "Sweet and Nutty Oat Bars",
       "tags": [
-        "rice",
         "breakfast",
-        "wraps",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -115806,7 +115997,7 @@
       "title": "Post Workout French Toast Sticks",
       "tags": [
         "eggs",
-        "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 32,
@@ -115992,6 +116183,7 @@
         "noodles",
         "baking",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 16,
@@ -116157,6 +116349,7 @@
       "title": "Quick Whole Grain Focaccia",
       "tags": [
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -116386,6 +116579,7 @@
       "title": "Whole Grain Biscuits",
       "tags": [
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 18,
@@ -116545,6 +116739,8 @@
       "title": "Pie-chiladas",
       "tags": [
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 6,
@@ -116713,6 +116909,7 @@
       "id": "fruity-protein-smoothie",
       "title": "Fruity Protein Smoothie",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -116843,6 +117040,7 @@
       "id": "creamy-iced-coffee",
       "title": "Creamy Iced Coffee",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -117194,6 +117392,8 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 4,
@@ -117442,8 +117642,6 @@
       "title": "Fish Tacos with Crunchy Slaw",
       "tags": [
         "fish",
-        "rice",
-        "breakfast",
         "wraps",
         "mexican",
         "high protein",
@@ -117686,7 +117884,6 @@
         "eggs",
         "rice",
         "baking",
-        "wraps",
         "dinner",
         "from Google Drive"
       ],
@@ -117907,6 +118104,7 @@
         "beef",
         "baking",
         "dinner",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 5,
@@ -118261,7 +118459,6 @@
       "title": "Curry Chicken Soup",
       "tags": [
         "chicken",
-        "fish",
         "curry",
         "soup",
         "from Google Drive"
@@ -119257,6 +119454,7 @@
       "id": "yogurt-covered-apricots",
       "title": "Yogurt Covered Apricots",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -119380,6 +119578,7 @@
       "title": "Dessert Pizza",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -119600,9 +119799,10 @@
       "id": "chocolate-chocolate-chip-brownies",
       "title": "Chocolate Chocolate-Chip Brownies",
       "tags": [
-        "rice",
         "dessert",
         "baking",
+        "vegetarian",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 3,
@@ -119824,6 +120024,8 @@
       "id": "peanut-butter-cup-mousse",
       "title": "Peanut Butter Cup Mousse",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -119943,6 +120145,7 @@
       "title": "Life Changing FroYo",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -120293,6 +120496,7 @@
       "tags": [
         "rice",
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -120473,6 +120677,8 @@
       "id": "peppermint-mocha-java",
       "title": "Peppermint Mocha Java",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 2,
@@ -120607,8 +120813,9 @@
       "id": "mint-infused-chocolate-truffles",
       "title": "Mint Infused Chocolate Truffles",
       "tags": [
-        "fish",
         "dessert",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 22,
@@ -120745,9 +120952,10 @@
       "id": "no-bake-cookie-scoops",
       "title": "No Bake Cookie Scoops",
       "tags": [
-        "rice",
         "dessert",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 12,
@@ -120854,7 +121062,7 @@
         "eggs",
         "dessert",
         "baking",
-        "sandwich",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -121068,7 +121276,8 @@
       "title": "Cookie Butter",
       "tags": [
         "dessert",
-        "wraps",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 43,
@@ -121243,6 +121452,8 @@
       "id": "quick-strawberry-mousse",
       "title": "Quick Strawberry Mousse",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -121324,6 +121535,8 @@
       "tags": [
         "eggs",
         "baking",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 7,
@@ -121545,7 +121758,7 @@
         "eggs",
         "dessert",
         "baking",
-        "wraps",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -121747,9 +121960,8 @@
       "title": "4 Layer Chocolate Cake",
       "tags": [
         "eggs",
-        "rice",
         "dessert",
-        "wraps",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 16,
@@ -122088,7 +122300,7 @@
       "title": "Nonfat Pumpkin Roll",
       "tags": [
         "baking",
-        "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 22,
@@ -122305,7 +122517,7 @@
         "sheet pan",
         "dessert",
         "baking",
-        "wraps",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -122519,6 +122731,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -122758,9 +122971,10 @@
       "id": "double-crust-apple-crisp",
       "title": "Double Crust Apple Crisp",
       "tags": [
-        "rice",
         "baking",
-        "breakfast",
+        "dessert",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 16,
@@ -122999,9 +123213,9 @@
       "title": "Pecan Pie-lets",
       "tags": [
         "eggs",
-        "rice",
         "baking",
-        "dinner",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -123163,6 +123377,7 @@
       "tags": [
         "eggs",
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -123404,7 +123619,8 @@
       "title": "2 Minute Chocolate Cake for 1",
       "tags": [
         "dessert",
-        "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -123553,6 +123769,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 8,
@@ -123762,6 +123979,7 @@
       "title": "Lemon Bars",
       "tags": [
         "eggs",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -123957,7 +124175,8 @@
       "tags": [
         "dessert",
         "baking",
-        "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 12,
@@ -124103,9 +124322,10 @@
       "id": "super-chocolately-no-bakes",
       "title": "Super Chocolately No Bakes",
       "tags": [
-        "rice",
         "baking",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 24,
@@ -124310,8 +124530,8 @@
       "id": "pb-amp-j-bars",
       "title": "PB&J Bars",
       "tags": [
-        "rice",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 8,
@@ -124535,9 +124755,10 @@
       "id": "no-bake-peanut-butter-cacao-nib-cookies",
       "title": "No Bake Peanut Butter Cacao Nib Cookies",
       "tags": [
-        "rice",
         "dessert",
         "baking",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 16,
@@ -124732,6 +124953,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 10,
@@ -124919,8 +125141,8 @@
       "id": "chocolate-peanut-butter-crispy-cookies",
       "title": "Chocolate Peanut Butter Crispy Cookies",
       "tags": [
-        "rice",
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 8,
@@ -125062,6 +125284,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -125246,6 +125469,7 @@
       "title": "Oatmeal Cookie Parfait",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -125381,8 +125605,8 @@
       "title": "Tropical Waffles",
       "tags": [
         "eggs",
-        "rice",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 11,
@@ -125588,9 +125812,10 @@
       "id": "baked-peanut-butter-cereal-nola",
       "title": "Baked Peanut Butter Cereal-nola",
       "tags": [
-        "rice",
         "baking",
         "dinner",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 8,
@@ -125753,6 +125978,7 @@
         "eggs",
         "baking",
         "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -125927,9 +126153,9 @@
       "title": "Banana Bread",
       "tags": [
         "eggs",
-        "rice",
         "baking",
-        "dinner",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -126140,6 +126366,8 @@
       "tags": [
         "eggs",
         "baking",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -126299,6 +126527,7 @@
       "tags": [
         "eggs",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -126430,9 +126659,10 @@
       "id": "soft-pb-chocolate-no-bake-granola",
       "title": "Soft PB Chocolate No Bake Granola",
       "tags": [
-        "rice",
         "baking",
         "breakfast",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 12,
@@ -126591,8 +126821,8 @@
       "id": "caramel-drizzled-pears",
       "title": "Caramel Drizzled Pears",
       "tags": [
-        "rice",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 15,
@@ -126730,6 +126960,7 @@
       "id": "fro-go",
       "title": "Fro Go",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -126834,6 +127065,7 @@
       "title": "Dessert Nachos",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -127014,6 +127246,8 @@
       "id": "caramel-creamy-pops",
       "title": "Caramel Creamy Pops",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 5,
@@ -127112,6 +127346,8 @@
       "id": "orange-vanilla-creamy-pops",
       "title": "Orange Vanilla Creamy Pops",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 5,
@@ -127208,6 +127444,8 @@
       "id": "blackberry-raspberry-creamy-pops",
       "title": "Blackberry Raspberry Creamy Pops",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 6,
@@ -127305,8 +127543,8 @@
       "title": "Chocolate Pecan Pie Crepes",
       "tags": [
         "eggs",
-        "rice",
-        "dinner",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 8,
@@ -127479,6 +127717,7 @@
         "eggs",
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 12,
@@ -127704,7 +127943,9 @@
       "title": "Caramel Corn",
       "tags": [
         "baking",
-        "breakfast",
+        "dessert",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -127846,9 +128087,9 @@
       "id": "rice-paper-crunchy-cannoli",
       "title": "Rice Paper Crunchy Cannoli",
       "tags": [
-        "rice",
         "baking",
-        "dinner",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 8,
@@ -128085,6 +128326,8 @@
       "id": "microwave-fall-butter",
       "title": "Microwave Fall Butter",
       "tags": [
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 38,
@@ -128250,8 +128493,8 @@
       "id": "diy-casein-chocolate",
       "title": "DIY Casein Chocolate",
       "tags": [
-        "rice",
         "dinner",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 50,
@@ -128363,6 +128606,8 @@
       "title": "Casein Chocolate Chip Cookie Dough",
       "tags": [
         "dessert",
+        "vegetarian",
+        "vegan",
         "from Google Drive"
       ],
       "servings": 1,
@@ -128497,6 +128742,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 10,
@@ -128662,6 +128908,7 @@
       "tags": [
         "dessert",
         "baking",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 64,
@@ -128863,6 +129110,7 @@
       "title": "Chocolate Caramel PB Cookie Pie",
       "tags": [
         "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 4,
@@ -128981,8 +129229,9 @@
       "id": "proveg-mousse",
       "title": "ProVEG Mousse",
       "tags": [
-        "wraps",
         "high protein",
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 2,
@@ -129096,6 +129345,7 @@
       "id": "crunchy-salty-sweet-casein-bar",
       "title": "Crunchy Salty Sweet Casein Bar",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -129250,7 +129500,7 @@
       "title": "Salty Sweet Casein Popcorn",
       "tags": [
         "baking",
-        "breakfast",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -129399,6 +129649,7 @@
       "id": "bananas-for-casein",
       "title": "Bananas for Casein",
       "tags": [
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 1,
@@ -129532,6 +129783,8 @@
       "id": "protein-puppy-chow-for-humans",
       "title": "Protein Puppy Chow (for Humans)",
       "tags": [
+        "dessert",
+        "vegetarian",
         "from Google Drive"
       ],
       "servings": 11,
@@ -129712,6 +129965,8 @@
       "tags": [
         "rice",
         "dessert",
+        "vegetarian",
+        "high protein",
         "from Google Drive"
       ],
       "servings": 2,
