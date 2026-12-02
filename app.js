@@ -78,6 +78,9 @@ let sheetOpen = false;
 let draftFilters = new Set();
 let openDrop = null;
 let route = { name: "browse" };
+try {
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+} catch (e) {}
 
 const QUICK_FILTERS = [
   { id: "breakfast", label: "Breakfast" },
@@ -768,8 +771,23 @@ function escapeAttr(s) {
   return escapeHtml(s);
 }
 
+function applyScroll(el, y) {
+  const top = Math.max(0, Number(y) || 0);
+  if (el) el.scrollTop = top;
+  window.scrollTo(0, 0);
+  if (document.documentElement) document.documentElement.scrollTop = 0;
+  if (document.body) document.body.scrollTop = 0;
+}
+
 function render() {
-  rememberScroll();
+  const prevName = (route && route.name) || "browse";
+  const prevScreen = document.querySelector("#app .screen");
+  const prevScroll = prevScreen ? prevScreen.scrollTop : 0;
+  const prevSheet = document.querySelector(".filter-sheet-body");
+  const prevSheetScroll = prevSheet ? prevSheet.scrollTop : 0;
+  if (prevName === "browse" || prevName === "favorites") {
+    render._listScroll = { name: prevName, top: prevScroll };
+  }
   route = parseRoute();
   if (route.name === "browse") listHash = "#/";
   else if (route.name === "favorites") listHash = location.hash || "#/favorites";
@@ -802,8 +820,18 @@ function render() {
       }
     });
   }
-  if (screen && typeof render._scroll === "number") screen.scrollTop = render._scroll;
-  if (sheetBody && typeof render._sheetScroll === "number") sheetBody.scrollTop = render._sheetScroll;
+  const listView = route.name === "browse" || route.name === "favorites";
+  let y = 0;
+  if (listView) {
+    if (prevName === route.name) y = prevScroll;
+    else if (render._listScroll && render._listScroll.name === route.name) y = render._listScroll.top;
+    else y = 0;
+  }
+  applyScroll(screen, y);
+  requestAnimationFrame(() => applyScroll(document.querySelector("#app .screen"), y));
+  if (listView && prevName === route.name && sheetBody) {
+    sheetBody.scrollTop = prevSheetScroll;
+  }
   if (sheetOpen) {
     const sheet = app.querySelector(".filter-sheet");
     if (sheet && render._focusSheet) {
@@ -827,14 +855,6 @@ function render() {
     if (left < 0) left = 0;
     panel.style.left = Math.round(left) + "px";
   }
-}
-
-function rememberScroll() {
-  const app = document.getElementById("app");
-  const screen = app && app.querySelector(".screen");
-  const sheetBody = app && app.querySelector(".filter-sheet-body");
-  render._scroll = screen ? screen.scrollTop : 0;
-  render._sheetScroll = sheetBody ? sheetBody.scrollTop : 0;
 }
 
 function onClick(e) {
