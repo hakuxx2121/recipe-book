@@ -169,16 +169,24 @@ function mono(title) {
   return L[0] || "?";
 }
 function formatAmount(ing, factor) {
-  const qty = ing.qty == null ? null : Number(ing.qty) * factor;
-  const grams = ing.grams == null ? null : Math.round(Number(ing.grams) * factor);
+  // qty null or 0 means "no amount given": never print "0 tsp"
+  const qty = ing.qty == null || !(Number(ing.qty) > 0) ? null : Number(ing.qty) * factor;
+  const grams = ing.grams == null || !(Number(ing.grams) > 0) ? null : Math.round(Number(ing.grams) * factor);
   const unit = ing.unit && ing.unit !== "each" ? ing.unit : "";
   const g = grams != null ? "(" + grams + " g)" : "";
   if (qty != null && unit) {
-    const u = (unit === "cup" && Math.abs(qty - 1) >= 0.02) ? "cups" : unit;
+    const u = (unit === "cup" && qty > 1.02) ? "cups" : unit;
     return (formatQty(qty) + " " + u + (g ? " " + g : "") + " " + ing.item).trim();
   }
   if (qty != null) return (formatQty(qty) + " " + ing.item + (g ? " " + g : "")).trim();
   return ((g ? g + " " : "") + ing.item).trim();
+}
+// Amount line for the "In this step" box: adds "to taste" / "as needed" when no amount is given
+function stepAmount(ing, factor) {
+  const base = formatAmount(ing, factor);
+  const hasAmt = (ing.qty != null && Number(ing.qty) > 0) || (ing.grams != null && Number(ing.grams) > 0);
+  if (hasAmt) return base;
+  return base + (/taste/i.test(ing.note || "") ? ", to taste" : ", as needed");
 }
 
 function getServings(r) {
@@ -392,17 +400,16 @@ function filterBar(favOnly) {
 }
 
 function stepIngredients(recipe, step) {
+  // New data: step.uses lists the ingredient indexes the instruction uses.
+  if (Array.isArray(step.uses)) {
+    return step.uses.map((i) => recipe.ingredients[i]).filter(Boolean);
+  }
+  // Fallback for data without step.uses: full ingredient name in the step text only
+  // (no gram-number matching, no single-word matching).
   const text = (step.text || "").toLowerCase();
-  const stop = new Set(["fresh","large","small","medium","chopped","ground","dried","boneless","skinless","optional","low-fat","light","table","kosher","white","black","and","or","the","with","for","to","of","powder","sauce"]);
   return recipe.ingredients.filter((ing) => {
-    const item = (ing.item || "").toLowerCase();
-    if (!item) return false;
-    if (text.includes(item)) return true;
-    const core = item.split("(")[0].trim();
-    if (core.length > 4 && text.includes(core)) return true;
-    if (ing.grams != null && Number(ing.grams) > 0 && new RegExp("\\b" + Math.round(Number(ing.grams)) + "\\s*g\\b").test(text)) return true;
-    const words = core.split(/\s+/).filter((w) => w.length > 3 && !stop.has(w));
-    return words.some((w) => new RegExp("\\b" + escapeRe(w) + "\\b").test(text));
+    const item = (ing.item || "").toLowerCase().trim();
+    return item.length > 0 && text.includes(item);
   });
 }
 function escapeRe(s) {
@@ -422,8 +429,10 @@ function scaleStepText(text, recipe, factor) {
     const forms = [...new Set([String(ing.qty), formatQty(ing.qty)])];
     for (const p of forms) {
       if (!p) continue;
-      const re = new RegExp(escapeRe(p) + "\\s*" + escapeRe(ing.unit) + "\\b", "g");
-      out = out.replace(re, formatQty(Number(ing.qty) * factor) + " " + ing.unit);
+      const isCup = ing.unit === "cup";
+      const re = new RegExp(escapeRe(p) + "\\s*" + escapeRe(ing.unit) + (isCup ? "s?" : "") + "\\b", "g");
+      const nq = Number(ing.qty) * factor;
+      out = out.replace(re, formatQty(nq) + " " + (isCup && nq > 1.02 ? "cups" : ing.unit));
     }
   }
   return out;
@@ -699,7 +708,7 @@ function stepsList(r) {
     const text = scaleStepText(step.text || "", r, factor);
     const used = stepIngredients(r, step);
     const amounts = used.length
-      ? `<ul class="step-amts">${used.map((ing) => `<li>${escapeHtml(formatAmount(ing, factor))}</li>`).join("")}</ul>`
+      ? `<ul class="step-amts">${used.map((ing) => `<li>${escapeHtml(stepAmount(ing, factor))}</li>`).join("")}</ul>`
       : "";
     const timer = step.timer_minutes
       ? `<div class="timer" aria-label="Suggested time">${escapeHtml(formatMins(step.timer_minutes))}</div>`

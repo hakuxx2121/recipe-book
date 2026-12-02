@@ -1,8 +1,8 @@
 /* Recipe Book service worker. Scope is ./ so this works under a /<repo>/ GitHub Pages path.
    The app shell and recipe book are precached. Images are cached as you view them
    so already-seen recipes still work offline, without a huge first-load download. */
-const CACHE = "recipebook-v10";
-const IMAGE_CACHE = "recipebook-images-v10";
+const CACHE = "recipebook-v11";
+const IMAGE_CACHE = "recipebook-images-v11";
 const PRECACHE = [
   "./",
   "./index.html",
