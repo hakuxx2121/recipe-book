@@ -47,3 +47,21 @@ body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inse
     height: calc(var(--tab) + env(safe-area-inset-bottom));
   }
 }
+
+/* Desktop: hide scrollbars on the real scroll containers (the page itself
+   does not scroll). Wheel, trackpad, and keyboard scrolling still work. */
+@media (min-width: 1024px) {
+  .screen,
+  .filter-sheet-body,
+  .filter-drop-panel,
+  .sort-menu,
+  .cook-body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .screen::-webkit-scrollbar,
+  .filter-sheet-body::-webkit-scrollbar,
+  .filter-drop-panel::-webkit-scrollbar,
+  .sort-menu::-webkit-scrollbar,
+  .cook-body::-webkit-scrollbar { display: none; }
+}

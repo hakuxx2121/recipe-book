@@ -5,6 +5,14 @@ const FAV_KEY = "recipe-app:favorites";
 const CHECK_KEY = "recipe-app:checked:";
 const SERV_KEY = "recipe-app:servings:";
 const FILTER_KEY = "recipe-app:filters";
+const SORT_KEY = "recipe-app:sort";
+const SORT_OPTIONS = [
+  { id: "az", label: "A to Z", short: "A to Z" },
+  { id: "protein", label: "Most protein", short: "Protein" },
+  { id: "calories", label: "Fewest calories", short: "Calories" },
+  { id: "quick", label: "Quickest", short: "Quickest" },
+  { id: "newest", label: "Newest added", short: "Newest" },
+];
 
 // Curated from recipe tags. Within a group, picks are OR; across groups, AND.
 const FILTER_GROUPS = [
@@ -77,6 +85,9 @@ let activeFilters = new Set((loadJson(FILTER_KEY, []) || []).filter((id) => FILT
 let sheetOpen = false;
 let draftFilters = new Set();
 let openDrop = null;
+let sortOpen = false;
+let currentSort = loadJson(SORT_KEY, "az");
+if (!SORT_OPTIONS.some((o) => o.id === currentSort)) currentSort = "az";
 let route = { name: "browse" };
 try {
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
@@ -283,12 +294,69 @@ function toggleInSet(set, id) {
   return next;
 }
 
+function sortId() {
+  const id = currentSort;
+  if (SORT_OPTIONS.some((o) => o.id === id)) return id;
+  return "az";
+}
+function sortValue(r, id) {
+  if (id === "az") {
+    const t = (r.title || "").trim();
+    return t || null;
+  }
+  if (id === "protein") return r.protein == null ? null : Number(r.protein);
+  if (id === "calories") return r.calories == null ? null : Number(r.calories);
+  if (id === "quick") {
+    if (r.prep == null && r.cook == null) return null;
+    return (Number(r.prep) || 0) + (Number(r.cook) || 0);
+  }
+  if (id === "newest") return r.addedIndex;
+  return null;
+}
+function compareRecipes(a, b) {
+  const id = sortId();
+  const av = sortValue(a, id);
+  const bv = sortValue(b, id);
+  const aMiss = av == null || av === "";
+  const bMiss = bv == null || bv === "";
+  if (aMiss && !bMiss) return 1;
+  if (bMiss && !aMiss) return -1;
+  let cmp = 0;
+  if (!aMiss && !bMiss) {
+    if (id === "az") cmp = String(av).localeCompare(String(bv), undefined, { sensitivity: "base" });
+    else if (id === "protein" || id === "newest") cmp = bv - av;
+    else cmp = av - bv;
+  }
+  if (cmp) return cmp;
+  const titles = String(a.title || "").localeCompare(String(b.title || ""), undefined, { sensitivity: "base" });
+  if (titles) return titles;
+  return (a.addedIndex || 0) - (b.addedIndex || 0);
+}
+function currentSortOption() {
+  return SORT_OPTIONS.find((o) => o.id === sortId()) || SORT_OPTIONS[0];
+}
+function sortControl() {
+  const cur = currentSortOption();
+  const options = SORT_OPTIONS.map((o) => {
+    const on = o.id === cur.id;
+    return `<button type="button" class="sort-option${on ? " on" : ""}" role="option" data-set-sort="${escapeAttr(o.id)}" aria-selected="${on}">${escapeHtml(o.label)}</button>`;
+  }).join("");
+  return `<div class="sort-wrap">
+    <button type="button" class="sort-btn${cur.id !== "az" ? " on" : ""}" data-open-sort aria-haspopup="listbox" aria-expanded="${sortOpen}" aria-label="Sort: ${escapeAttr(cur.label)}">
+      <span class="sort-btn-kicker">Sort</span>
+      <span class="sort-btn-value">${escapeHtml(cur.short)}</span>
+      <span class="filter-caret" aria-hidden="true"></span>
+    </button>
+    ${sortOpen ? `<div class="sort-menu" role="listbox" aria-label="Sort recipes">${options}</div>` : ""}
+  </div>`;
+}
+
 function filtered(list, { favOnly = false, tags = true } = {}) {
   return list.filter((r) => {
     if (favOnly && !favs.has(r.id)) return false;
     if (tags && !matchesFilters(r)) return false;
     return matchesQuery(r);
-  });
+  }).sort(compareRecipes);
 }
 
 function filterCountsFrom(set, favOnly) {
@@ -394,6 +462,7 @@ function filterBar(favOnly) {
         ${FILTER_ICON}<span>Filters</span>
         ${nOn ? `<span class="filter-badge">${nOn}</span>` : ""}
       </button>
+      ${sortControl()}
       <div class="filter-quick" role="list">${quick}</div>
       <div class="filter-drops">${drops}</div>
     </div>
@@ -794,6 +863,7 @@ function render() {
   const app = document.getElementById("app");
   document.body.dataset.view = route.name;
   document.body.dataset.variant = VARIANT;
+  document.body.dataset.sort = sortId();
   if (route.legacyCook && route.id) {
     const clean = "#/r/" + encodeURIComponent(route.id);
     if (location.hash !== clean) {
@@ -881,6 +951,26 @@ function onClick(e) {
     go(listHash);
     return;
   }
+
+  if (e.target.closest(".sort-menu")) e.stopPropagation();
+  const openSort = e.target.closest("[data-open-sort]");
+  if (openSort) {
+    e.stopPropagation();
+    sortOpen = !sortOpen;
+    if (typeof openDrop !== "undefined") openDrop = null;
+    render();
+    return;
+  }
+  const setSort = e.target.closest("[data-set-sort]");
+  if (setSort) {
+    e.stopPropagation();
+    currentSort = setSort.dataset.setSort;
+    if (!SORT_OPTIONS.some((o) => o.id === currentSort)) currentSort = "az";
+    saveJson(SORT_KEY, currentSort);
+    sortOpen = false;
+    render();
+    return;
+  }
   if (e.target.closest(".filter-drop-panel")) e.stopPropagation();
   const openFilters = e.target.closest("[data-open-filters]");
   if (openFilters) {
@@ -888,6 +978,7 @@ function onClick(e) {
     draftFilters = new Set(activeFilters);
     sheetOpen = true;
     openDrop = null;
+    sortOpen = false;
     render._focusSheet = true;
     render();
     return;
@@ -926,6 +1017,7 @@ function onClick(e) {
     const id = dropBtn.dataset.openDrop;
     openDrop = openDrop === id ? null : id;
     sheetOpen = false;
+    sortOpen = false;
     render();
     return;
   }
@@ -1003,10 +1095,16 @@ function onChange(e) {
 }
 
 function onDocClick(e) {
-  if (!openDrop) return;
-  if (e.target.closest && e.target.closest(".filter-drop-wrap")) return;
-  openDrop = null;
-  render();
+  let changed = false;
+  if (openDrop && !(e.target.closest && e.target.closest(".filter-drop-wrap"))) {
+    openDrop = null;
+    changed = true;
+  }
+  if (sortOpen && !(e.target.closest && e.target.closest(".sort-wrap"))) {
+    sortOpen = false;
+    changed = true;
+  }
+  if (changed) render();
 }
 
 function onKeydown(e) {
@@ -1015,8 +1113,9 @@ function onKeydown(e) {
     sheetOpen = false;
     draftFilters = new Set();
     render();
-  } else if (openDrop) {
+  } else if (openDrop || sortOpen) {
     openDrop = null;
+    sortOpen = false;
     render();
   }
 }
@@ -1030,7 +1129,7 @@ async function loadData() {
       if (!res.ok) throw new Error(url + " → " + res.status);
       const data = await res.json();
       const list = Array.isArray(data) ? data : data.recipes || [];
-      return list.map(normalize);
+      return list.map((raw, i) => { const r = normalize(raw); r.addedIndex = i; return r; });
     } catch (err) {
       lastErr = err;
     }
