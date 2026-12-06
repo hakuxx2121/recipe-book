@@ -740,10 +740,26 @@ function renderBrowse(favOnly) {
     ${sheetOpen ? renderFilterSheet(favOnly) : ""}`;
 }
 
+function isSearchCredit(c) {
+  return !!(c && (c.via === "image search" || c.via === "image-search"));
+}
+function isStockCreditFlag(c) {
+  return !!(c && (c.stock === true || c.stock === "true" || c.stock === "1"));
+}
 function stockPhotoCredit(r) {
   const c = r && r.image_credit;
-  if (!c || !c.stock) return "";
+  if (!c) return "";
+  const search = isSearchCredit(c);
+  const stock = isStockCreditFlag(c);
+  if (!stock && !search) return "";
   const author = escapeHtml(c.author || "Unknown");
+  if (search) {
+    const href = (c.source_url || "").trim();
+    const name = href
+      ? `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${author}</a>`
+      : author;
+    return `<p class="photo-credit">Photo: ${name}</p>`;
+  }
   const license = escapeHtml(c.license || "");
   const href = c.license_url || c.source_url || "";
   const lic = license
@@ -1232,26 +1248,39 @@ function creditItemHtml(c, rec) {
   } else {
     body = `${sourceLink}${note ? `<span class="note">${escapeHtml(note)}</span>` : ""}`;
   }
-  return `<li class="credit${isStockCredit(c) ? " credit-stock" : ""}">
+  if (isWebSearchCredit(c)) {
+    body = `<p class="credit-by">Photo from ${escapeHtml(author || host || "the web")}${sourceLink ? `, ${sourceLink}` : ""}</p>`;
+  }
+  const kind = isWebSearchCredit(c) ? " credit-web" : (isStockCredit(c) ? " credit-stock" : "");
+  return `<li class="credit${kind}">
       <h3>${escapeHtml(title)}</h3>
       ${body}
     </li>`;
 }
+function isWebSearchCredit(c) {
+  return !!(c && (c.via === "image search" || c.via === "image-search"));
+}
 function renderAbout() {
   const credits = window.CREDITS || [];
   const byId = Object.fromEntries(recipes.map((r) => [r.id, r]));
-  const stock = credits.filter(isStockCredit);
-  const rest = credits.filter((c) => !isStockCredit(c));
+  const stock = credits.filter((c) => isStockCredit(c) && !isWebSearchCredit(c));
+  const web = credits.filter(isWebSearchCredit);
+  const rest = credits.filter((c) => !isStockCredit(c) && !isWebSearchCredit(c));
   const list = (items) => items.map((c) => creditItemHtml(c, byId[c.id] || {})).join("");
   const stockBlock = stock.length
     ? `<h2 class="credits-heading">Freely licensed stock photos</h2>
       <p class="about-lead">These recipes had no original photo. Each image is free to reuse under the license shown (title, author, source, and license).</p>
       <ul class="credits-list">${list(stock)}</ul>`
     : "";
+  const webBlock = web.length
+    ? `<h2 class="credits-heading">Photos from around the web</h2>
+      <p class="about-lead">These photos came from recipe sites and food blogs found by image search. They are used with credit; rights remain with the original site or photographer.</p>
+      <ul class="credits-list">${list(web)}</ul>`
+    : "";
   const restBlock = rest.length
-    ? `${stock.length ? `<h2 class="credits-heading">Other photo credits</h2>` : ""}
+    ? `${(stock.length || web.length) ? `<h2 class="credits-heading">Other photo credits</h2>` : ""}
       <ul class="credits-list">${list(rest)}</ul>`
-    : (stock.length ? "" : "<ul class='credits-list'><li class='credit'>Credits are still loading.</li></ul>");
+    : ((stock.length || web.length) ? "" : "<ul class='credits-list'><li class='credit'>Credits are still loading.</li></ul>");
   return `${statusBar()}
     <main class="screen">
       <div class="top">
@@ -1265,6 +1294,7 @@ function renderAbout() {
       </div>
       <p class="about-lead">Photos are saved on your device as you view them, so recipes you have already opened still work offline. Credit for each image is listed below. A machine-readable copy is also in <a href="./CREDITS.csv">CREDITS.csv</a>.</p>
       ${stockBlock}
+      ${webBlock}
       ${restBlock}
     </main>
     ${tabBar("browse")}`;
