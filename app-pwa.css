@@ -65,3 +65,9 @@ body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inse
   .sort-menu::-webkit-scrollbar,
   .cook-body::-webkit-scrollbar { display: none; }
 }
+
+.photo-credit { margin: 0 0 10px; color: var(--muted); font-size: 12px; }
+.photo-credit a { color: var(--accent); }
+.credits-heading { font-size: 20px; margin: 24px 0 8px; letter-spacing: -0.02em; }
+.credit-by { margin: 4px 0 0; font-size: 14px; color: var(--muted); line-height: 1.45; }
+.credit-by a { color: var(--accent); }

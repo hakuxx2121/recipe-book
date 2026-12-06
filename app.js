@@ -134,6 +134,7 @@ function normalize(raw) {
     notes: raw.notes || "",
     source: raw.source || "",
     image: raw.image || null,
+    image_credit: raw.image_credit || null,
     url: raw.url || null,
   };
 }
@@ -739,6 +740,20 @@ function renderBrowse(favOnly) {
     ${sheetOpen ? renderFilterSheet(favOnly) : ""}`;
 }
 
+function stockPhotoCredit(r) {
+  const c = r && r.image_credit;
+  if (!c || !c.stock) return "";
+  const author = escapeHtml(c.author || "Unknown");
+  const license = escapeHtml(c.license || "");
+  const href = c.license_url || c.source_url || "";
+  const lic = license
+    ? (href
+        ? `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${license}</a>`
+        : license)
+    : "";
+  return `<p class="photo-credit">Photo: ${author}${lic ? `, ${lic}` : ""}</p>`;
+}
+
 function renderDetail(r) {
   if (!r) return renderMissing();
   const img = mediaHtml(r, "detail");
@@ -757,6 +772,7 @@ function renderDetail(r) {
       </div>
       <div class="detail-body">
         <h1>${escapeHtml(r.title)}</h1>
+        ${stockPhotoCredit(r)}
         <p class="detail-times">${times.join("")}</p>
         <div class="detail-tags">${r.tags.map((t) => `<span class="mini-chip">${escapeHtml(t)}</span>`).join("")}</div>
         ${macrosBlock(r)}
@@ -1183,24 +1199,59 @@ loadData()
   .catch(bootError);
 
 
+function isStockCredit(c) {
+  return !!(c && (c.stock === true || c.stock === "true" || c.stock === "1"));
+}
+function creditItemHtml(c, rec) {
+  const title = rec.title || c.title || c.id || "Recipe";
+  const author = (c.author || "").trim();
+  const license = (c.license || "").trim();
+  const licenseUrl = (c.license_url || c.licenseUrl || "").trim();
+  const href = (c["source page URL"] || c.source_url || c.source_page_url || "").trim();
+  const note = (c.note || "").trim();
+  const photoTitle = (c.photo_title || c.photoTitle || "").trim();
+  let host = "";
+  try { host = href ? new URL(href).hostname.replace(/^www\./, "") : ""; } catch (e) { host = ""; }
+  const sourceLink = href
+    ? `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(host || "Source")}</a>`
+    : "";
+  const licBit = license
+    ? (licenseUrl
+        ? `<a href="${escapeAttr(licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(license)}</a>`
+        : escapeHtml(license))
+    : "";
+  let body = "";
+  if (author || license) {
+    const tasl = [
+      photoTitle ? `“${escapeHtml(photoTitle)}”` : "",
+      author ? `photo by ${escapeHtml(author)}` : "",
+      licBit,
+      sourceLink ? `source: ${sourceLink}` : "",
+    ].filter(Boolean).join(", ");
+    body = `<p class="credit-by">${tasl}</p>`;
+  } else {
+    body = `${sourceLink}${note ? `<span class="note">${escapeHtml(note)}</span>` : ""}`;
+  }
+  return `<li class="credit${isStockCredit(c) ? " credit-stock" : ""}">
+      <h3>${escapeHtml(title)}</h3>
+      ${body}
+    </li>`;
+}
 function renderAbout() {
   const credits = window.CREDITS || [];
   const byId = Object.fromEntries(recipes.map((r) => [r.id, r]));
-  const items = credits.map((c) => {
-    const rec = byId[c.id] || {};
-    const title = rec.title || c.id || "Recipe";
-    const href = (c["source page URL"] || c.source_page_url || "").trim();
-    const note = (c.note || "").trim();
-    const host = (() => { try { return href ? new URL(href).hostname.replace(/^www\./, "") : ""; } catch (e) { return ""; } })();
-    const link = href
-      ? `<a href="${escapeAttr(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(host || href)}</a>`
-      : "";
-    return `<li class="credit">
-      <h3>${escapeHtml(title)}</h3>
-      ${link}
-      ${note ? `<span class="note">${escapeHtml(note)}</span>` : ""}
-    </li>`;
-  }).join("");
+  const stock = credits.filter(isStockCredit);
+  const rest = credits.filter((c) => !isStockCredit(c));
+  const list = (items) => items.map((c) => creditItemHtml(c, byId[c.id] || {})).join("");
+  const stockBlock = stock.length
+    ? `<h2 class="credits-heading">Freely licensed stock photos</h2>
+      <p class="about-lead">These recipes had no original photo. Each image is free to reuse under the license shown (title, author, source, and license).</p>
+      <ul class="credits-list">${list(stock)}</ul>`
+    : "";
+  const restBlock = rest.length
+    ? `${stock.length ? `<h2 class="credits-heading">Other photo credits</h2>` : ""}
+      <ul class="credits-list">${list(rest)}</ul>`
+    : (stock.length ? "" : "<ul class='credits-list'><li class='credit'>Credits are still loading.</li></ul>");
   return `${statusBar()}
     <main class="screen">
       <div class="top">
@@ -1213,7 +1264,8 @@ function renderAbout() {
         </div>
       </div>
       <p class="about-lead">Photos are saved on your device as you view them, so recipes you have already opened still work offline. Credit for each image is listed below. A machine-readable copy is also in <a href="./CREDITS.csv">CREDITS.csv</a>.</p>
-      <ul class="credits-list">${items || "<li class='credit'>Credits are still loading.</li>"}</ul>
+      ${stockBlock}
+      ${restBlock}
     </main>
     ${tabBar("browse")}`;
 }
