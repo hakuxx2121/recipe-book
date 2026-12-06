@@ -5767,18 +5767,18 @@
         },
         {
           "section": "Ingredients",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "Four 6- to 8-ounce salmon fillets",
-          "note": "as needed (amount not given in the source); amount not specified in the source"
+          "qty": 4,
+          "unit": "each",
+          "grams": 794,
+          "item": "salmon fillets",
+          "note": "6- to 8-ounce each"
         },
         {
           "section": "Ingredients",
           "qty": null,
           "unit": "",
           "grams": null,
-          "item": "Kosher salt and black pepper",
+          "item": "kosher salt and black pepper",
           "note": "to taste; amount not specified in the source"
         },
         {
@@ -5794,7 +5794,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Grab 1 large bunch kale. Preheat the oven to 425 degrees F. Strip the stems and center ribs out of the kale leaves and place the leaves on a baking sheet. Discard the ribs and stems. Tear the leaves into smaller chunks.",
+          "text": "Grab 1 large bunch kale. Preheat the oven to 425°F (218°C). Strip the stems and center ribs out of the kale leaves and place the leaves on a baking sheet.",
           "uses": [
             0
           ],
@@ -5805,7 +5805,7 @@
         {
           "n": 2,
           "section": "Cook",
-          "text": "Grab 1 tbsp (14 g) olive oil. Drizzle the kale with olive oil and toss, making sure the oil lightly coats all the pieces.",
+          "text": "Grab 1 tbsp (14 g) olive oil. Drizzle the kale with the olive oil and toss, making sure the oil lightly coats all the pieces.",
           "uses": [
             1
           ],
@@ -5816,7 +5816,7 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "Grab Four 6- to 8-ounce salmon fillets, amount not given in the source. Grab Kosher salt and black pepper, to taste. Grab ½ cup teriyaki sauce — look for the thick kind. Nestle the salmon among the kale leaves, skin side down (if your fillets have skin) and sprinkle them with salt and pepper. Drizzle a couple of teaspoons of teriyaki sauce over each fillet and brush it to lightly coat the surface.",
+          "text": "Grab 4 (794 g) salmon fillets. Grab kosher salt and black pepper, to taste; amount not specified in the source. Grab ½ cup teriyaki sauce. Place the salmon on top of the kale, season with salt and pepper and brush with some of the teriyaki sauce (look for the thick kind), saving the rest.",
           "uses": [
             2,
             3,
@@ -5833,16 +5833,13 @@
           "section": "Cook",
           "text": "Bake for about 10 minutes, shaking the pan once to make sure the kale doesn't burn. (It should brown a little around the edges.)",
           "uses": [],
-          "grab": [],
-          "timer_minutes": 10
+          "grab": []
         },
         {
           "n": 5,
           "section": "Cook",
           "text": "Warm the remaining teriyaki sauce in the microwave for about 15 seconds and pour it over each piece of salmon, letting it sit for a couple of minutes before serving. (I can't even wait for a plate!)",
-          "uses": [
-            4
-          ],
+          "uses": [],
           "grab": []
         },
         {
@@ -5856,9 +5853,7 @@
           "n": 7,
           "section": "Cook",
           "text": "Use hoisin or any sticky sauce (even BBQ sauce!) instead of the teriyaki.",
-          "uses": [
-            4
-          ],
+          "uses": [],
           "grab": []
         },
         {
@@ -5872,16 +5867,14 @@
           "n": 9,
           "section": "Cook",
           "text": "Sprinkle the salmon with a little chili powder along with the salt and pepper to give it a bit of spice.",
-          "uses": [
-            3
-          ],
+          "uses": [],
           "grab": []
         }
       ],
-      "calories_per_serving": 480,
-      "protein_g_per_serving": 38,
+      "calories_per_serving": 445,
+      "protein_g_per_serving": 40.4,
       "macros_estimated": true,
-      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. From Ree Drummond / Food Network, recovered via the Wayback Machine. Macros were not listed; calories and protein are a rough estimate.",
+      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. From Ree Drummond / Food Network, recovered via the Wayback Machine. Macros were not listed; calories and protein are a rough estimate. Corrected on 2026-12-05: the salmon is four 6- to 8-ounce fillets (about 794 g), which was left without an amount.",
       "source": "",
       "image": "images/teriyaki-salmon-and-kale-sheet-pan.jpg",
       "url": "https://www.foodnetwork.com/recipes/ree-drummond/teriyaki-salmon-and-kale-sheet-pan-supper-4492476"
@@ -6387,10 +6380,10 @@
           ]
         }
       ],
-      "calories_per_serving": 550,
-      "protein_g_per_serving": 35,
-      "macros_estimated": true,
-      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. The live site blocked scrapers; this is from a Wayback Machine snapshot of Aaron and Claire (7 servings). Video: https://www.youtube.com/watch?v=VFicozJg5bc (done in 45 minutes). Macros were not listed; rough estimate only.",
+      "calories_per_serving": 630,
+      "protein_g_per_serving": 47.0,
+      "macros_estimated": false,
+      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. The live site blocked scrapers; this is from a Wayback Machine snapshot of Aaron and Claire (7 servings). Video: https://www.youtube.com/watch?v=VFicozJg5bc (done in 45 minutes). Macros were not listed; rough estimate only. Macros corrected on 2026-12-05 to the source's own figures (630 calories, 47 g protein per serving).",
       "source": "",
       "image": "images/ground-beef-bulgogi-meal-prep.jpg",
       "url": "https://aaronandclaire.com/ground-beef-bulgogi-meal-prep-recipe/"
@@ -6752,10 +6745,10 @@
           ]
         }
       ],
-      "calories_per_serving": 520,
-      "protein_g_per_serving": 40,
-      "macros_estimated": true,
-      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. Aaron and Claire 'at home' version (2 servings), from a Wayback Machine snapshot. Macros were not listed; rough estimate only. A longer 3-serving version is stored separately.",
+      "calories_per_serving": 372,
+      "protein_g_per_serving": 35.0,
+      "macros_estimated": false,
+      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. Aaron and Claire 'at home' version (2 servings), from a Wayback Machine snapshot. Macros were not listed; rough estimate only. A longer 3-serving version is stored separately. Macros corrected on 2026-12-05 to the source's own figures (372 calories, 35 g protein per serving).",
       "source": "",
       "image": "images/kung-pao-chicken-at-home.jpg",
       "url": "https://aaronandclaire.com/kung-pao-chicken-at-home/"
@@ -7099,10 +7092,10 @@
           ]
         }
       ],
-      "calories_per_serving": 500,
-      "protein_g_per_serving": 38,
-      "macros_estimated": true,
-      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. Aaron and Claire 3-serving version, from a Wayback Machine snapshot. Macros were not listed; rough estimate only.",
+      "calories_per_serving": 498,
+      "protein_g_per_serving": 33.0,
+      "macros_estimated": false,
+      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. Aaron and Claire 3-serving version, from a Wayback Machine snapshot. Macros were not listed; rough estimate only. Macros corrected on 2026-12-05 to the source's own figures (498 calories, 33 g protein per serving).",
       "source": "",
       "image": "images/chinese-kung-pao-chicken.jpg",
       "url": "https://aaronandclaire.com/kung-pao-chicken-recipe/"
@@ -7390,10 +7383,10 @@
           ]
         }
       ],
-      "calories_per_serving": 656,
-      "protein_g_per_serving": 34.8,
-      "macros_estimated": true,
-      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. From a Wayback Machine snapshot of Aaron and Claire (4 servings). This entry keeps the official 4-serving source recipe. Macros were not listed; rough estimate only. Macros re-estimated 2026-12-01 after correcting an ingredient amount (520 -> 656 cal, 32 -> 34.8 g protein per serving); still an estimate.",
+      "calories_per_serving": 639,
+      "protein_g_per_serving": 29.0,
+      "macros_estimated": false,
+      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. From a Wayback Machine snapshot of Aaron and Claire (4 servings). This entry keeps the official 4-serving source recipe. Macros were not listed; rough estimate only. Macros re-estimated 2026-12-01 after correcting an ingredient amount (520 -> 656 cal, 32 -> 34.8 g protein per serving); still an estimate. Macros corrected on 2026-12-05 to the source's own figures (639 calories, 29 g protein per serving).",
       "source": "",
       "image": "images/mongolian-ground-beef.jpg",
       "url": "https://aaronandclaire.com/mongolian-ground-beef/"
@@ -7627,11 +7620,11 @@
       "ingredients": [
         {
           "section": "Ingredients",
-          "qty": 1.0,
-          "unit": "each",
-          "grams": null,
-          "item": "½ -2 pounds chicken (thighs or breast, boneless, skinless- see notes) Or substitute portobellos!",
-          "note": ""
+          "qty": 1.75,
+          "unit": "lb",
+          "grams": 794,
+          "item": "chicken (thighs or breast, boneless, skinless) or portobellos",
+          "note": "1½-2 pounds in the source; midpoint used"
         },
         {
           "section": "Ingredients",
@@ -7699,11 +7692,11 @@
         },
         {
           "section": "Ingredients",
-          "qty": 1.0,
-          "unit": "each",
-          "grams": null,
-          "item": "½ teaspoon kosher salt",
-          "note": ""
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.4,
+          "item": "kosher salt",
+          "note": "Diamond Crystal"
         },
         {
           "section": "Ingredients",
@@ -7836,7 +7829,7 @@
         {
           "n": 3,
           "section": "Cook",
-          "text": "Grab 2 tbsp (30 g) lime juice. Grab 2 tsp (8 g) honey, agave or sugar. Grab 1 tbsp (8 g) cumin. Grab 2 tsp (6 g) paprika or smoked paprika. Grab 1 tsp coriander. Grab 1 tsp (3 g) dried oregano ( or 1 tablespoon fresh) or sub thyme or marjoram. Grab 1 ½ teaspoon kosher salt. Grab 1 tsp (6 g) soy sauce — optional. Grab 1 (5 g) garlic clove. Using a garlic press, finely mince the garlic and place it in the bowl. Add oil, lime juice, honey, cumin, paprika, coriander, oregano and salt and optional soy sauce. Stir. Toss it with the chicken in a bowl, coating all sides well, and/ or brush it onto the portobellos. Marinate while the grill heats up or overnight for more flavor. (The portobellos will soak up the marinade so if marinating overnight go lightly, reapply before grilling.)",
+          "text": "Grab 2 tbsp (30 g) lime juice. Grab 2 tsp (8 g) honey, agave or sugar. Grab 1 tbsp (8 g) cumin. Grab 2 tsp (6 g) paprika or smoked paprika. Grab 1 tsp coriander. Grab 1 tsp (3 g) dried oregano ( or 1 tablespoon fresh) or sub thyme or marjoram. Grab ½ tsp (1.4 g) kosher salt. Grab 1 tsp (6 g) soy sauce — optional. Grab 1 (5 g) garlic clove. Using a garlic press, finely mince the garlic and place it in the bowl. Add oil, lime juice, honey, cumin, paprika, coriander, oregano and salt and optional soy sauce. Stir. Toss it with the chicken in a bowl, coating all sides well, and/ or brush it onto the portobellos. Marinate while the grill heats up or overnight for more flavor. (The portobellos will soak up the marinade so if marinating overnight go lightly, reapply before grilling.)",
           "uses": [
             3,
             4,
@@ -7897,7 +7890,7 @@
         {
           "n": 6,
           "section": "Cook",
-          "text": "Grab 1 ½ -2 pounds chicken (thighs or breast, boneless, skinless- see notes) Or substitute portobellos!. Place the chicken on a parchment-lined sheet pan and bake until cooked through; 165F for chicken breasts and 170F for chicken thighs.",
+          "text": "Grab 1¾ lb (794 g) chicken (thighs or breast, boneless, skinless) or portobellos. Place the chicken on a parchment-lined sheet pan and bake until cooked through; 165F for chicken breasts and 170F for chicken thighs.",
           "uses": [
             0
           ],
@@ -7938,7 +7931,7 @@
       "calories_per_serving": 241,
       "protein_g_per_serving": 14,
       "macros_estimated": false,
-      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. Feasting at Home, recovered via the Wayback Machine (the live page was bot-blocked). Source macros are 241 kcal and 14 g protein, which look like they may be for a lighter portion or the chicken only; they are stored as the source listed them. Servings are listed as 4, with a 4-6 range in the source.",
+      "notes": "Gram weights that were not in the source were converted from the given US measures using standard weights (for example 1 lb = 454 g, 1 cup cooked rice = 150 g, 1 tbsp oil = 14 g, 1 tsp table salt = 6 g). Where the source did not name a salt type, this book assumes table salt. Feasting at Home, recovered via the Wayback Machine (the live page was bot-blocked). Source macros are 241 kcal and 14 g protein, which look like they may be for a lighter portion or the chicken only; they are stored as the source listed them. Servings are listed as 4, with a 4-6 range in the source. Corrected on 2026-12-05: the chicken amount (1½-2 lb, midpoint 1¾ lb) and the marinade salt (½ tsp kosher salt) were stored as unit counts.",
       "source": "",
       "image": "images/peruvian-chicken-with-green-sauce.jpg",
       "url": "https://www.feastingathome.com/grilled-peruvian-chicken-with-green-sauce/"
@@ -11713,34 +11706,18 @@
       "ingredients": [
         {
           "section": "Chicken",
-          "qty": 4,
+          "qty": 2,
           "unit": "each",
-          "grams": 680,
+          "grams": 500,
           "item": "chicken breasts",
-          "note": "about 1.5 lb / 680 g total, or thighs; bring close to room temperature"
+          "note": "250 g / 9 oz each, brought close to room temperature"
         },
         {
           "section": "Chicken",
-          "qty": 1.5,
+          "qty": 0.5,
           "unit": "tsp",
-          "grams": 4.5,
-          "item": "paprika",
-          "note": ""
-        },
-        {
-          "section": "Chicken",
-          "qty": 0.75,
-          "unit": "tsp",
-          "grams": 2,
-          "item": "garlic powder",
-          "note": ""
-        },
-        {
-          "section": "Chicken",
-          "qty": 0.75,
-          "unit": "tsp",
-          "grams": 2,
-          "item": "onion powder",
+          "grams": 1.2,
+          "item": "smoked paprika",
           "note": ""
         },
         {
@@ -11749,18 +11726,58 @@
           "unit": "tsp",
           "grams": 3,
           "item": "table salt",
-          "note": "plus more later; source did not name a salt type, so this book assumes table salt (about 3 g here)"
+          "note": "the source says \"salt\" without a type; table salt assumed"
         },
         {
           "section": "Chicken",
-          "qty": 0.5,
+          "qty": 0.25,
           "unit": "tsp",
-          "grams": 1.5,
-          "item": "black pepper",
+          "grams": 0.8,
+          "item": "garlic powder",
           "note": ""
         },
         {
-          "section": "Sauce",
+          "section": "Chicken",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 0.6,
+          "item": "onion powder",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 0.3,
+          "item": "dried oregano",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 0.6,
+          "item": "black pepper",
+          "note": "plus more to serve"
+        },
+        {
+          "section": "Chicken",
+          "qty": 0.125,
+          "unit": "tsp",
+          "grams": 0.1,
+          "item": "dried thyme",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "unsalted butter",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
           "qty": 1,
           "unit": "tbsp",
           "grams": 14,
@@ -11769,27 +11786,11 @@
         },
         {
           "section": "Sauce",
-          "qty": 1,
-          "unit": "tbsp",
-          "grams": 14,
-          "item": "unsalted butter",
-          "note": ""
-        },
-        {
-          "section": "Sauce",
           "qty": 2,
           "unit": "each",
-          "grams": 10,
-          "item": "garlic cloves",
-          "note": "finely diced"
-        },
-        {
-          "section": "Sauce",
-          "qty": 6.3,
-          "unit": "oz",
-          "grams": 180,
-          "item": "cream cheese",
-          "note": "180 g, room temperature, diced; full or low fat"
+          "grams": 60,
+          "item": "shallots",
+          "note": "very finely diced"
         },
         {
           "section": "Sauce",
@@ -11801,19 +11802,11 @@
         },
         {
           "section": "Sauce",
-          "qty": 0.33,
-          "unit": "cup",
-          "grams": 80,
-          "item": "milk",
-          "note": "80 ml; at least 2%, preferably whole"
-        },
-        {
-          "section": "Sauce",
-          "qty": 0.33,
-          "unit": "cup",
-          "grams": 20,
-          "item": "freshly grated Parmesan",
-          "note": "20 g"
+          "qty": 5.8,
+          "unit": "oz",
+          "grams": 165,
+          "item": "full-fat cream cheese",
+          "note": "165 g tub, brought close to room temperature"
         },
         {
           "section": "Sauce",
@@ -11825,141 +11818,92 @@
         },
         {
           "section": "Sauce",
-          "qty": 0.125,
-          "unit": "tsp",
-          "grams": 0.1,
-          "item": "dried thyme",
-          "note": ""
-        },
-        {
-          "section": "Finish",
-          "qty": 0.25,
-          "unit": "tsp",
+          "qty": null,
+          "unit": "",
           "grams": null,
-          "item": "table salt",
-          "note": "or to taste, after tasting the sauce"
-        },
-        {
-          "section": "Finish",
-          "qty": 0.25,
-          "unit": "tsp",
-          "grams": null,
-          "item": "black pepper",
-          "note": "or to taste"
-        },
-        {
-          "section": "Finish",
-          "qty": 1,
-          "unit": "tbsp",
-          "grams": 4,
-          "item": "fresh parsley",
-          "note": "finely diced, optional garnish"
+          "item": "fresh chives",
+          "note": "finely diced, to serve"
         }
       ],
       "steps": [
         {
           "n": 1,
           "section": "Prep",
-          "text": "Grab 4 (680 g) chicken breasts. Grab 2 (10 g) garlic cloves — finely diced. Grab 6.3 oz (180 g) cream cheese — 180 g, room temperature, diced; full or low fat. Grab ⅓ cup (20 g) freshly grated Parmesan — 20 g. Take 4 chicken breasts (about 1.5 lb / 680 g) out of the fridge 15-30 minutes ahead. Let 6.3 oz cream cheese (180 g) come to room temperature and dice it. Mince 2 garlic cloves. Grate 1/3 cup Parmesan (20 g).",
+          "text": "Grab 2 (500 g) chicken breasts. Grab ½ tsp (1.2 g) smoked paprika. Grab ½ tsp (3 g) table salt. Grab ¼ tsp (0.8 g) garlic powder. Grab ¼ tsp (0.6 g) onion powder. Grab ¼ tsp (0.3 g) dried oregano. Grab ¼ tsp (0.6 g) black pepper. Grab ⅛ tsp (0.1 g) dried thyme. Slice each chicken breast horizontally through the centre to make 4 even-sized breasts. Mix the paprika, salt, garlic powder, onion powder, oregano, pepper and thyme in a small bowl, then sprinkle evenly over both sides of each breast.",
           "uses": [
             0,
-            8,
-            9,
-            12
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
           ],
           "grab": [
             0,
-            8,
-            9,
-            12
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
           ]
         },
         {
           "n": 2,
           "section": "Chicken",
-          "text": "Grab 1½ tsp (4 g) paprika. Grab ¾ tsp (2 g) garlic powder. Grab ¾ tsp (2 g) onion powder. Grab ½ tsp (3 g) table salt. Grab ½ tsp (1.5 g) black pepper. In a small pot, combine the paprika, garlic powder, onion powder, 1/2 tsp table salt (3 g), and 1/2 tsp black pepper and mix. Coat the chicken breasts fairly evenly, rubbing to adhere (the creator uses a circular motion).",
+          "text": "Grab 1 tbsp (14 g) unsalted butter. Grab 1 tbsp (14 g) olive oil. Heat a large pan over medium-high heat and stir in the butter and olive oil. Add the chicken and fry a few minutes per side until lightly charred outside and white and piping hot through the centre. Move to a plate and lower the heat to medium.",
           "uses": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5
+            8,
+            9
           ],
           "grab": [
-            1,
-            2,
-            3,
-            4,
-            5
+            8,
+            9
           ]
         },
         {
           "n": 3,
-          "section": "Chicken",
-          "text": "Grab 1 tbsp (14 g) olive oil. Heat 1 tbsp olive oil in a large pan over medium-high. Add the chicken and leave it untouched 3-4 minutes until it forms a crust and releases from the pan. Flip and cook the other side 3-4 minutes, then lower the heat slightly if it is still raw and keep flipping until just cooked through. Rest the chicken on a plate.",
+          "section": "Sauce",
+          "text": "Grab 2 (60 g) shallots. Grab ¾ cup (180 g) chicken stock. Grab 5.8 oz (165 g) full-fat cream cheese. Grab 1 tsp (5 g) Dijon mustard. In the leftover fat, fry the shallots until soft and golden. Pour in the stock, then stir in the cream cheese until it melts into a sauce, whisking out any lumps. Stir in the Dijon, then the resting juices from the chicken.",
           "uses": [
-            6
+            10,
+            11,
+            12,
+            13
           ],
           "grab": [
-            6
-          ],
-          "timer_minutes": 3
+            10,
+            11,
+            12,
+            13
+          ]
         },
         {
           "n": 4,
           "section": "Sauce",
-          "text": "Grab 1 tbsp (14 g) unsalted butter. Grab ¾ cup (180 g) chicken stock — 180 ml. Grab ⅓ cup (80 g) milk — 80 ml; at least 2%, preferably whole. Lower to medium heat. Melt 1 tbsp unsalted butter, add the 2 minced garlic cloves, and fry 20 seconds. Pour in 3/4 cup chicken stock and 1/3 cup milk, then stir in the 180 g diced cream cheese. Whisk or stir until the cream cheese has completely melted into a smooth sauce.",
-          "uses": [
-            7,
-            8,
-            9,
-            10,
-            11
-          ],
-          "grab": [
-            7,
-            10,
-            11
-          ]
+          "text": "The sauce should already be fairly thick; if not, simmer a couple of minutes. If it over-thickens, stir in a splash of stock or water.",
+          "uses": [],
+          "grab": []
         },
         {
           "n": 5,
-          "section": "Sauce",
-          "text": "Grab 1 tsp (5 g) Dijon mustard. Grab ⅛ tsp (0.1 g) dried thyme. Grab ¼ tsp table salt. Grab ¼ tsp black pepper. Stir in 1/3 cup Parmesan (20 g), 1 tsp Dijon, 1/8 tsp dried thyme, and 1/4 tsp each table salt and black pepper (or to taste). If it is too thick, stir in a small splash of milk or stock; if too loose, simmer to reduce slightly.",
-          "uses": [
-            11,
-            12,
-            13,
-            14,
-            15,
-            16
-          ],
-          "grab": [
-            13,
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "n": 6,
           "section": "Finish",
-          "text": "Grab 1 tbsp (4 g) fresh parsley — finely diced, optional garnish. Slice the chicken and add it back, or nestle the breasts in whole. Spoon sauce over and simmer very gently 2-3 minutes (the chicken will keep cooking in the sauce, so do not start with overcooked chicken). Garnish with parsley if you like. Serves 4.",
+          "text": "Grab fresh chives, finely diced, to serve. Return the chicken to the pan and baste in the sauce. Sprinkle with the chives and a pinch of black pepper, then serve.",
           "uses": [
-            0,
-            17
+            14
           ],
           "grab": [
-            17
-          ],
-          "timer_minutes": 2
+            14
+          ]
         }
       ],
-      "calories_per_serving": 520,
-      "protein_g_per_serving": 45.0,
+      "calories_per_serving": 360,
+      "protein_g_per_serving": 32.1,
       "macros_estimated": true,
-      "notes": "From DontGoBaconMyHeart (Chris). The site was later bot-blocked; this entry uses the typed recipe from the source. Macros were not listed; calories and protein are a rough estimate for 4 servings. The creator says leftover breasts stay moist in the sauce for 3 days in the fridge; reheat with a splash of milk or stock, or freeze for a month. Salt type was not named; assumed table salt. Macros re-estimated 2026-12-01 after correcting an ingredient amount (520 -> 520 cal, 45 -> 45.0 g protein per serving); still an estimate.",
+      "notes": "Rebuilt on 2026-12-05 from the typed recipe in the chat (a dontgobaconmyheart recipe; the earlier entry had different ingredients). Serves 4. Salt type was not named; table salt assumed (3 g). Macros were not listed in the source; calories and protein are an estimate. The creator says leftover chicken stays moist in the sauce for 3 days in the fridge; reheat with a splash of milk or stock, or freeze for a month.",
       "source": "original page",
       "image": "images/cream-cheese-chicken.jpg",
       "url": "https://dontgobaconmyheart.co.uk/cream-cheese-chicken/"
@@ -11980,7 +11924,7 @@
       "cook_minutes": 20,
       "ingredients": [
         {
-          "section": "Vegetables",
+          "section": "Sabzi",
           "qty": 2,
           "unit": "tbsp",
           "grams": 28,
@@ -11988,47 +11932,79 @@
           "note": ""
         },
         {
-          "section": "Vegetables",
-          "qty": 1,
+          "section": "Sabzi",
+          "qty": 1.5,
           "unit": "tsp",
-          "grams": 2,
+          "grams": 3,
           "item": "cumin seeds",
           "note": ""
         },
         {
-          "section": "Vegetables",
-          "qty": 1,
-          "unit": "tsp",
-          "grams": 2,
-          "item": "mustard seeds",
-          "note": ""
+          "section": "Sabzi",
+          "qty": 4.5,
+          "unit": "each",
+          "grams": 14,
+          "item": "garlic cloves",
+          "note": "4-5 in the source, chopped"
         },
         {
-          "section": "Vegetables",
+          "section": "Sabzi",
+          "qty": 1,
+          "unit": "each",
+          "grams": 110,
+          "item": "medium red onion",
+          "note": "chopped"
+        },
+        {
+          "section": "Sabzi",
           "qty": 2,
           "unit": "each",
           "grams": null,
-          "item": "green chilies, slit",
-          "note": ""
+          "item": "green chillies",
+          "note": "slit"
         },
         {
-          "section": "Vegetables",
+          "section": "Sabzi",
           "qty": 1,
           "unit": "each",
-          "grams": 15,
-          "item": "inch ginger, julienned",
+          "grams": 170,
+          "item": "medium potato",
+          "note": "washed, peeled and diced"
+        },
+        {
+          "section": "Sabzi",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "green beans",
+          "note": "amount not given in the source; trimmed and cut"
+        },
+        {
+          "section": "Sabzi",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "to taste; the source did not name a salt type"
+        },
+        {
+          "section": "Sabzi",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "red chilli powder",
           "note": ""
         },
         {
-          "section": "Vegetables",
+          "section": "Sabzi",
           "qty": 0.5,
           "unit": "tsp",
           "grams": 1.5,
-          "item": "turmeric powder",
+          "item": "haldi (turmeric) powder",
           "note": ""
         },
         {
-          "section": "Vegetables",
+          "section": "Sabzi",
           "qty": 1,
           "unit": "tsp",
           "grams": 2,
@@ -12036,149 +12012,128 @@
           "note": ""
         },
         {
-          "section": "Vegetables",
-          "qty": 0.5,
-          "unit": "tsp",
-          "grams": 1,
-          "item": "red chili powder",
-          "note": "adjust to taste"
-        },
-        {
-          "section": "Vegetables",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "table salt",
-          "note": "to taste; source did not name a salt type, so this book assumes table salt"
-        },
-        {
-          "section": "Vegetables",
-          "qty": 2,
-          "unit": "each",
-          "grams": 400,
-          "item": "medium potatoes, cubed",
-          "note": "about 400 g total is a typical pair of medium potatoes"
-        },
-        {
-          "section": "Vegetables",
+          "section": "Sabzi",
           "qty": 1,
-          "unit": "lb",
-          "grams": 454,
-          "item": "fresh green beans, chopped",
-          "note": "amount was not stated in the chat; this book uses 1 lb as a typical pot with 2 potatoes, and the assumption is noted"
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "dry mango powder (amchur)",
+          "note": ""
         },
         {
-          "section": "Finish",
-          "qty": 0.5,
+          "section": "Sabzi",
+          "qty": 1,
+          "unit": "each",
+          "grams": 123,
+          "item": "medium tomato",
+          "note": "chopped"
+        },
+        {
+          "section": "Sabzi",
+          "qty": 1,
           "unit": "tsp",
-          "grams": 1,
+          "grams": 2.5,
           "item": "garam masala",
           "note": ""
         },
         {
-          "section": "Finish",
-          "qty": 1,
-          "unit": "tbsp",
-          "grams": 4,
-          "item": "fresh cilantro, chopped",
-          "note": "for garnish"
+          "section": "Sabzi",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cilantro",
+          "note": "chopped, to finish"
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Prep",
-          "text": "Grab 2 green chilies, slit. Grab 1 (15 g) inch ginger, julienned. Grab 2 (400 g) medium potatoes, cubed — about 400 g total is a typical pair of medium potatoes. Grab 1 lb (454 g) fresh green beans, chopped. Wash and cube 2 medium potatoes (about 400 g). Wash and chop the green beans (amount was not stated in the chat; this book uses 1 lb / 454 g). Slit 2 green chilies and julienne a 1-inch piece of ginger.",
+          "section": "Sabzi",
+          "text": "Grab 2 tbsp (28 g) oil. Grab 1½ tsp (3 g) cumin seeds. Heat the oil in a pot and add the cumin seeds.",
           "uses": [
-            3,
-            4,
-            9,
-            10
+            0,
+            1
           ],
           "grab": [
-            3,
-            4,
-            9,
-            10
+            0,
+            1
           ]
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Grab 2 tbsp (28 g) oil. Grab 1 tsp (2 g) cumin seeds. Grab 1 tsp (2 g) mustard seeds. Heat 2 tbsp oil (28 g) in a pan. Add 1 tsp cumin seeds and 1 tsp mustard seeds and let them crackle.",
+          "section": "Sabzi",
+          "text": "Grab 4½ (14 g) garlic cloves. Grab 1 (110 g) medium red onion. Grab 2 green chillies. Grab 1 (170 g) medium potato. Add the garlic, onion, green chillies and potato and cook.",
           "uses": [
-            0,
-            1,
-            2
+            2,
+            3,
+            4,
+            5
           ],
           "grab": [
-            0,
-            1,
-            2
+            2,
+            3,
+            4,
+            5
           ]
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "Add the 2 slit green chilies and the julienned ginger; saute 30 seconds.",
+          "section": "Sabzi",
+          "text": "Grab green beans, amount not given in the source; trimmed and cut. Grab table salt, to taste; the source did not name a salt type. Add the green beans and salt.",
           "uses": [
-            3
+            6,
+            7
           ],
-          "grab": []
+          "grab": [
+            6,
+            7
+          ]
         },
         {
           "n": 4,
-          "section": "Cook",
-          "text": "Grab ½ tsp (1.5 g) turmeric powder. Grab 1 tsp (2 g) coriander powder. Grab ½ tsp (1 g) red chili powder. Grab table salt, to taste. Add 1/2 tsp turmeric, 1 tsp coriander powder, 1/2 tsp red chili powder, and table salt to taste; mix quickly so the spices do not burn.",
+          "section": "Sabzi",
+          "text": "Grab 1 tsp (2.5 g) red chilli powder. Grab ½ tsp (1.5 g) haldi (turmeric) powder. Grab 1 tsp (2 g) coriander powder. Grab 1 tsp (2.5 g) dry mango powder (amchur). Add the red chilli, haldi, coriander and dry mango powders and mix well. Cover and cook on low until the potatoes are cooked.",
           "uses": [
-            5,
-            6,
-            7,
-            8
+            8,
+            9,
+            10,
+            11
           ],
           "grab": [
-            5,
-            6,
-            7,
-            8
+            8,
+            9,
+            10,
+            11
           ]
         },
         {
           "n": 5,
-          "section": "Cook",
-          "text": "Add the cubed potatoes; saute 2-3 minutes. Add the chopped green beans and mix well.",
+          "section": "Sabzi",
+          "text": "Grab 1 (123 g) medium tomato. Add the tomato, cover and cook 2-3 minutes.",
           "uses": [
-            9,
-            10
-          ],
-          "grab": []
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "Add a little water, cover, and cook 10-12 minutes until both vegetables are tender.",
-          "uses": [],
-          "grab": [],
-          "timer_minutes": 10
-        },
-        {
-          "n": 7,
-          "section": "Finish",
-          "text": "Grab ½ tsp (1 g) garam masala. Grab 1 tbsp (4 g) fresh cilantro, chopped — for garnish. Sprinkle 1/2 tsp garam masala, garnish with chopped cilantro, and serve with roti or rice. Yield is assumed to be 4 servings.",
-          "uses": [
-            11,
             12
           ],
           "grab": [
-            11,
             12
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Finish",
+          "text": "Grab 1 tsp (2.5 g) garam masala. Grab cilantro, chopped, to finish. Stir in the garam masala and cilantro.",
+          "uses": [
+            13,
+            14
+          ],
+          "grab": [
+            13,
+            14
           ]
         }
       ],
-      "calories_per_serving": 180,
-      "protein_g_per_serving": 5,
+      "calories_per_serving": 115,
+      "protein_g_per_serving": 1.5,
       "macros_estimated": true,
-      "notes": "From a Sonia Barton YouTube video (https://www.youtube.com/watch?v=0h50FPnh7zE). The green bean amount and the serving count were not stated; this book uses 1 lb beans and 4 servings and flags both as assumptions. Macros are a rough estimate. Salt type was not named; assumed table salt.",
+      "notes": "Rebuilt on 2026-12-05 from the typed message in the chat; the earlier entry did not match it. The message does not give an amount of green beans, servings or macros, so the beans have no amount, servings of 4 is this book's estimate, and calories and protein are an estimate that leaves the beans out. Salt type was not named; table salt assumed, to taste.",
       "source": "method from Sonia Barton",
       "image": "images/green-beans-aloo-ki-sabzi.jpg",
       "url": "https://www.youtube.com/watch?v=0h50FPnh7zE"
@@ -12198,33 +12153,33 @@
       "ingredients": [
         {
           "section": "Sauce",
-          "qty": 0.75,
+          "qty": 0.25,
           "unit": "cup",
-          "grams": 180,
-          "item": "orange juice",
-          "note": "no sugar added"
+          "grams": 50,
+          "item": "sugar",
+          "note": ""
         },
         {
           "section": "Sauce",
-          "qty": 3,
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 60,
+          "item": "white vinegar",
+          "note": "60 ml"
+        },
+        {
+          "section": "Sauce",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 60,
+          "item": "fresh orange juice",
+          "note": "60 ml"
+        },
+        {
+          "section": "Sauce",
+          "qty": 1.5,
           "unit": "tbsp",
-          "grams": 63,
-          "item": "honey",
-          "note": "or brown sugar, or 1:1"
-        },
-        {
-          "section": "Sauce",
-          "qty": 0.25,
-          "unit": "cup",
-          "grams": 60,
-          "item": "rice vinegar",
-          "note": "or white vinegar, or 1:1, or 2 tbsp apple cider vinegar"
-        },
-        {
-          "section": "Sauce",
-          "qty": 0.25,
-          "unit": "cup",
-          "grams": 60,
+          "grams": 27,
           "item": "soy sauce",
           "note": ""
         },
@@ -12232,41 +12187,17 @@
           "section": "Sauce",
           "qty": 1,
           "unit": "tbsp",
-          "grams": 6,
-          "item": "grated ginger",
-          "note": "or ginger paste"
-        },
-        {
-          "section": "Sauce",
-          "qty": 1,
-          "unit": "tbsp",
-          "grams": 15,
-          "item": "grated garlic",
-          "note": "or garlic paste; source also allows 2 tsp garlic powder for the 3-serving batch"
-        },
-        {
-          "section": "Sauce",
-          "qty": 2,
-          "unit": "tbsp",
           "grams": 18,
-          "item": "cornstarch",
+          "item": "oyster sauce",
           "note": ""
         },
         {
           "section": "Sauce",
-          "qty": 0.25,
-          "unit": "cup",
+          "qty": 4,
+          "unit": "tbsp",
           "grams": 60,
-          "item": "water",
-          "note": "to loosen the cornstarch into a slurry"
-        },
-        {
-          "section": "Sauce",
-          "qty": 1,
-          "unit": "tsp",
-          "grams": 2,
-          "item": "red chili flakes",
-          "note": "optional, for a little heat"
+          "item": "store-bought orange juice",
+          "note": "60 ml"
         },
         {
           "section": "Sauce",
@@ -12274,21 +12205,38 @@
           "unit": "tsp",
           "grams": 2,
           "item": "orange zest",
-          "note": "optional"
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 2.3,
+          "item": "toasted sesame oil",
+          "note": ""
+        },
+        {
+          "section": "Slurry",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 8,
+          "item": "cornstarch",
+          "note": ""
+        },
+        {
+          "section": "Slurry",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "water",
+          "note": ""
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Cook",
-          "text": "Add everything except the cornstarch and water to a pot and bring to a boil.",
-          "uses": [],
-          "grab": []
-        },
-        {
-          "n": 2,
-          "section": "Cook",
-          "text": "Grab ¾ cup (180 g) orange juice — no sugar added. Grab 3 tbsp (63 g) honey — or brown sugar, or 1:1. Grab ¼ cup (60 g) rice vinegar — or white vinegar, or 1:1, or 2 tbsp apple cider vinegar. Grab ¼ cup (60 g) soy sauce. Grab 1 tbsp (6 g) grated ginger — or ginger paste. Grab 1 tbsp (15 g) grated garlic. Grab 2 tbsp (18 g) cornstarch. Grab ¼ cup (60 g) water — to loosen the cornstarch into a slurry. Grab 1 tsp (2 g) red chili flakes — optional, for a little heat. Grab 1 tsp (2 g) orange zest — optional. Stir 2 tbsp cornstarch into 1/4 cup water to make a slurry, then add it to the pot and simmer until the sauce thickens. This batch is written for 3 servings; the chat also includes a double batch (6 servings): 1 1/2 cups orange juice, 1/3 cup honey, 1/3 cup rice vinegar, 1/3 cup soy sauce, 2 tbsp ginger, 1 1/2 tbsp garlic, 1/4 cup cornstarch, 1/3 cup water, plus optional flakes and zest.",
+          "section": "Sauce",
+          "text": "Grab ¼ cup (50 g) sugar. Grab ¼ cup (60 g) white vinegar. Grab ¼ cup (60 g) fresh orange juice. Grab 1½ tbsp (27 g) soy sauce. Grab 1 tbsp (18 g) oyster sauce. Grab 4 tbsp (60 g) store-bought orange juice. Grab 1 tsp (2 g) orange zest. Grab ½ tsp (2.3 g) toasted sesame oil. The source lists these sauce ingredients and gives no method.",
           "uses": [
             0,
             1,
@@ -12297,9 +12245,7 @@
             4,
             5,
             6,
-            7,
-            8,
-            9
+            7
           ],
           "grab": [
             0,
@@ -12309,16 +12255,27 @@
             4,
             5,
             6,
-            7,
+            7
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Slurry",
+          "text": "Grab 1 tbsp (8 g) cornstarch. Grab 1 tbsp (15 g) water. Mix the cornstarch and water into a slurry, as listed in the source.",
+          "uses": [
+            8,
+            9
+          ],
+          "grab": [
             8,
             9
           ]
         }
       ],
-      "calories_per_serving": 140,
-      "protein_g_per_serving": 2,
+      "calories_per_serving": 115,
+      "protein_g_per_serving": 0.6,
       "macros_estimated": true,
-      "notes": "Sauce only; no protein or coating recipe was included. No protein or coating recipe was included. A 6-serving double batch is in the same message. Macros are a rough estimate for the sauce alone, divided 3 ways. There is no added salt in this sauce (soy sauce carries the salt).",
+      "notes": "Rebuilt on 2026-12-05 from the typed message in the chat; the earlier entry had other ingredients and an invented method. The message lists ingredients for 3 servings (double for 6) and gives no method or macros, so the steps only list what to prepare. Macros are an estimate for the sauce alone.",
       "source": "",
       "image": "images/orange-chicken-sauce.jpg",
       "url": null
@@ -12502,39 +12459,71 @@
       "cook_minutes": 0,
       "ingredients": [
         {
-          "section": "Pudding",
-          "qty": 2,
-          "unit": "each",
-          "grams": 240,
-          "item": "ripe bananas",
-          "note": "about 240 g peeled is typical for 2 medium bananas; mashed"
-        },
-        {
-          "section": "Pudding",
-          "qty": 0.75,
+          "section": "Base",
+          "qty": 1,
           "unit": "cup",
-          "grams": 170,
-          "item": "plain 0% Greek yogurt",
-          "note": "170 g"
+          "grams": 244,
+          "item": "reduced-fat milk",
+          "note": ""
         },
         {
-          "section": "Pudding",
+          "section": "Base",
           "qty": 2,
-          "unit": "each",
+          "unit": "scoop",
           "grams": 62,
           "item": "vanilla protein powder",
-          "note": "2 scoops; unit stored as each in the book schema if needed; grams depend on the brand, ~31 g per scoop is common; 2 scoops"
+          "note": "GNC AMP classic vanilla in the source; grams are approximate (about 31 g per scoop)"
+        },
+        {
+          "section": "Pudding",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": 340,
+          "item": "Greek yogurt",
+          "note": ""
         },
         {
           "section": "Pudding",
           "qty": 2,
           "unit": "tbsp",
-          "grams": 10,
-          "item": "sugar-free cheesecake pudding mix",
-          "note": "about 10 g is a typical 2 tbsp of dry pudding mix"
+          "grams": 18,
+          "item": "banana cream Jell-O pudding mix (dry)",
+          "note": "grams approximate"
         },
         {
           "section": "Pudding",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 18,
+          "item": "cheesecake Jell-O pudding mix (dry)",
+          "note": "grams approximate"
+        },
+        {
+          "section": "Fold in",
+          "qty": 4,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "whipped cream",
+          "note": "grams approximate"
+        },
+        {
+          "section": "Fold in",
+          "qty": 30,
+          "unit": "g",
+          "grams": 30,
+          "item": "mini vanilla wafers",
+          "note": "30 g mixed in"
+        },
+        {
+          "section": "Fold in",
+          "qty": 1,
+          "unit": "each",
+          "grams": 118,
+          "item": "banana, chopped",
+          "note": "about 118 g for 1 medium"
+        },
+        {
+          "section": "Fold in",
           "qty": 1,
           "unit": "tsp",
           "grams": 4,
@@ -12542,38 +12531,38 @@
           "note": ""
         },
         {
-          "section": "Finish",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "fresh berries or banana slices and a square of dark chocolate",
-          "note": "as needed (amount not given in the source); optional, to serve"
+          "section": "Bottom layer",
+          "qty": 15,
+          "unit": "g",
+          "grams": 15,
+          "item": "mini vanilla wafers, crushed",
+          "note": "for the bottom of the containers"
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Prep",
-          "text": "Grab 2 (240 g) ripe bananas — about 240 g peeled is typical for 2 medium bananas; mashed. Mash 2 ripe bananas.",
+          "section": "Base",
+          "text": "Grab 1 cup (244 g) reduced-fat milk and 2 scoops (62 g) vanilla protein powder. Stir together in a large bowl until there are no lumps.",
           "uses": [
-            0
+            0,
+            1
           ],
           "grab": [
-            0
+            0,
+            1
           ]
         },
         {
           "n": 2,
-          "section": "Mix",
-          "text": "Grab ¾ cup (170 g) plain 0% Greek yogurt — 170 g. Grab 2 (62 g) vanilla protein powder. Grab 2 tbsp (10 g) sugar-free cheesecake pudding mix — about 10 g is a typical 2 tbsp of dry pudding mix. Grab 1 tsp (4 g) vanilla extract. Mash the bananas, then mix in the yogurt, protein powder, pudding mix, and vanilla until smooth.",
+          "section": "Pudding",
+          "text": "Grab 1½ cups (340 g) Greek yogurt, 2 tbsp (18 g) banana cream pudding mix, and 2 tbsp (18 g) cheesecake pudding mix. Add them to the bowl and stir until smooth.",
           "uses": [
-            1,
             2,
             3,
             4
           ],
           "grab": [
-            1,
             2,
             3,
             4
@@ -12581,20 +12570,37 @@
         },
         {
           "n": 3,
-          "section": "Chill",
-          "text": "Grab fresh berries or banana slices and a square of dark chocolate, amount not given in the source. Divide into 3 servings and chill. Top with berries or banana and a square of dark chocolate if you like.",
+          "section": "Fold in",
+          "text": "Grab 4 tbsp (15 g) whipped cream, 30 g mini vanilla wafers, 1 chopped banana (118 g), and 1 tsp (4 g) vanilla extract. Add them and stir to combine.",
           "uses": [
-            5
+            5,
+            6,
+            7,
+            8
           ],
           "grab": [
-            5
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Assemble",
+          "text": "Grab 15 g mini vanilla wafers, crushed. Split them across the bottoms of 3 containers, spoon the pudding on top, and chill.",
+          "uses": [
+            9
+          ],
+          "grab": [
+            9
           ]
         }
       ],
       "calories_per_serving": 342,
       "protein_g_per_serving": 26,
       "macros_estimated": false,
-      "notes": "From doosi on TikTok (video 7460221276653767966). Source macros used as written: 342 calories and 26 g protein per serving, for 3 servings. Recovered from the TikTok caption with yt-dlp (link ZP8YLxJNE). No added salt.",
+      "notes": "From doosi on TikTok. Ingredients and macros as written in the creator's caption: 342 calories, 26 g protein, 44 g carbs, 7 g fat per bowl, 3 servings. Gram weights for scoops, pudding mix and whipped cream are approximate. No added salt. Ingredients corrected Dec 5, 2026 from the caption (the earlier version did not match the source).",
       "source": "(video 7460221276653767966, doosi)",
       "image": "images/banana-cheesecake-protein-pudding.jpg",
       "url": "https://www.tiktok.com/t/ZP8YLxJNE/"
@@ -14991,16 +14997,16 @@
         "high protein"
       ],
       "servings": 6,
-      "prep_minutes": 20,
+      "prep_minutes": 15,
       "cook_minutes": 40,
       "ingredients": [
         {
           "section": "Rice",
           "qty": 2,
           "unit": "cup",
-          "grams": 370,
-          "item": "medium-grain white rice (Nishiki or similar), rinsed",
-          "note": "cooked with equal parts water in a rice cooker"
+          "grams": 360,
+          "item": "medium grain rice",
+          "note": ""
         },
         {
           "section": "Rice",
@@ -15008,39 +15014,31 @@
           "unit": "cup",
           "grams": 480,
           "item": "water",
-          "note": "equal parts to the rice, or the finger-to-cuticle method described in the video"
+          "note": "480 ml"
         },
         {
           "section": "Chicken",
-          "qty": 7,
+          "qty": 8,
           "unit": "each",
-          "grams": null,
-          "item": "skinless boneless chicken thighs",
-          "note": "source says 6 to 8 thighs; this book uses 7 as the midpoint of that range"
-        },
-        {
-          "section": "Chicken",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "table salt",
-          "note": "to taste; to season both sides of the chicken, a little lighter than usual because of the glaze; source did not name a salt type here, so this book assumes table salt. Amount was not measured."
-        },
-        {
-          "section": "Chicken",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "oil, to grease the sheet tray and lightly grease the tops of the thighs",
-          "note": "as needed (amount not given in the source); amount not specified; a spray is fine"
-        },
-        {
-          "section": "Glaze",
-          "qty": 1,
-          "unit": "each",
-          "grams": null,
-          "item": "medium red jalapeño or red Fresno chile, seeded and finely chopped",
+          "grams": 900,
+          "item": "boneless skinless chicken thighs",
           "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cooking spray",
+          "note": "to grease the rack"
+        },
+        {
+          "section": "Chicken",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "kosher salt",
+          "note": "to taste; amount not given in the source"
         },
         {
           "section": "Glaze",
@@ -15048,7 +15046,7 @@
           "unit": "tbsp",
           "grams": 108,
           "item": "soy sauce",
-          "note": ""
+          "note": "90 ml"
         },
         {
           "section": "Glaze",
@@ -15056,7 +15054,7 @@
           "unit": "tbsp",
           "grams": 60,
           "item": "rice vinegar",
-          "note": ""
+          "note": "60 ml"
         },
         {
           "section": "Glaze",
@@ -15064,98 +15062,66 @@
           "unit": "tbsp",
           "grams": 42,
           "item": "honey",
-          "note": "he says you can use less (1 tsp to 1 tbsp) if you want fewer carbs"
+          "note": "30 ml"
+        },
+        {
+          "section": "Glaze",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "red Fresno chili or red jalapeño",
+          "note": "finely chopped"
+        },
+        {
+          "section": "Glaze",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "grams": 4,
+          "item": "corn starch",
+          "note": ""
+        },
+        {
+          "section": "Glaze",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "grams": 7,
+          "item": "water",
+          "note": "for the slurry"
         },
         {
           "section": "Glaze",
           "qty": 2,
           "unit": "each",
           "grams": 10,
-          "item": "garlic cloves, roughly chopped",
-          "note": "steeped off the heat at the end, not boiled"
+          "item": "garlic cloves",
+          "note": "minced"
         },
         {
-          "section": "Glaze",
-          "qty": 0.5,
-          "unit": "tsp",
-          "grams": 1.5,
-          "item": "cornstarch",
-          "note": "mixed with 1/2 tsp water"
-        },
-        {
-          "section": "Glaze",
-          "qty": 0.5,
-          "unit": "tsp",
-          "grams": 2.5,
-          "item": "water",
-          "note": "for the cornstarch slurry"
-        },
-        {
-          "section": "Vegetables",
-          "qty": 2,
-          "unit": "each",
-          "grams": null,
-          "item": "crowns of broccoli, cut into even florets",
-          "note": ""
-        },
-        {
-          "section": "Vegetables",
-          "qty": 6,
-          "unit": "oz",
-          "grams": 170,
-          "item": "frozen edamame",
-          "note": "half a bag; bag size was not stated, so this book uses half of a typical 12 oz bag (about 6 oz) and flags the assumption"
-        },
-        {
-          "section": "Vegetables",
-          "qty": 1,
-          "unit": "each",
-          "grams": null,
-          "item": "lemon, juiced to taste",
-          "note": ""
-        },
-        {
-          "section": "Vegetables",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "vegetable oil",
-          "note": "as needed (amount not given in the source); just enough to coat the bottom of a 12-inch pan, or spray oil"
-        },
-        {
-          "section": "Vegetables",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "table salt",
-          "note": "to taste; to season the vegetables; source did not name a type here, so this book assumes table salt"
-        },
-        {
-          "section": "Pickle",
+          "section": "Quick pickle carrots",
           "qty": 3,
           "unit": "tbsp",
           "grams": 45,
-          "item": "vinegar",
-          "note": "type not specified beyond vinegar"
+          "item": "white distilled vinegar",
+          "note": "45 ml"
         },
         {
-          "section": "Pickle",
+          "section": "Quick pickle carrots",
           "qty": 1.5,
           "unit": "tbsp",
           "grams": 22,
           "item": "water",
-          "note": ""
+          "note": "22 ml"
         },
         {
-          "section": "Pickle",
+          "section": "Quick pickle carrots",
           "qty": 1,
           "unit": "tsp",
           "grams": 3,
           "item": "kosher salt",
-          "note": "brand was not named; this book uses about 3 g, in line with Diamond Crystal (about 3 g per teaspoon). Morton would be closer to 5 g."
+          "note": "Diamond Crystal"
         },
         {
-          "section": "Pickle",
+          "section": "Quick pickle carrots",
           "qty": 1,
           "unit": "tsp",
           "grams": 4,
@@ -15163,147 +15129,223 @@
           "note": ""
         },
         {
-          "section": "Pickle",
+          "section": "Quick pickle carrots",
+          "qty": 2,
+          "unit": "each",
+          "grams": 150,
+          "item": "large carrots",
+          "note": "peeled and julienned"
+        },
+        {
+          "section": "Seared broccoli and edamame",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "grams": 21,
+          "item": "canola or avocado oil",
+          "note": "1-2 tbsp in the source; midpoint used"
+        },
+        {
+          "section": "Seared broccoli and edamame",
           "qty": 2,
           "unit": "each",
           "grams": null,
-          "item": "carrots, julienned or very thinly sliced",
+          "item": "broccoli crowns",
+          "note": "cut into florets"
+        },
+        {
+          "section": "Seared broccoli and edamame",
+          "qty": 8,
+          "unit": "oz",
+          "grams": 226,
+          "item": "frozen shelled edamame",
           "note": ""
         },
         {
-          "section": "Garnish",
+          "section": "Seared broccoli and edamame",
           "qty": null,
           "unit": "",
           "grams": null,
-          "item": "green onions, thinly sliced, avocado, flaky sea salt, and optional furikake",
-          "note": "to taste; optional toppings, as described in the video"
+          "item": "kosher salt",
+          "note": "to taste; amount not given in the source"
+        },
+        {
+          "section": "Seared broccoli and edamame",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "lemon",
+          "note": "juiced"
+        },
+        {
+          "section": "Toppings",
+          "qty": 1,
+          "unit": "each",
+          "grams": 200,
+          "item": "large ripe avocado",
+          "note": "thinly sliced"
+        },
+        {
+          "section": "Toppings",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "flaky salt",
+          "note": "to taste"
+        },
+        {
+          "section": "Toppings",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "green onions",
+          "note": "thinly sliced"
+        },
+        {
+          "section": "Toppings",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "furikake",
+          "note": "optional"
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Prep",
-          "text": "Amount was not measured.).",
-          "uses": [],
-          "grab": []
+          "section": "Rice",
+          "text": "Grab 2 cups (360 g) medium grain rice. Grab 2 cups (480 g) water. Cook the rice and water together by your usual method so it is ready when the chicken is done.",
+          "uses": [
+            0,
+            1
+          ],
+          "grab": [
+            0,
+            1
+          ]
         },
         {
           "n": 2,
-          "section": "Rice",
-          "text": "Grab 2 cups (370 g) medium-grain white rice (Nishiki or similar), rinsed — cooked with equal parts water in a rice cooker. Grab 2 cups (480 g) water. Rinse 2 cups medium-grain white rice until the water mostly runs clear (about three changes of water). Spread it in an even layer in the rice-cooker bowl and add 2 cups water, or use the finger method: when your finger touches the rice, the water should meet the tip of your cuticle. Start the rice cooker. The whole bowl is meant to be done in the time the rice cooks, about 40-50 minutes.",
+          "section": "Chicken",
+          "text": "Grab 8 (900 g) boneless skinless chicken thighs. Grab cooking spray, to grease the rack. Grab kosher salt, to taste; amount not given in the source. Heat the oven to 375°F (190°C) convection. Set a wire rack over a foil-lined sheet pan and grease it. Lay the thighs on the rack smooth side up, spray them and season lightly with salt on both sides. Roast 30-35 minutes.",
           "uses": [
-            0,
-            1
+            2,
+            3,
+            4
           ],
           "grab": [
-            0,
-            1
-          ],
-          "timer_minutes": 40
+            2,
+            3,
+            4
+          ]
         },
         {
           "n": 3,
-          "section": "Chicken",
-          "text": "Grab 7 skinless boneless chicken thighs. Grab table salt, to taste. Heat the oven to 375 F, convection if you have it. Grease a sheet tray. Lay out 6 to 8 skinless boneless chicken thighs (this book uses 7 as the midpoint), lightly grease the tops, and season both sides with table salt, a little lighter than usual because of the glaze. Place them bone-side down (the side that had the bone facing down). Bake 30-35 minutes total.",
+          "section": "Glaze",
+          "text": "Grab 6 tbsp (108 g) soy sauce. Grab 4 tbsp (60 g) rice vinegar. Grab 2 tbsp (42 g) honey. Grab 1 red Fresno chili or red jalapeño. In a small saucepot combine the soy sauce, rice vinegar, honey and chili. Bring to a boil over medium-high and reduce for 1 minute, then lower to medium.",
           "uses": [
-            2,
-            3
+            5,
+            6,
+            7,
+            8
           ],
           "grab": [
-            2,
-            3
-          ],
-          "timer_minutes": 30
+            5,
+            6,
+            7,
+            8
+          ]
         },
         {
           "n": 4,
           "section": "Glaze",
-          "text": "Grab 1 medium red jalapeño or red Fresno chile, seeded and finely chopped. Grab 6 tbsp (108 g) soy sauce. Grab 4 tbsp (60 g) rice vinegar. Grab 2 tbsp (42 g) honey. Grab 2 (10 g) garlic cloves, roughly chopped — steeped off the heat at the end, not boiled. Grab ½ tsp (1.5 g) cornstarch — mixed with 1/2 tsp water. Grab ½ tsp (2.5 g) water — for the cornstarch slurry. While the chicken starts, seed and finely chop 1 medium red jalapeño or red Fresno chile. In a saucepan combine 6 tbsp soy sauce (108 g), 4 tbsp rice vinegar (60 g), 2 tbsp honey (42 g), and the chopped chile. Bring to a boil over medium-high, boil about 1 minute, then reduce to medium. Whisk 1/2 tsp cornstarch with 1/2 tsp water, pour it in, and mix until thickened. Turn off the heat, then add 2 roughly chopped garlic cloves so they steep in the warm glaze (do not boil the garlic).",
+          "text": "Grab ½ tbsp (4 g) corn starch. Grab ½ tbsp (7 g) water. Whisk the corn starch and water into a slurry and stir it vigorously into the pot. When thickened, turn off the heat.",
           "uses": [
-            5,
-            6,
-            7,
-            8,
             9,
-            10,
-            11
+            10
           ],
           "grab": [
-            5,
-            6,
-            7,
-            8,
             9,
-            10,
-            11
+            10
           ]
         },
         {
           "n": 5,
-          "section": "Chicken",
-          "text": "About 15-20 minutes in, pull the chicken, glaze both sides (save a little glaze), and return to the oven for the remaining 15-20 minutes. When the chicken is cooked, coat the tops with the rest of the glaze and broil 1-3 minutes until caramelized and a little charred.",
-          "uses": [],
-          "grab": [],
-          "timer_minutes": 1
+          "section": "Glaze",
+          "text": "Grab 2 (10 g) garlic cloves. Add the garlic to the glaze and swirl. For a thicker glaze add a little more slurry, cautiously.",
+          "uses": [
+            11
+          ],
+          "grab": [
+            11
+          ]
         },
         {
           "n": 6,
-          "section": "Vegetables",
-          "text": "Grab oil, to grease the sheet tray and lightly grease the tops of the thighs, amount not given in the source. Grab 2 crowns of broccoli, cut into even florets. Grab 6 oz (170 g) frozen edamame. Grab 1 lemon, juiced to taste. Grab vegetable oil, amount not given in the source. Grab table salt, to taste. Cut 2 broccoli crowns into even florets. Heat a 12-inch pan over medium-high with just enough vegetable oil to coat the bottom (or spray oil). When it is nearly smoking, add the broccoli and half a bag of frozen edamame (about 6 oz / 170 g; bag size was not stated). Season with table salt and do not toss at first; let one layer char 2-3 minutes. Toss, add another pinch of salt, reduce to medium, and cook about 5 minutes until the broccoli is par-cooked with some crunch and the edamame is hot. Finish with lemon juice to taste and turn off the heat.",
-          "uses": [
-            4,
-            12,
-            13,
-            14,
-            15,
-            16
-          ],
-          "grab": [
-            4,
-            12,
-            13,
-            14,
-            15,
-            16
-          ],
-          "timer_minutes": 5
+          "section": "Chicken",
+          "text": "Halfway through roasting, brush glaze on both sides of the thighs and return to the oven. At the end, glaze again, move the pan to the upper rack and broil 1-3 minutes until caramelized. The thighs should reach 165°F (74°C).",
+          "uses": [],
+          "grab": []
         },
         {
           "n": 7,
-          "section": "Pickle",
-          "text": "Grab 3 tbsp (45 g) vinegar — type not specified beyond vinegar. Grab 1½ tbsp (22 g) water. Grab 1 tsp (3 g) kosher salt. Grab 1 tsp (4 g) sugar. Grab 2 carrots, julienned or very thinly sliced. Whisk 3 tbsp vinegar, 1 1/2 tbsp water, 1 tsp kosher salt (about 3 g), and 1 tsp sugar until mostly dissolved. Julienne or very thinly slice 2 carrots and add them to the pickle liquid. Leave them in until serving.",
+          "section": "Quick pickle carrots",
+          "text": "Grab 3 tbsp (45 g) white distilled vinegar. Grab 1½ tbsp (22 g) water. Grab 1 tsp (3 g) kosher salt. Grab 1 tsp (4 g) sugar. Grab 2 (150 g) large carrots. Whisk the vinegar, water, salt and sugar until dissolved, add the julienned carrots and let them pickle while everything else cooks.",
           "uses": [
-            17,
-            18,
-            19,
-            20,
-            21
+            12,
+            13,
+            14,
+            15,
+            16
           ],
           "grab": [
-            17,
-            18,
-            19,
-            20,
-            21
+            12,
+            13,
+            14,
+            15,
+            16
           ]
         },
         {
           "n": 8,
-          "section": "Assemble",
-          "text": "Grab green onions, thinly sliced, avocado, flaky sea salt, and optional furikake, to taste. Fluff the rice. Slice the chicken about 1/2 inch thick. In bowls add rice, chicken, the broccoli and edamame, the pickled carrots, and optional avocado, flaky sea salt, green onion, and furikake. Servings were not stated; this book uses 6.",
+          "section": "Seared broccoli and edamame",
+          "text": "Grab 1½ tbsp (21 g) canola or avocado oil. Grab 2 broccoli crowns. Grab 8 oz (226 g) frozen shelled edamame. Grab kosher salt, to taste; amount not given in the source. Grab 1 lemon. Heat the oil in a large pan over high heat. Sear the broccoli florets until charred, add the edamame and salt, and cook until heated through. Finish with the lemon juice.",
           "uses": [
-            21,
-            22
+            17,
+            18,
+            19,
+            20,
+            21
           ],
           "grab": [
-            22
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "n": 9,
+          "section": "Assemble",
+          "text": "Grab 1 (200 g) large ripe avocado. Grab flaky salt, to taste. Grab green onions, thinly sliced. Grab furikake, optional. Divide the rice among 4 bowls. Top with sliced chicken, carrots, broccoli and edamame, avocado, flaky salt, green onions and furikake, and spoon over any remaining glaze.",
+          "uses": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "grab": [
+            22,
+            23,
+            24,
+            25
           ]
         }
       ],
-      "calories_per_serving": 620,
-      "protein_g_per_serving": 38,
+      "calories_per_serving": 550,
+      "protein_g_per_serving": 35.2,
       "macros_estimated": true,
-      "notes": "Quantities and method were taken from the English auto-captions of the YouTube video (the description did not include a written recipe). Joshua Weissman. Servings were not stated; this book uses 6 for 2 cups dry rice and 6-8 thighs (7 used as the midpoint). Half a bag of edamame is assumed to be 6 oz from a typical 12 oz bag. Chicken salt type was not named (assumed table salt, unmeasured). The pickle uses 1 tsp kosher salt; the brand was not named, so this book uses about 3 g. Optional toppings are avocado, flaky sea salt, green onion, and furikake. Macros are a rough estimate.",
+      "notes": "Rebuilt on 2026-12-05 from the original recipe page (Joshua Weissman, Easy Chicken Rice Bowls), which the earlier entry did not match. Serves 4. Salt: the source says kosher salt to taste with no amount; 1 tsp (3 g) kosher salt is for the pickle brine. Macros were not listed in the source; calories and protein are an estimate that leaves out the ingredients with no amount.",
       "source": "(Joshua Weissman, Easy Chicken Rice Bowls Anyone Can Make); method from English auto-captions",
       "image": "images/easy-chicken-rice-bowls-joshua-weissman.jpg",
       "url": "https://youtu.be/EAmC5DhRbz4"
@@ -38985,10 +39027,10 @@
           "timer_minutes": 10
         }
       ],
-      "calories_per_serving": 360,
+      "calories_per_serving": 400,
       "protein_g_per_serving": 24,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: sheets rice paper. Salt: none listed in the source. Recipe from the creator's blog, linked in the post.",
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: sheets rice paper. Salt: none listed in the source. Recipe from the creator's blog, linked in the post. Calories corrected on 2026-12-05 to the 400 the source states; protein remains an estimate.",
       "source": "Instagram reel by @themodernnonna; recipe from the creator's blog, https://themodernnonna.com/rice-paper-burek/",
       "image": "images/rice-paper-burek-gluten-free-feta-pie.jpg",
       "url": "https://www.instagram.com/reel/DMTHbpQA8ht/"
@@ -44525,115 +44567,155 @@
       "marinate_minutes": 30,
       "ingredients": [
         {
-          "section": "Ingredients",
-          "qty": 4.0,
+          "section": "Chicken kebabs",
+          "qty": 4,
           "unit": "each",
           "grams": 900,
-          "item": "chicken breast cut into medium cubes (10 cubes per chicken breast, 4-5 cubes per skewer, total 8 skewers)",
-          "note": ""
+          "item": "chicken breast",
+          "note": "cut into medium cubes (10 cubes per breast, 4-5 cubes per skewer, 8 skewers)"
         },
         {
-          "section": "Ingredients",
-          "qty": 4.0,
+          "section": "Chicken kebabs",
+          "qty": 4,
           "unit": "each",
           "grams": 16,
-          "item": "garlic cloves minced",
-          "note": ""
+          "item": "garlic cloves",
+          "note": "minced"
         },
         {
-          "section": "Ingredients",
-          "qty": 1.0,
+          "section": "Chicken kebabs",
+          "qty": 1,
           "unit": "tbsp",
           "grams": 7.5,
-          "item": "Paprika",
+          "item": "paprika",
           "note": ""
         },
         {
-          "section": "Ingredients",
-          "qty": 1.0,
+          "section": "Chicken kebabs",
+          "qty": 1,
           "unit": "tbsp",
-          "grams": 1.0,
-          "item": "dried Parsley",
+          "grams": 1,
+          "item": "dried parsley",
           "note": ""
         },
         {
-          "section": "Ingredients",
-          "qty": 1.0,
+          "section": "Chicken kebabs",
+          "qty": 1,
           "unit": "tsp",
           "grams": 2.5,
-          "item": "Turmeric",
+          "item": "turmeric",
           "note": ""
         },
         {
-          "section": "Ingredients",
-          "qty": 1.0,
+          "section": "Chicken kebabs",
+          "qty": 1,
           "unit": "tsp",
-          "grams": 6.0,
-          "item": "table salt & Pepper",
-          "note": "source did not name a salt type, so this book assumes table salt."
+          "grams": 6,
+          "item": "table salt and black pepper",
+          "note": "the source did not name a salt type; table salt assumed"
         },
         {
-          "section": "Ingredients",
-          "qty": 1.0,
+          "section": "Chicken kebabs",
+          "qty": 1,
           "unit": "each",
           "grams": null,
-          "item": "Lemon Juiced",
-          "note": ""
+          "item": "lemon",
+          "note": "juiced"
         },
         {
-          "section": "Ingredients",
+          "section": "Chicken kebabs",
           "qty": 0.25,
           "unit": "cup",
           "grams": 65,
-          "item": "fat free or low fat Yogurt (Brand: Milbona)",
-          "note": "50-80 g in source; 65 g in source"
+          "item": "fat free or low fat yogurt",
+          "note": "Milbona; 50-80 g in the source, 65 g used"
         },
         {
-          "section": "Ingredients",
+          "section": "Chicken kebabs",
           "qty": null,
           "unit": "",
           "grams": null,
-          "item": "Olive Oil for cooking",
-          "note": "as needed (amount not given in the source)"
+          "item": "olive oil",
+          "note": "for cooking; amount not given in the source"
         },
         {
-          "section": "Golden Rice:",
-          "qty": 7.3,
-          "unit": "oz",
-          "grams": 208,
-          "item": "Uncooked Basmati Rice",
-          "note": "208 g in source"
+          "section": "Mint sauce",
+          "qty": 0.85,
+          "unit": "cup",
+          "grams": 200,
+          "item": "fat free yogurt",
+          "note": "200 g"
         },
         {
-          "section": "Golden Rice:",
-          "qty": 0.5,
+          "section": "Mint sauce",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "fresh mint or dried mint",
+          "note": "a good handful; amount not given in the source"
+        },
+        {
+          "section": "Mint sauce",
+          "qty": 4,
           "unit": "each",
-          "grams": 75,
-          "item": "chopped Onion and Bell Pepper",
+          "grams": 16,
+          "item": "garlic cloves",
           "note": ""
         },
         {
-          "section": "Golden Rice:",
-          "qty": 1.0,
+          "section": "Mint sauce",
+          "qty": 0.5,
           "unit": "tsp",
-          "grams": 6.0,
-          "item": "Turmeric, Cumin, Paprika, table salt",
-          "note": "source did not name a salt type, so this book assumes table salt."
+          "grams": 3,
+          "item": "table salt and black pepper",
+          "note": "the source did not name a salt type; table salt assumed"
         },
         {
-          "section": "Golden Rice:",
+          "section": "Mint sauce",
+          "qty": 0.25,
+          "unit": "each",
+          "grams": null,
+          "item": "lemon",
+          "note": "juiced"
+        },
+        {
+          "section": "Golden rice",
+          "qty": 7.3,
+          "unit": "oz",
+          "grams": 208,
+          "item": "uncooked basmati rice",
+          "note": "208 g"
+        },
+        {
+          "section": "Golden rice",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": 75,
+          "item": "onion and bell pepper",
+          "note": "chopped"
+        },
+        {
+          "section": "Golden rice",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 6,
+          "item": "turmeric, cumin, paprika and table salt",
+          "note": "as listed in the source (\"1 tsp turmeric, cumin, paprika, salt\")"
+        },
+        {
+          "section": "Golden rice",
           "qty": 1.75,
           "unit": "cup",
           "grams": 416,
-          "item": "Water",
-          "note": "416 ml in source"
+          "item": "water",
+          "note": "416 ml"
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Cook",
-          "text": "Grab 4 (900 g) chicken breast cut into medium cubes (10 cubes per chicken breast, 4-5 cubes per skewer, total 8 skewers). Grab 4 (16 g) garlic cloves minced. Grab 1 tbsp (8 g) Paprika. Grab 1 tbsp (1 g) dried Parsley. Grab 1 tsp (2.5 g) Turmeric. Grab 1 tsp (6 g) table salt & Pepper. Grab 1 tsp (6 g) Turmeric, Cumin, Paprika, table salt. Mix & marinate then place into skewers",
+          "section": "Chicken kebabs",
+          "text": "Grab 4 (900 g) chicken breast. Grab 4 (16 g) garlic cloves. Grab 1 tbsp (7.5 g) paprika. Grab 1 tbsp (1 g) dried parsley. Grab 1 tsp (2.5 g) turmeric. Grab 1 tsp (6 g) table salt and black pepper. Grab 1 lemon. Grab ¼ cup (65 g) fat free or low fat yogurt. Mix the chicken with the marinade and marinate 30 minutes, or overnight for the best flavour. Thread onto skewers (4-5 cubes per skewer, 8 skewers). Skewers are optional; you can cook directly in the pan.",
           "uses": [
             0,
             1,
@@ -44641,7 +44723,8 @@
             3,
             4,
             5,
-            11
+            6,
+            7
           ],
           "grab": [
             0,
@@ -44650,84 +44733,69 @@
             3,
             4,
             5,
-            11
+            6,
+            7
           ]
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Grab 1 Lemon Juiced. Grab ¼ cup (65 g) fat free or low fat Yogurt (Brand: Milbona). Blend till smooth",
+          "section": "Chicken kebabs",
+          "text": "Grab olive oil, for cooking; amount not given in the source. Cook the chicken in a pan with olive oil, or oven or air fry for 20-25 minutes at 210°C (410°F).",
           "uses": [
-            6,
-            7
+            8
           ],
           "grab": [
-            6,
-            7
+            8
           ]
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "Grab Olive Oil for cooking, amount not given in the source. Bring to a light bubble then lower the heat and cover for 8 mins till fully cooked",
+          "section": "Mint sauce",
+          "text": "Grab 0.85 cup (200 g) fat free yogurt. Grab fresh mint or dried mint, a good handful; amount not given in the source. Grab 4 (16 g) garlic cloves. Grab ½ tsp (3 g) table salt and black pepper. Grab ¼ lemon. Blend until smooth.",
           "uses": [
-            8
+            9,
+            10,
+            11,
+            12,
+            13
           ],
           "grab": [
-            8
-          ],
-          "timer_minutes": 8
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
         },
         {
           "n": 4,
-          "section": "Cook",
-          "text": "Distribute into 4 equal portions then Serve & Enjoy!",
-          "uses": [],
-          "grab": []
+          "section": "Golden rice",
+          "text": "Grab 7.3 oz (208 g) uncooked basmati rice. Grab ½ (75 g) onion and bell pepper. Grab 1 tsp (6 g) turmeric, cumin, paprika and table salt. Grab 1¾ cups (416 g) water. Combine the rice, onion and bell pepper, spices and water. Bring to a light bubble, then lower the heat and cover for 8 minutes until fully cooked.",
+          "uses": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "grab": [
+            14,
+            15,
+            16,
+            17
+          ]
         },
         {
           "n": 5,
-          "section": "Cook",
-          "text": "You can marinate the chicken for 30mins or overnight for best flavour",
-          "uses": [],
-          "grab": [],
-          "timer_minutes": 30
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "You don’t have to use skewers for this, you can cook directly on the pan",
+          "section": "Serve",
+          "text": "Divide into 4 equal portions, then serve and enjoy.",
           "uses": [],
           "grab": []
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "You can oven or air fry these for 20-25 mins at 210C",
-          "uses": [],
-          "grab": [],
-          "timer_minutes": 22
-        },
-        {
-          "n": 8,
-          "section": "Cook",
-          "text": "Grab 7.3 oz (208 g) Uncooked Basmati Rice. Grab ½ (75 g) chopped Onion and Bell Pepper. Grab 1¾ cups (416 g) Water. You can make the rice in a normal pot if preferred",
-          "uses": [
-            9,
-            10,
-            12
-          ],
-          "grab": [
-            9,
-            10,
-            12
-          ]
         }
       ],
       "calories_per_serving": 478,
       "protein_g_per_serving": 53.0,
       "macros_estimated": false,
-      "notes": "Creator's macros: about 478 kcal and 53 g protein per serving. Salt: table salt & Pepper 6 g; Turmeric, Cumin, Paprika, table salt 6 g.",
+      "notes": "Rebuilt on 2026-12-05 from the original caption. The earlier entry left out the Mint Sauce (200 g fat free yogurt, mint, 4 garlic cloves, salt and pepper, ¼ lemon) and mixed the lemon and yogurt of the marinade into the wrong step. Serves 4; the creator's macros (478 calories, 53 g protein per portion) are kept. Salt type was not named; table salt assumed. The spice line for the rice reads 'turmeric, cumin, paprika, salt' with a single 1 tsp, kept as written.",
       "source": "Instagram reel by @jalalsamfit",
       "image": "images/lemon-garlic-chicken-kebab-meal-prep.jpg",
       "url": "https://www.instagram.com/reel/Co7q8dwIOFg/"
@@ -45618,39 +45686,39 @@
       "ingredients": [
         {
           "section": "Kebabs",
-          "qty": 1.0,
-          "unit": "each",
-          "grams": null,
-          "item": "heaping cup lean ground beef (the leaner it is, the lower the calories)",
-          "note": ""
+          "qty": 1,
+          "unit": "cup",
+          "grams": 225,
+          "item": "lean ground beef",
+          "note": "heaping cup; the leaner it is, the lower the calories. Any ground meat works"
         },
         {
           "section": "Kebabs",
-          "qty": 1.0,
+          "qty": 1,
           "unit": "each",
           "grams": 70,
-          "item": "small onion, finely chopped",
-          "note": ""
+          "item": "small onion",
+          "note": "finely chopped"
         },
         {
           "section": "Kebabs",
-          "qty": 1.0,
+          "qty": 1,
           "unit": "each",
           "grams": 150,
-          "item": "red bell pepper, finely chopped",
-          "note": ""
+          "item": "red bell pepper",
+          "note": "finely chopped"
         },
         {
           "section": "Kebabs",
           "qty": 0.333,
           "unit": "cup",
           "grams": 5.3,
-          "item": "cilantro, chopped",
-          "note": ""
+          "item": "cilantro",
+          "note": "chopped"
         },
         {
           "section": "Kebabs",
-          "qty": 1.0,
+          "qty": 1,
           "unit": "tbsp",
           "grams": 8.5,
           "item": "minced garlic",
@@ -45658,81 +45726,137 @@
         },
         {
           "section": "Kebabs",
-          "qty": 1.0,
+          "qty": 1,
           "unit": "tsp",
           "grams": 3.1,
           "item": "minced ginger",
           "note": ""
         },
         {
-          "section": "Salt",
+          "section": "Kebabs",
           "qty": null,
           "unit": "",
           "grams": null,
-          "item": "salt",
-          "note": "none listed in the source; season to taste with table salt if needed"
+          "item": "table salt",
+          "note": "to taste; amount not given in the source"
+        },
+        {
+          "section": "Kebabs",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "black pepper",
+          "note": "to taste; amount not given in the source"
+        },
+        {
+          "section": "Kebabs",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "paprika",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Kebabs",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "ground cumin",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Kebabs",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "chili flakes",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Kebabs",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "olive oil or cooking spray",
+          "note": "for the pan; amount not given in the source"
+        },
+        {
+          "section": "Rice",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 95,
+          "item": "uncooked rice",
+          "note": "makes about 1½-2 cups cooked"
+        },
+        {
+          "section": "Rice",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "turmeric powder",
+          "note": "gives the rice its yellow colour; amount not given in the source"
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense: Grab 1 (70 g) small onion, finely chopped; Grab 1 tbsp (8 g) minced garlic; Grab 1 tsp (3 g) minced ginger.",
+          "section": "Kebabs",
+          "text": "Grab 1 cup (225 g) lean ground beef. Grab 1 (70 g) small onion. Grab 1 (150 g) red bell pepper. Grab ⅓ cup (5.3 g) cilantro. Grab 1 tbsp (8.5 g) minced garlic. Grab 1 tsp (3.1 g) minced ginger. Grab table salt, to taste; amount not given in the source. Grab black pepper, to taste; amount not given in the source. Grab paprika, amount not given in the source. Grab ground cumin, amount not given in the source. Grab chili flakes, amount not given in the source. Mix everything together and shape into kebabs. You can blend all the kebab ingredients in a food processor to speed up the chopping.",
           "uses": [
+            0,
             1,
+            2,
+            3,
             4,
-            5
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
           ],
           "grab": [
+            0,
             1,
+            2,
+            3,
             4,
-            5
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
           ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Grab salt, to taste. Season with salt, pepper, paprika, cumin, and chili flakes",
+          "text": "Grab olive oil or cooking spray, for the pan; amount not given in the source. Cook the kebabs in a pan. No grill needed.",
           "uses": [
-            6
+            11
           ],
           "grab": [
-            6
+            11
           ]
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "Grab 1 heaping cup lean ground beef (the leaner it is, the lower the calories). Grab 1 (150 g) red bell pepper, finely chopped. Grab ⅓ cup (5 g) cilantro, chopped. Rice: I use 1/2 cup uncooked Brown or White Rice, which yields approx. 1 and a half to 2 cups of cooked rice. The yellow colour comes from added turmeric powder when cooking rice.",
+          "section": "Rice",
+          "text": "Grab ½ cup (95 g) uncooked rice. Grab turmeric powder, gives the rice its yellow colour; amount not given in the source. Cook the rice with the turmeric powder. Serve the kebabs with 1½ to 2 cups of the cooked rice.",
           "uses": [
-            0,
-            2,
-            3
+            12,
+            13
           ],
           "grab": [
-            0,
-            2,
-            3
+            12,
+            13
           ]
         },
         {
           "n": 4,
-          "section": "Cook",
-          "text": "These kebobs can last in the fridge for the week, and even longer if frozen and reheated. Great to meal prep in large batches.",
-          "uses": [],
-          "grab": []
-        },
-        {
-          "n": 5,
-          "section": "Cook",
-          "text": "You may throw all kebob ingredients in a food processor and blend to speed up the process, especially with chopping vegetables.",
-          "uses": [],
-          "grab": []
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "You may use any type of ground meat (chicken, lamb, etc) of choice.",
+          "section": "Store",
+          "text": "The kebabs last in the fridge for the week, and longer if frozen and reheated. Good to meal prep in large batches.",
           "uses": [],
           "grab": []
         }
@@ -45740,7 +45864,7 @@
       "calories_per_serving": 442,
       "protein_g_per_serving": 37.0,
       "macros_estimated": false,
-      "notes": "Creator's macros: about 442 kcal and 37 g protein per serving. Salt: none listed in the source. Servings: 2 (the caption says \"Serving Size: 2\"). Macros are the creator's per-serving values.",
+      "notes": "Rebuilt on 2026-12-05 from the original caption. The caption lists the kebab ingredients, the rice (½ cup uncooked, with turmeric) and a macro line (442 calories, 37 g protein per serving, 2 servings), but gives no step-by-step method and no amounts for the spices, so those are listed without amounts. Salt type was not named; table salt assumed, to taste.",
       "source": "Instagram reel by @raziyyz",
       "image": "images/pan-kebabs-with-rice.jpg",
       "url": "https://www.instagram.com/reel/Co5D5WljqUW/"
@@ -60261,9 +60385,9 @@
         }
       ],
       "calories_per_serving": 390,
-      "protein_g_per_serving": 18,
+      "protein_g_per_serving": 24.0,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Charcoal to give Dhuan, Dahi. Salt: Black Salt & Salt (to taste); table salt (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; the 24 g protein claim matches one portion of 90 g paneer.",
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Charcoal to give Dhuan, Dahi. Salt: Black Salt & Salt (to taste); table salt (to taste). Amounts from the caption; method from the reel's voiceover (auto-transcribed), lightly cleaned. Servings not stated in the source; the 24 g protein claim matches one portion of 90 g paneer. Protein corrected on 2026-12-05 to the 24 g the source states.",
       "source": "Instagram reel by @nehadeepakshah (Instagram DM share, 2025-08-22)",
       "image": "images/tandoori-paneer-tikka-bowl.jpg",
       "url": "https://www.instagram.com/reel/DNpT_DbSy3N"
@@ -65233,13 +65357,45 @@
           "grams": 28,
           "item": "greek yogurt (thick)",
           "note": ""
+        },
+        {
+          "section": "Butter glaze",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "butter",
+          "note": ""
+        },
+        {
+          "section": "Butter glaze",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "sumac",
+          "note": ""
+        },
+        {
+          "section": "Butter glaze",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "paprika",
+          "note": ""
+        },
+        {
+          "section": "Butter glaze",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 0.5,
+          "item": "dried parsley",
+          "note": ""
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Cook",
-          "text": "Grab 1.1 lb (500 g) chicken keema(mince). Grab ½ (75 g) chopped onion. Grab 4 (60 g) chopped green onions. Grab 1 (150 g) chopped pepper/capsicum. Grab ½ cup (8 g) chopped coriander/cilantro. Grab 1 tsp (2.5 g) paprika. Grab 1 tsp (2.5 g) coriander powder. Grab 1 tsp (2.5 g) cumin powder. Grab 1 tsp (2.5 g) black pepper. Grab 1 tsp (6 g) table salt. Grab 2 (34 g) egg yolks (you can skip these). Grab 2 tbsp (33 g) tomato paste. Grab 1 tbsp (16 g) ginger garlic paste. Grab 2 tbsp (28 g) greek yogurt (thick). Mix everything Make kebabs. Place them on your air fryer tray or your air fryer basket.Line the basket or tray with baking paper Air fry at 200ºC or 205ºC for 15 minutes. Flip after 15 minutes. Air fry for another 5 minutes.",
+          "section": "Kebab mix",
+          "text": "Grab 1.1 lb (500 g) chicken keema(mince). Grab ½ (75 g) chopped onion. Grab 4 (60 g) chopped green onions. Grab 1 (150 g) chopped pepper/capsicum. Grab ½ cup (8 g) chopped coriander/cilantro. Grab 1 tsp (2.5 g) paprika. Grab 1 tsp (2.5 g) coriander powder. Grab 1 tsp (2.5 g) cumin powder. Grab 1 tsp sumac. Grab 1 tsp (2.5 g) black pepper. Grab 1 tsp (6 g) table salt. Grab 2 (34 g) egg yolks (you can skip these). Grab 2 tbsp (33 g) tomato paste. Grab 1 tbsp (16 g) ginger garlic paste. Grab 2 tbsp (28 g) greek yogurt (thick). Mix everything and shape into kebabs. Place them on the air fryer tray or basket lined with baking paper. Air fry at 200-205°C (390-400°F) for 15 minutes, flip, then air fry another 5 minutes.",
           "uses": [
             0,
             1,
@@ -65249,6 +65405,7 @@
             5,
             6,
             7,
+            8,
             9,
             10,
             11,
@@ -65265,52 +65422,53 @@
             5,
             6,
             7,
+            8,
             9,
             10,
             11,
             12,
             13,
             14
-          ],
-          "timer_minutes": 15
+          ]
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Melt 1 tbsp butter",
-          "uses": [],
-          "grab": []
+          "section": "Butter glaze",
+          "text": "Grab 1 tbsp (14 g) butter. Melt the butter.",
+          "uses": [
+            15
+          ],
+          "grab": [
+            15
+          ]
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "Grab 1 tsp sumac. Add 1 tsp sumac",
+          "section": "Butter glaze",
+          "text": "Grab 1 tsp (2.5 g) sumac. Grab 1 tsp (2.5 g) paprika. Grab 1 tsp (0.5 g) dried parsley. Add the sumac, paprika and dried parsley and let it sizzle for a few seconds.",
           "uses": [
-            8
+            16,
+            17,
+            18
           ],
           "grab": [
-            8
+            16,
+            17,
+            18
           ]
         },
         {
           "n": 4,
-          "section": "Cook",
-          "text": "Let it size for a few seconds",
-          "uses": [],
-          "grab": []
-        },
-        {
-          "n": 5,
-          "section": "Cook",
-          "text": "Drizzle this on the cooked kebabs.",
+          "section": "Serve",
+          "text": "Drizzle the butter glaze over the cooked kebabs. Enjoy!",
           "uses": [],
           "grab": []
         }
       ],
-      "calories_per_serving": 230,
-      "protein_g_per_serving": 30,
+      "calories_per_serving": 240,
+      "protein_g_per_serving": 27.7,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values. Salt: table salt 6 g. Servings not stated in the source; estimated for this book.",
+      "notes": "Corrected on 2026-12-05 from the original caption: the Butter Glaze (1 tbsp butter, 1 tsp sumac, 1 tsp paprika, 1 tsp dried parsley) was missing most of its ingredients. Salt type was not named; table salt assumed. Macros were not listed in the source; calories and protein are an estimate for 4 servings.",
       "source": "Instagram reel by @chefwithpalette (Instagram DM share, 2023-10-02)",
       "image": "images/yogurt-butter-chicken-kebabs-air-fryer.jpg",
       "url": "https://www.instagram.com/reel/Cw9p0F_oK-K"
@@ -69072,10 +69230,10 @@
           "timer_minutes": 10
         }
       ],
-      "calories_per_serving": 220,
-      "protein_g_per_serving": 23,
-      "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: stalks celery. Salt: table salt and pepper (to taste). Recipe from the creator's blog, linked in the post.",
+      "calories_per_serving": 278,
+      "protein_g_per_serving": 31.0,
+      "macros_estimated": false,
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: stalks celery. Salt: table salt and pepper (to taste). Recipe from the creator's blog, linked in the post. Macros corrected on 2026-12-05 to the source's own figures (278 calories, 31 g protein per serving).",
       "source": "Instagram reel by @mybizzykitchen (Instagram DM share, 2024-01-16); recipe from the creator's blog, https://mybizzykitchen.com/2010/02/06/best-buffalo-chicken-chili/",
       "image": "images/buffalo-chicken-chili.jpg",
       "url": "https://www.instagram.com/reel/C15ieIkrYYm"
@@ -128615,6 +128773,14 @@
       "cook_minutes": 20,
       "ingredients": [
         {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cookie dough flavored casein powder",
+          "note": "amount not given in the source; the book counts 15 g protein"
+        },
+        {
           "section": "cookie dough flavored casein",
           "qty": 1.0,
           "unit": "tsp",
@@ -128675,16 +128841,18 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Grab 1 tsp (2.6 g) almond flour. Grab 1 tsp (1.8 g) coconut flour. Grab 3 tbsp (48 g) powdered peanut butter. Mix together casein, flours and powdered peanut butter.",
+          "text": "Grab cookie dough flavored casein powder, amount not given in the source (the book counts 15 g protein). Grab 1 tsp (2.6 g) almond flour. Grab 1 tsp (1.8 g) coconut flour. Grab 3 tbsp (48 g) powdered peanut butter. Mix together casein, flours and powdered peanut butter.",
           "uses": [
             0,
             1,
-            2
+            2,
+            3
           ],
           "grab": [
             0,
             1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -128692,12 +128860,12 @@
           "section": "Cook",
           "text": "Grab 3 tbsp (46 g) unsweetened almond milk. Grab ½ tsp (2.7 g) peanut butter SF syrup. Add 1 Tbsp of almond milk and the SF syrup and stir well, pressing with the back of a spoon.",
           "uses": [
-            3,
-            4
+            4,
+            5
           ],
           "grab": [
-            3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -128719,19 +128887,19 @@
           "section": "Cook",
           "text": "Grab ¾ tbsp cacao nibs. Grab coarse sea salt (optional), to taste. Stir in cacao nibs and sprinkle with sea salt, if using.",
           "uses": [
-            5,
-            6
+            6,
+            7
           ],
           "grab": [
-            5,
-            6
+            6,
+            7
           ]
         }
       ],
-      "calories_per_serving": 390,
-      "protein_g_per_serving": 1,
+      "calories_per_serving": 120,
+      "protein_g_per_serving": 15.0,
       "macros_estimated": true,
-      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: cacao nibs. Servings are not stated in the book; 1 is this book's estimate. Salt: coarse sea salt (optional) (to taste). From Renaissance Periodization's cookbook Something Sweet, p. 60.",
+      "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: cacao nibs. Servings are not stated in the book; 1 is this book's estimate. Salt: coarse sea salt (optional) (to taste). From Renaissance Periodization's cookbook Something Sweet, p. 60. Corrected on 2026-12-05: the main ingredient, cookie dough flavored casein (15 g protein), was missing, so the macros were far too low in protein (390 calories, 1 g). The book's totals are 15 g protein, 1 g net carbs, 6 g fat, about 120 calories.",
       "source": "Google Drive:",
       "image": "images/casein-chocolate-chip-cookie-dough.jpg",
       "url": null
