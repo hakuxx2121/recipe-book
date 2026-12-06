@@ -494,8 +494,21 @@ body.filters-open .tabbar { z-index: 1; }
   }
   .filter-applied { flex-wrap: wrap; overflow: visible; }
   .filter-quick { margin: 0; padding: 0; }
-  .screen { max-width: 1200px; width: 100%; margin-left: auto; margin-right: auto; padding-bottom: calc(var(--safe-b) + 36px); }
-  .screen.detail { max-width: 1100px; }
+  /* Full-width scroller so the wheel works over the side gutters; content stays centered. */
+  .screen {
+    max-width: none;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: max(28px, calc((100% - 1200px) / 2));
+    padding-right: max(28px, calc((100% - 1200px) / 2));
+    padding-bottom: calc(var(--safe-b) + 36px);
+  }
+  .screen.detail {
+    max-width: none;
+    padding-left: max(0px, calc((100% - 1100px) / 2));
+    padding-right: max(0px, calc((100% - 1100px) / 2));
+  }
   .grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
   .card-media, .card-img { height: 150px; }
   .detail-hero { height: 320px; border-radius: 0 0 var(--radius) var(--radius); overflow: hidden; }
@@ -519,6 +532,10 @@ body.filters-open .tabbar { z-index: 1; }
 }
 
 @media (min-width: 1400px) {
-  .screen.is-cards, .screen.is-list { max-width: 1320px; }
+  .screen.is-cards, .screen.is-list {
+    max-width: none;
+    padding-left: max(28px, calc((100% - 1320px) / 2));
+    padding-right: max(28px, calc((100% - 1320px) / 2));
+  }
   .grid { grid-template-columns: repeat(5, 1fr); }
 }

@@ -13,6 +13,7 @@ const SORT_OPTIONS = [
   { id: "quick", label: "Quickest", short: "Quickest" },
   { id: "newest", label: "Newest added", short: "Newest" },
 ];
+const SORT_DEFAULT = "newest";
 
 // Curated from recipe tags. Within a group, picks are OR; across groups, AND.
 const FILTER_GROUPS = [
@@ -86,8 +87,8 @@ let sheetOpen = false;
 let draftFilters = new Set();
 let openDrop = null;
 let sortOpen = false;
-let currentSort = loadJson(SORT_KEY, "az");
-if (!SORT_OPTIONS.some((o) => o.id === currentSort)) currentSort = "az";
+let currentSort = loadJson(SORT_KEY, SORT_DEFAULT);
+if (!SORT_OPTIONS.some((o) => o.id === currentSort)) currentSort = SORT_DEFAULT;
 let route = { name: "browse" };
 try {
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
@@ -297,7 +298,7 @@ function toggleInSet(set, id) {
 function sortId() {
   const id = currentSort;
   if (SORT_OPTIONS.some((o) => o.id === id)) return id;
-  return "az";
+  return SORT_DEFAULT;
 }
 function sortValue(r, id) {
   if (id === "az") {
@@ -333,7 +334,7 @@ function compareRecipes(a, b) {
   return (a.addedIndex || 0) - (b.addedIndex || 0);
 }
 function currentSortOption() {
-  return SORT_OPTIONS.find((o) => o.id === sortId()) || SORT_OPTIONS[0];
+  return SORT_OPTIONS.find((o) => o.id === sortId()) || SORT_OPTIONS.find((o) => o.id === SORT_DEFAULT);
 }
 function sortControl() {
   const cur = currentSortOption();
@@ -342,7 +343,7 @@ function sortControl() {
     return `<button type="button" class="sort-option${on ? " on" : ""}" role="option" data-set-sort="${escapeAttr(o.id)}" aria-selected="${on}">${escapeHtml(o.label)}</button>`;
   }).join("");
   return `<div class="sort-wrap">
-    <button type="button" class="sort-btn${cur.id !== "az" ? " on" : ""}" data-open-sort aria-haspopup="listbox" aria-expanded="${sortOpen}" aria-label="Sort: ${escapeAttr(cur.label)}">
+    <button type="button" class="sort-btn${cur.id !== SORT_DEFAULT ? " on" : ""}" data-open-sort aria-haspopup="listbox" aria-expanded="${sortOpen}" aria-label="Sort: ${escapeAttr(cur.label)}">
       <span class="sort-btn-kicker">Sort</span>
       <span class="sort-btn-value">${escapeHtml(cur.short)}</span>
       <span class="filter-caret" aria-hidden="true"></span>
@@ -965,7 +966,7 @@ function onClick(e) {
   if (setSort) {
     e.stopPropagation();
     currentSort = setSort.dataset.setSort;
-    if (!SORT_OPTIONS.some((o) => o.id === currentSort)) currentSort = "az";
+    if (!SORT_OPTIONS.some((o) => o.id === currentSort)) currentSort = SORT_DEFAULT;
     saveJson(SORT_KEY, currentSort);
     sortOpen = false;
     render();
@@ -1140,6 +1141,20 @@ async function loadData() {
 function bootError(err) {
   document.getElementById("app").innerHTML = `${statusBar()}<main class="screen"><div class="empty"><p>Couldn’t load recipes.json.</p><p class="sub">${escapeHtml(String(err.message || err))}</p></div></main>`;
 }
+
+document.addEventListener("wheel", (e) => {
+  const panel = e.target && e.target.closest && e.target.closest(".sort-menu, .filter-drop-panel, .filter-sheet-body, .filter-sheet-root");
+  if (!panel) return;
+  const dy = e.deltaY;
+  const can = panel.scrollHeight > panel.clientHeight + 1;
+  if (can) {
+    const atTop = panel.scrollTop <= 0 && dy < 0;
+    const atBot = panel.scrollTop + panel.clientHeight >= panel.scrollHeight - 1 && dy > 0;
+    if (atTop || atBot) e.preventDefault();
+  } else {
+    e.preventDefault();
+  }
+}, { passive: false, capture: true });
 
 document.getElementById("app").addEventListener("click", onClick);
 document.getElementById("app").addEventListener("change", onChange);
