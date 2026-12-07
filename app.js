@@ -198,6 +198,14 @@ function formatAmount(ing, factor) {
   return ((g ? g + " " : "") + ing.item).trim();
 }
 // Amount line for the "In this step" box: adds "to taste" / "as needed" when no amount is given
+function stepNote(ing) {
+  const n = String((ing && ing.note) || "").trim();
+  if (!n || /did not name|amount not given|midpoint/i.test(n)) return "";
+  return `<span class="ing-note">${escapeHtml(n)}</span>`;
+}
+function addedLabel(step) {
+  return step && step.added ? `<p class="step-added">Added by Recipe Bot, not in the original caption</p>` : "";
+}
 function stepAmount(ing, factor) {
   const base = formatAmount(ing, factor);
   const hasAmt = (ing.qty != null && Number(ing.qty) > 0) || (ing.grams != null && Number(ing.grams) > 0);
@@ -813,7 +821,7 @@ function stepsList(r) {
     const text = scaleStepText(step.text || "", r, factor);
     const used = stepIngredients(r, step);
     const amounts = used.length
-      ? `<ul class="step-amts">${used.map((ing) => `<li>${escapeHtml(stepAmount(ing, factor))}</li>`).join("")}</ul>`
+      ? `<ul class="step-amts">${used.map((ing) => `<li>${escapeHtml(stepAmount(ing, factor))}${stepNote(ing)}</li>`).join("")}</ul>`
       : "";
     const timer = step.timer_minutes
       ? `<div class="timer" aria-label="Suggested time">${escapeHtml(formatMins(step.timer_minutes))}</div>`
@@ -827,6 +835,7 @@ function stepsList(r) {
           <div class="step-num" aria-hidden="true">${n}</div>
           <div class="step-main">
             <p class="step-text">${escapeHtml(text)}</p>
+            ${addedLabel(step)}
             ${timer}
             ${amounts ? `<div class="amts-block"><p class="amts-label">In this step</p>${amounts}</div>` : ""}
           </div>
