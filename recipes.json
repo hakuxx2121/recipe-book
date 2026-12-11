@@ -70104,7 +70104,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Preheat the oven to 350°F. Line a 13x9x2 pan with parchment and spray with cooking spray.",
           "uses": [
             0,
@@ -70113,7 +70113,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Process the uncooked pasta in a food processor until very finely ground.",
           "uses": [
             2
@@ -70121,7 +70121,7 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add in the remaining dry ingredients and process together.",
           "uses": [
             1,
@@ -70134,7 +70134,7 @@
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "In a separate mixing bowl, combine the applesauce through brown rice syrup.",
           "uses": [
             8,
@@ -70146,7 +70146,7 @@
         },
         {
           "n": 5,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Combine the dry and wet mixes, then fold in the blueberries.",
           "uses": [
             13
@@ -70154,20 +70154,20 @@
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Spread in the prepared pan and bake for 25 minutes, until set.",
           "uses": [],
           "timer_minutes": 25
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cool in the pan, then cut into bars.",
           "uses": []
         },
         {
           "n": 8,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Store refrigerated or frozen. Allow frozen bars to thaw overnight in the fridge.",
           "uses": []
         }
@@ -74610,7 +74610,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Preheat the oven to 325°F. Spray a 9x13 pan well with coconut oil or other cooking spray.",
           "uses": [
             0
@@ -74618,13 +74618,13 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Let the bag of cherries sit out on your counter while you’re prepping everything.",
           "uses": []
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "In a small bowl, use a fork to dissolve the egg replacer with the 3/4 cup protein shake.",
           "uses": [
             2,
@@ -74633,14 +74633,14 @@
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Set aside for at least one minute to thicken.",
           "uses": [],
           "timer_minutes": 1
         },
         {
           "n": 5,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "In a large mixing bowl, whisk together the coconut milk, goat milk, vanilla, cinnamon, the 1 1/4 cup protein shake, coconut oil and the egg replacer mixture.",
           "uses": [
             4,
@@ -74653,7 +74653,7 @@
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add in the cherries and stir to combine.",
           "uses": [
             1
@@ -74661,7 +74661,7 @@
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Fold in the bread cubes until completely moistened.",
           "uses": [
             10
@@ -74669,27 +74669,27 @@
         },
         {
           "n": 8,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Pour the mixture into the prepared pan and cover with foil.",
           "uses": []
         },
         {
           "n": 9,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Bake 1 hour, remove the foil and bake another 10–15 minutes to brown the top.",
           "uses": [],
           "timer_minutes": 70
         },
         {
           "n": 10,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Let sit 10 minutes before cutting.",
           "uses": [],
           "timer_minutes": 10
         },
         {
           "n": 11,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Combine the Earth Balance through salt in a small saucepan. Simmer 3–4 minutes, until thickened.",
           "uses": [
             11,
@@ -74700,7 +74700,7 @@
         },
         {
           "n": 12,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cool slightly, then pour or spoon over the bread pudding at serving.",
           "uses": []
         }
@@ -78268,7 +78268,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Heat the EVOO in a large sauté pan over medium heat.",
           "uses": [
             0
@@ -78276,7 +78276,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the salmon with S&P and cook in the EVOO 2–3 minutes, starting skin side down.",
           "uses": [
             1,
@@ -78286,25 +78286,25 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Flip and separate the skin with a spatula and discard.",
           "uses": []
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "S&P on the newly skin-free side.",
           "uses": []
         },
         {
           "n": 5,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook another couple of minutes.",
           "uses": []
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add 1/2 the box of chopped tomatoes along with the herbs and spices (basil paste, garlic powder, onion powder, rosemary, parsley).",
           "uses": [
             3,
@@ -78317,38 +78317,38 @@
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Flip the fish again, stir and cook until the juices are reduced slightly.",
           "uses": []
         },
         {
           "n": 8,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add the remaining tomatoes.",
           "uses": []
         },
         {
           "n": 9,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Lower the heat to medium-low or low and cover.",
           "uses": []
         },
         {
           "n": 10,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook another 5–10 minutes until the salmon is completely cooked through.",
           "uses": [],
           "timer_minutes": 10
         },
         {
           "n": 11,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Remove the fish to a plate, leaving the veggies in the pan.",
           "uses": []
         },
         {
           "n": 12,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Stir in the lemon juice and Greek yogurt and heat through.",
           "uses": [
             9,
@@ -78357,7 +78357,7 @@
         },
         {
           "n": 13,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Serve the cream sauce with the fish.",
           "uses": []
         }
@@ -109887,13 +109887,13 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Preheat the oven to 350°F. Line a large rimmed baking sheet with parchment.",
           "uses": []
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Combine all the dough ingredients and stir until well mixed.",
           "uses": [
             0,
@@ -109908,20 +109908,20 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Spread to cover the bottom of the prepared pan.",
           "uses": []
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Bake at least 30 minutes, or until the center springs back when lightly pressed.",
           "uses": [],
           "timer_minutes": 30
         },
         {
           "n": 5,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "While still hot, turn the dough out onto a clean cloth kitchen towel sprinkled with just a bit of monkfruit sweetener (prevents sticking).",
           "uses": [
             3
@@ -109929,14 +109929,14 @@
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Rolling from the long side, roll up the towel and the dough together and allow to cool for 20–30 minutes.",
           "uses": [],
           "timer_minutes": 20
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Use a hand mixer to mix all the filling ingredients until smooth. Taste and adjust seasonings as desired.",
           "uses": [
             8,
@@ -109949,31 +109949,31 @@
         },
         {
           "n": 8,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Unroll the dough and spread the filling to cover all but about a 1\" border on all sides.",
           "uses": []
         },
         {
           "n": 9,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Don’t worry if there are tears in the dough. After filling and rolling up tightly overnight, it won’t be a problem when you slice the next day.",
           "uses": []
         },
         {
           "n": 10,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Carefully re-roll (without the towel) tightly and wrap in foil or wax paper, twisting the ends like a giant tootsie roll.",
           "uses": []
         },
         {
           "n": 11,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Refrigerate until the next day.",
           "uses": []
         },
         {
           "n": 12,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Slice with a long, sharp knife. Store refrigerated.",
           "uses": []
         }
@@ -110875,13 +110875,13 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Line each cup of a silicone 12-cup peanut butter cup pan with a small square of wax or parchment paper.",
           "uses": []
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Combine the sugar, cornstarch, flour and salt in a small saucepan.",
           "uses": [
             0,
@@ -110892,7 +110892,7 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Slowly add in the milk, whisking constantly until combined.",
           "uses": [
             4
@@ -110900,20 +110900,20 @@
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook over medium heat until it starts to bubble.",
           "uses": []
         },
         {
           "n": 5,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook and stir constantly for 2 minutes.",
           "uses": [],
           "timer_minutes": 2
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Remove from heat and add a tiny bit of the warm mixture to a small cup with the egg yolks.",
           "uses": [
             5
@@ -110921,26 +110921,26 @@
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Whisk to combine. Add a bit more of the warm mixture and repeat, to gradually bring the egg yolks up to temp.",
           "uses": []
         },
         {
           "n": 8,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Once there is no risk of scrambling, add the egg yolks into the saucepan and stir to completely incorporate.",
           "uses": []
         },
         {
           "n": 9,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook another 2 minutes over low to medium heat.",
           "uses": [],
           "timer_minutes": 2
         },
         {
           "n": 10,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Stir in the coconut oil.",
           "uses": [
             6
@@ -110948,13 +110948,13 @@
         },
         {
           "n": 11,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Press saran onto the top of the pudding and refrigerate to cool slightly.",
           "uses": []
         },
         {
           "n": 12,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Once cool, stir in the emulsions. Return to the refrigerator.",
           "uses": [
             7,
@@ -110963,7 +110963,7 @@
         },
         {
           "n": 13,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Mash the bananas in a large bowl, then mash in the cereal, salt and cinnamon.",
           "uses": [
             9,
@@ -110974,25 +110974,25 @@
         },
         {
           "n": 14,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Divide the banana mixture among the cups and press lightly with the back of a spoon.",
           "uses": []
         },
         {
           "n": 15,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Divide the pudding among the banana/cereal \"crusts\".",
           "uses": []
         },
         {
           "n": 16,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Refrigerate until thoroughly chilled.",
           "uses": []
         },
         {
           "n": 17,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Top with cashews, if fat is not an issue, and reduced calorie whipped topping, if desired.",
           "uses": [
             13
@@ -111430,13 +111430,13 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Preheat the oven to 400°F. Spray a rectangular (14\" x 4.5\") tart pan with removable sides well (especially the sides) with coconut oil spray.",
           "uses": []
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the quinoa per the directions on the box. Set aside to cool slightly.",
           "uses": [
             0,
@@ -111445,13 +111445,13 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Once the quinoa is cool enough that you’ll be able to work with it with your hands, transfer it to a mixing bowl.",
           "uses": []
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "In a small bowl, beat the egg. Stir in a scoop of cooked quinoa.",
           "uses": [
             2
@@ -111459,19 +111459,19 @@
         },
         {
           "n": 5,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "You want to slowly add a bit of the warm quinoa to gently raise the temp of the egg without actually cooking it.",
           "uses": []
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Once the egg has warmed without scrambling, add the egg and quinoa to the mixing bowl.",
           "uses": []
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add in the lemon flavoring, zest and salt. Stir to thoroughly combine and add water as needed to get the dough to stick together in clumps.",
           "uses": [
             3,
@@ -111481,20 +111481,20 @@
         },
         {
           "n": 8,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Use your hands, or the back of a large spoon, to press the dough into the bottom and slightly up the sides of the pan.",
           "uses": []
         },
         {
           "n": 9,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Bake 20–25 minutes. Allow to cool while you make the filling. Reduce the oven temp to 350.",
           "uses": [],
           "timer_minutes": 25
         },
         {
           "n": 10,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "For the filling: in a small bowl, whisk to combine the monkfruit sweetener, flour and baking powder.",
           "uses": [
             6,
@@ -111504,7 +111504,7 @@
         },
         {
           "n": 11,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Beat the 2 eggs in a mixer on high speed until the volume appears to be tripled.",
           "uses": [
             9
@@ -111512,13 +111512,13 @@
         },
         {
           "n": 12,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add the sugar mixture and mix on low just until mixed in.",
           "uses": []
         },
         {
           "n": 13,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add the lemon juice and beat just until incorporated.",
           "uses": [
             10
@@ -111526,14 +111526,14 @@
         },
         {
           "n": 14,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Pour the filling into the warm crust and bake at 350 for about 18 minutes, or until the center is set.",
           "uses": [],
           "timer_minutes": 18
         },
         {
           "n": 15,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Allow to cool in the pan on a wire rack. Store refrigerated.",
           "uses": []
         }
