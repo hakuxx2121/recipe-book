@@ -704,8 +704,6 @@
           "section": "Prep",
           "text": "Get a deep 12-inch stainless sauté pan with a lid (at least 4 quarts), tongs, a wooden spatula, and an instant-read thermometer. Dice 2.25 cups (360 g) yellow onion. Put 1.5 tbsp (14 g) turmeric, 1 tbsp (7 g) paprika, 1 tbsp (9 g) garlic powder, and 1 tbsp (7 g) black pepper in a ramekin. Rinse 2.25 cups (420 g) basmati in a fine-mesh strainer until the water runs clear. Whisk 1.5 tbsp (27 g) bouillon base into 4.5 cups (1065 g) hot water. Cut 4.5 tbsp (63 g) butter.",
           "uses": [
-            14,
-            15,
             16,
             17,
             18,
@@ -777,7 +775,10 @@
           "n": 9,
           "section": "Rice",
           "text": "Turn the heat to medium-low. Add the 4.5 tbsp (63 g) butter and 2.25 cups (360 g) diced onion and cook for 5 minutes, scraping up the browned bits as the onion softens. That's your deglaze. Check the bottom first: brown is good flavor, but black tastes bitter — if it's acrid, wash the pan or move to a clean pot for the rice.",
-          "uses": [],
+          "uses": [
+            14,
+            15
+          ],
           "timer_minutes": 5
         },
         {
@@ -6179,33 +6180,20 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0,
-            13,
-            15,
-            16,
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "n": 2,
           "section": "Marinate Chicken",
           "text": "Cut the chicken into 1/2-inch (1.25 cm) cubes. Transfer to a mixing bowl. Add the soy sauce, Shaoxing wine, white pepper, cooking oil, and cornstarch. Give it a good massage. Cover and marinate in the fridge for at least 20 minutes.",
           "uses": [
+            0,
             10,
             11,
             12,
-            14,
-            20
+            13,
+            14
           ],
           "timer_minutes": 20
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Prep Vegetables",
           "text": "Cut off the ends of the dried chilies, remove the seeds (if desired), and cut into bite-sized pieces.",
           "uses": [
@@ -6213,43 +6201,49 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Prep Vegetables",
           "text": "Finely chop the garlic cloves. Grate a small knob of ginger, about 2 teaspoons. Cut the green onions into 1/2-inch (1.25 cm) pieces. Cut the bell peppers into pieces about the same size as the chicken.",
           "uses": [
             2,
             3,
             4,
-            5
+            5,
+            6
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Make Sauce",
           "text": "In a small container, combine all the sauce ingredients and mix well. Set aside.",
           "uses": [
-            6,
-            7,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
             21,
             22
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Make Kung Pao Chicken",
           "text": "Roast the peanuts: In a large wok (or pan), heat 2 tablespoons of oil over medium heat. Once it gets nice and hot, add the peanuts and roast for 2 to 3 minutes or until dark golden brown. Remove from the wok, leaving the oil in the wok.",
           "uses": [
+            7,
             8
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Make Kung Pao Chicken",
           "text": "Cook the chicken: Increase the heat to high. Add the marinated chicken to the wok, spreading it out in a single layer. Let it sear for 1 minute or until golden brown on the bottom. Flip and cook for 2 to 3 minutes or until nicely browned and cooked through. Remove from the wok and set aside.",
           "uses": []
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Make Kung Pao Chicken",
           "text": "In the same wok, over medium heat, add 1 tablespoon of oil. Once it gets nice and hot, add the dried chilies and stir for 30 seconds. Add the garlic and ginger, sauteing for another 30 seconds or until fragrant.",
           "uses": [
@@ -6259,16 +6253,17 @@
           ]
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Make Kung Pao Chicken",
           "text": "Increase the heat to high. Add the chicken back in. Give the sauce a quick stir and add it to the wok. Stir-fry for 30 seconds or until the sauce has thickened. Add the bell peppers, green onions, and roasted peanuts. Toss everything together for 1 minute. Turn the heat off.",
           "uses": [
             4,
-            5
+            5,
+            6
           ]
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Make Kung Pao Chicken",
           "text": "Add Sichuan peppercorn oil (if using) and give everything a final mix. Transfer to a serving plate and serve with hot rice. Enjoy!",
           "uses": [
@@ -6983,9 +6978,7 @@
           "n": 5,
           "section": "Cook",
           "text": "Grill the chicken and/or portobellos, searing both sides well (using a metal spatula to flip) then turn the heat down or move to a cooler side of the grill to allow the chicken to cook through. Portobellos will cook faster, so plate and cover with foil to keep warm.",
-          "uses": [
-            21
-          ]
+          "uses": []
         },
         {
           "n": 6,
@@ -7007,6 +7000,7 @@
             18,
             19,
             20,
+            21,
             22
           ]
         },
@@ -7268,10 +7262,11 @@
           "section": "Cook",
           "text": "Make sure your noodles are soaking to rehydrate in advance. Use the package directions. Why soak the noodles? Boiling noodles will cause them to gelatinize and stick together during the stir-fry process. Soaking the noodles allows them to soften but not stick together when drained. Mix together all sauce ingredients in a container until well combined. This can be made ahead of time and stored in the fridge.",
           "uses": [
+            0,
+            1,
             2,
             3,
-            4,
-            5
+            4
           ]
         },
         {
@@ -7282,7 +7277,8 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ]
         },
         {
@@ -7290,10 +7286,7 @@
           "section": "Cook",
           "text": "Add another drizzle of oil to the wok and toss in the chicken slices. Let it brown on one side for about 2 minutes before flipping it over. There should be some nice browning color on the exterior. Just like the broccolini, add a small squirt of the sauce to the chicken to season it and give it that beautiful dark color from the soy sauce.",
           "uses": [
-            0,
-            1,
-            6,
-            7
+            6
           ]
         },
         {
@@ -7301,10 +7294,7 @@
           "section": "Cook",
           "text": "Then add the broccolini and egg back to the wok, followed by the rice noodles that have been soaked and drained. Add just enough of the sauce to coat everything in the wok. Mix everything together by continually stir frying for about 5 to 7 minutes. Continue cooking the noodles until they are softened yet chewy, and have absorbed most of the sauce. During this time you can add a little more sauce or a touch of water if the noodles need more moisture to get to the perfect texture. Lastly, taste it. Adjust if needed. Serve with a few extra cranks of white pepper.",
           "uses": [
-            7,
-            8,
-            10,
-            11
+            5
           ]
         }
       ],
@@ -9668,9 +9658,9 @@
           "section": "Chimichurri",
           "text": "Wash 0.3 bunch parsley and 0.3 bunch cilantro, dry, and cut off the stems under the leaves. Roughly chop the leaves, and chop the 1.2 tbsp minced onion and 3.6 garlic cloves.",
           "uses": [
-            8,
             13,
             14,
+            15,
             18
           ]
         },
@@ -9679,8 +9669,8 @@
           "section": "Chimichurri",
           "text": "Blend the parsley, cilantro, onion, garlic, 1.2 tsp dried oregano (1.2 g), and 0.3 cup red wine vinegar (72 g). Stream in 3.6 tbsp oil (50 g) to emulsify. Season with table salt to taste.",
           "uses": [
-            8,
             12,
+            15,
             16,
             17,
             20
@@ -9716,8 +9706,7 @@
           "text": "Add the 6 cups day-old cooked rice (900 g) and break it apart. Chop the cooked chicken into bite-size pieces, then add the chicken and all of the chimichurri. Mix and season with table salt and pepper to taste.",
           "uses": [
             0,
-            6,
-            15
+            6
           ]
         },
         {
@@ -12356,7 +12345,6 @@
           "section": "Gravy",
           "text": "Heat 1 tbsp ghee (13 g) in the same pan, add 1 bay leaf, 2 cardamom pods, 2 cloves, and a small piece of cinnamon, then 1 tsp ginger garlic paste (5 g). Once golden, add 2 pureed tomatoes (150 g) and cook them out.",
           "uses": [
-            11,
             13,
             14,
             15,
@@ -19758,7 +19746,7 @@
           "section": "Sauce",
           "text": "Lightly toast the 1/2 onion, 3 smashed garlic cloves, guajillo and 2 anchos. Add the 1/4 cup water, cover and let the chiles soften a few minutes.",
           "uses": [
-            2,
+            9,
             10,
             11,
             12,
@@ -19797,7 +19785,6 @@
           "text": "Dice small and toss with as much sauce as you like (about 1 tbsp per serving). Top with cilantro and lime.",
           "uses": [
             5,
-            9,
             24
           ]
         }
@@ -20689,8 +20676,7 @@
             4,
             5,
             6,
-            7,
-            18
+            7
           ]
         },
         {
@@ -20714,7 +20700,8 @@
           "uses": [
             15,
             16,
-            17
+            17,
+            18
           ]
         },
         {
@@ -26279,6 +26266,7 @@
             4,
             5,
             6,
+            7,
             8,
             9,
             10,
@@ -26289,19 +26277,18 @@
           "n": 4,
           "section": "Cook",
           "text": "Fold in dry → add white choc + 60g toast flakes",
-          "uses": []
-        },
-        {
-          "n": 5,
-          "section": "Cook",
-          "text": "Spoon jam over dough to marble (DON’T MIX ❗️)",
           "uses": [
-            7,
             11,
             12,
             13,
             15
           ]
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Spoon jam over dough to marble (DON’T MIX ❗️)",
+          "uses": []
         },
         {
           "n": 6,
@@ -29653,9 +29640,7 @@
           "n": 5,
           "section": "Cook",
           "text": "Oven: Bake at 200°C (392°F) for 12 minutes on one side. Flip and bake for another 10 minutes.",
-          "uses": [
-            20
-          ],
+          "uses": [],
           "timer_minutes": 12
         },
         {
@@ -29686,6 +29671,7 @@
             3,
             13,
             19,
+            20,
             21,
             22
           ]
@@ -30666,7 +30652,8 @@
           "section": "Cook",
           "text": "Add in the curd & start kneading the dough",
           "uses": [
-            8
+            8,
+            12
           ]
         },
         {
@@ -30699,8 +30686,7 @@
             2,
             3,
             4,
-            6,
-            7
+            6
           ]
         },
         {
@@ -30711,7 +30697,6 @@
             5,
             10,
             11,
-            12,
             13,
             14,
             15,
@@ -30736,7 +30721,9 @@
           "n": 8,
           "section": "Cook",
           "text": "Drizzle some oil & flip the roti carefully (filling side down) - pan fry until golden brown & crisp",
-          "uses": []
+          "uses": [
+            7
+          ]
         },
         {
           "n": 9,
@@ -33342,7 +33329,8 @@
             2,
             4,
             5,
-            6
+            6,
+            11
           ]
         },
         {
@@ -33369,7 +33357,6 @@
             7,
             8,
             10,
-            11,
             12
           ]
         },
@@ -34957,6 +34944,7 @@
           "section": "Cook",
           "text": "Meanwhile, grind the saffron with 1 teaspoon of sugar, then add a few ice cubes. Allow the ice to melt naturally at room temperature.",
           "uses": [
+            7,
             10,
             11,
             12
@@ -35583,28 +35571,21 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            1
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat an air fryer to 400ºF.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Flatten and divide the ground beef into 16 equal portions. Place a cheese cube in the middle of each portion.",
           "uses": [
-            0
+            0,
+            1
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Rub the avocado oil on the palm of your hands to make it easier to roll and form each portion into a meatball stuffed with the cheese. Make sure to seal very well.",
           "uses": [
@@ -35612,7 +35593,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "In a shallow bowl, mix together the breadcrumbs, salt, pepper, garlic powder, paprika, and thyme. Roll each meatball in the breadcrumb mixture and set aside.",
           "uses": [
@@ -35626,7 +35607,7 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Transfer the meatballs to the air fryer and arrange in a single layer. You may need to cook in two batches. Spray the meatballs with the avocado oil cooking spray. Cook until the meatballs are browned and the internal temperature of the beef reaches 160°F, 5-7 minutes total.",
           "uses": [
@@ -35635,7 +35616,7 @@
           "timer_minutes": 6
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Serve the meatballs with cranberry sauce for dipping, if desired.",
           "uses": [
@@ -39346,8 +39327,6 @@
           "text": "Add cream cheese, vanilla, sweetener and protein powder to a bowl & Whisk until well combined",
           "uses": [
             3,
-            4,
-            5,
             7,
             8,
             9
@@ -39358,6 +39337,8 @@
           "section": "Cook",
           "text": "Add yogurt, 1 egg and 1 egg yolk and using an electric hand mixer (or a normal whisk), whisk until just combined & no clumps remain. Do not overmix",
           "uses": [
+            4,
+            5,
             6,
             11
           ]
@@ -46990,36 +46971,29 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0,
-            2
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat air fryer to 400F",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Mix dough ingredients, roll out dough into long strip and cut into pieces.",
           "uses": [
-            1
+            0,
+            1,
+            2
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Air fry for 8-12 min or until golden.",
           "uses": [],
           "timer_minutes": 10
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Toss cooked pretzels in melted butter and add sea salt.",
           "uses": [
@@ -47027,7 +47001,7 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Combine cheese and milk then microwave until melted.",
           "uses": [
@@ -47713,22 +47687,18 @@
           "section": "Cook",
           "text": "Blend till smooth",
           "uses": [
-            5,
-            6,
-            7,
-            8
+            0,
+            1,
+            2,
+            3,
+            4
           ]
         },
         {
           "n": 2,
           "section": "Cook",
           "text": "Cook your pancakes for 1-1.5mins on each side (use a nonstick pan)",
-          "uses": [
-            0,
-            1,
-            2,
-            3
-          ],
+          "uses": [],
           "timer_minutes": 1
         },
         {
@@ -47736,7 +47706,10 @@
           "section": "Cook",
           "text": "Season with salt and pepper",
           "uses": [
-            4,
+            5,
+            6,
+            7,
+            8,
             9
           ],
           "video_note": "The video scrambles and seasons the eggs, crisps the turkey bacon, and fills each pancake with mozzarella, bacon, parsley and sriracha; the steps stop after the pancakes."
@@ -51519,9 +51492,12 @@
             0,
             1,
             2,
+            3,
             4,
             5,
             6,
+            7,
+            8,
             9,
             10
           ]
@@ -51531,14 +51507,12 @@
           "section": "Cook",
           "text": "In a bowl, add cucumber, carrots, red onion, sesame seeds, rice vinegar and sriracha. Mix until well combined",
           "uses": [
-            7,
             17,
             18,
             19,
             20,
             21,
-            22,
-            25
+            22
           ]
         },
         {
@@ -51546,8 +51520,6 @@
           "section": "Cook",
           "text": "In a second bowl, add yogurt, light mayo, gochujang, honey, garlic powder and milk for desired consistency",
           "uses": [
-            3,
-            8,
             11,
             12,
             13,
@@ -51568,10 +51540,9 @@
           "section": "Cook",
           "text": "Toast wraps on a stove flame, slice up chicken then serve with cucumber slaw and gochujang sauce. ENJOY!",
           "uses": [
-            13,
-            17,
             23,
-            24
+            24,
+            25
           ]
         }
       ],
@@ -51779,9 +51750,10 @@
             0,
             1,
             2,
+            3,
+            4,
             5,
-            6,
-            11
+            6
           ]
         },
         {
@@ -51789,11 +51761,11 @@
           "section": "Cook",
           "text": "Slice red and white onion, add to large oven dish with chopped drained sundried tomatoes, seasonings and avocado oil spray. Mix well, place whole garlic in centre then cover with foil.",
           "uses": [
-            4,
             7,
             8,
             9,
             10,
+            11,
             12,
             13,
             14
@@ -51811,20 +51783,20 @@
           "section": "Cook",
           "text": "Squeeze in garlic, mix well and while dish is still hot, add parsley, soy sauce, parmesan, milk and cream cheese.",
           "uses": [
-            3,
             15,
             16,
             17,
             18,
-            19,
-            20
+            19
           ]
         },
         {
           "n": 5,
           "section": "Cook",
           "text": "Stir continuously until melted and creamy. You can place back in the oven on low temp to thicken the sauce slightly. Add cooked pasta and fold gently till rich and indulgent.",
-          "uses": []
+          "uses": [
+            20
+          ]
         },
         {
           "n": 6,
@@ -57252,7 +57224,8 @@
           "section": "Cook",
           "text": "Fry the sliced onion in the same oil until golden and add the finely chopped green chilli.",
           "uses": [
-            3
+            3,
+            4
           ]
         },
         {
@@ -57263,7 +57236,8 @@
             0,
             2,
             3,
-            5
+            5,
+            6
           ]
         },
         {
@@ -57271,8 +57245,6 @@
           "section": "Cook",
           "text": "Mix well and serve with warm rice, a spoon of ghee and 1 green chilli.",
           "uses": [
-            4,
-            6,
             7,
             8,
             9
@@ -58640,10 +58612,8 @@
           "uses": [
             4,
             5,
-            6,
             7,
-            8,
-            9
+            8
           ]
         },
         {
@@ -58651,6 +58621,8 @@
           "section": "Cook",
           "text": "Add curry leaves , whole red chilli , imli and sauté for 5-6 mins till curry leaves are crisp.",
           "uses": [
+            6,
+            9,
             10,
             11,
             12,
@@ -60147,14 +60119,17 @@
           "section": "Cook",
           "text": "Add in the curd & start kneading the dough",
           "uses": [
-            8
+            8,
+            12
           ]
         },
         {
           "n": 2,
           "section": "Cook",
           "text": "Bring the dough together by adding some lukewarm water (It should be a soft dough)",
-          "uses": []
+          "uses": [
+            9
+          ]
         },
         {
           "n": 3,
@@ -60178,9 +60153,7 @@
             2,
             3,
             4,
-            6,
-            7,
-            9
+            6
           ]
         },
         {
@@ -60191,7 +60164,6 @@
             5,
             10,
             11,
-            12,
             13,
             14,
             15,
@@ -60216,7 +60188,9 @@
           "n": 8,
           "section": "Cook",
           "text": "Drizzle some oil & flip the roti carefully (filling side down) - pan fry until golden brown & crisp",
-          "uses": []
+          "uses": [
+            7
+          ]
         },
         {
           "n": 9,
@@ -61294,7 +61268,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Make sure you season the chicken on both sides. Cook on medium low heat for 3-4 mins each side till you get a good crust",
+          "text": "Slice the chicken and season both sides with the oregano, garlic powder, cumin, smoked paprika, salt, pepper and olive oil.",
           "uses": [
             0,
             1,
@@ -61302,33 +61276,56 @@
             3,
             4,
             5,
-            6,
-            8,
-            15
-          ],
-          "timer_minutes": 4
+            6
+          ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "When cooking the rice, toast with the veggies and spices before adding water",
+          "text": "Blend the light mayo, garlic cloves, coriander, salt, pepper and lemon juice until creamy to make the green sauce.",
           "uses": [
-            7,
-            9,
-            10,
-            11,
             12,
             13,
             14,
+            15,
             16
-          ]
+          ],
+          "added": true,
+          "video_note": "The video also blends 200 g fat-free yogurt into the sauce; the caption lists only the light mayo."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Bring the rice to a light bubble then cover and simmer till fully cooked, about 8-10 mins",
+          "text": "Cook the chicken on medium-low heat for 3–4 minutes each side until you get a good crust, then set it aside.",
           "uses": [],
-          "timer_minutes": 9
+          "timer_minutes": 8
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Cook the onion and bell peppers, then add the rice with the salt, paprika, cumin and turmeric and toast it with the veggies before adding the water.",
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            7
+          ],
+          "video_note": "The video toasts 230 g uncooked basmati rice; the caption’s ingredient list has no rice amount."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Bring the rice to a light bubble, then cover and simmer until fully cooked, about 8–10 minutes.",
+          "uses": [],
+          "timer_minutes": 10
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Serve the rice with the chicken and a generous drizzle of the green sauce.",
+          "uses": [],
+          "added": true
         }
       ],
       "calories_per_serving": 408,
@@ -61338,10 +61335,7 @@
       "source": "Instagram reel by @jalalsamfit (Instagram DM share, 2023-06-07)",
       "image": "images/high-protein-chicken-fajita-rice.jpg",
       "url": "https://www.instagram.com/reel/Cs6yBsGIkhh",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video makes the green sauce with fat-free yogurt as well as light mayo; the caption's sauce lists only light mayo."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "bisi-bele-bath",
@@ -64342,6 +64336,7 @@
             1,
             2,
             3,
+            4,
             5,
             10
           ]
@@ -64359,9 +64354,7 @@
           "n": 3,
           "section": "Cook",
           "text": "Add in the sauce and simmer until reduced, 3-5 minutes.",
-          "uses": [
-            4
-          ],
+          "uses": [],
           "timer_minutes": 4
         },
         {
@@ -64502,8 +64495,10 @@
             1,
             2,
             4,
+            5,
             6,
             7,
+            8,
             9,
             10,
             11
@@ -64514,9 +64509,7 @@
           "section": "Cook",
           "text": "Fork your steak in a few places on each side. Pour the marinade into a glass dish and add steak.",
           "uses": [
-            0,
-            5,
-            8
+            0
           ]
         },
         {
@@ -65413,14 +65406,6 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            3
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Microwave cauliflower rice per package directions.",
           "uses": [
@@ -65428,13 +65413,13 @@
           ]
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Drain and allow to cool briefly.",
           "uses": []
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Thoroughly mix cauli with egg whites and S&P.",
           "uses": [
@@ -65443,29 +65428,31 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Heat a nonstick pan over medium heat.",
           "uses": []
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Add egg white/cauli mixture and flatten to cover the entire bottom of the pan.",
           "uses": []
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Allow to cook 3-4 minutes, then fold or stir like you’re scrambling eggs.",
           "uses": [],
           "timer_minutes": 4
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Remove from heat and fold in the fresh herbs.",
-          "uses": []
+          "uses": [
+            3
+          ]
         }
       ],
       "calories_per_serving": 70,
@@ -69149,34 +69136,26 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            3
-          ]
+          "section": "Cook",
+          "text": "Preheat the oven to 350°F. Line a 12-cupcake pan with liners and spray liners with baking spray (the kind with flour).",
+          "uses": []
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Preheat the oven to 350°F. Line a 12-cupcake pan with liners and spray liners with baking spray (the kind with flour).",
-          "uses": [
-            2,
-            4,
-            5
-          ]
-        },
-        {
-          "n": 3,
           "section": "Cook",
           "text": "Combine dry ingredients (beet sugar through salt) and whisk to blend.",
           "uses": [
             0,
             1,
+            2,
+            3,
+            4,
+            5,
             6
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Add liquid egg whites, almond milk, applesauce and vanilla and mix with a hand mixer for 2 minutes on medium speed.",
           "uses": [
@@ -69188,7 +69167,7 @@
           "timer_minutes": 2
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Stir in hot coffee. Batter will be very runny.",
           "uses": [
@@ -69196,50 +69175,50 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Fill cupcake pan.",
           "uses": []
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Bake 35-40 minutes, until center springs back when lightly pressed.",
           "uses": [],
           "timer_minutes": 38
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Let cool in pan 10 minutes, then remove to cooling racks to cool completely. I love these cupcakes plain, but if you want a frosting that can make this closer to a complete meal: Frosting (optional)",
+          "uses": [],
+          "timer_minutes": 10
+        },
+        {
+          "n": 8,
+          "section": "Cook",
+          "text": "Mix frosting ingredients and frost cupcakes!",
           "uses": [
             12,
             13,
             14,
             15
-          ],
-          "timer_minutes": 10
+          ]
         },
         {
           "n": 9,
-          "section": "Cook",
-          "text": "Mix frosting ingredients and frost cupcakes!",
-          "uses": []
-        },
-        {
-          "n": 10,
           "section": "Cook",
           "text": "Notes: Plain cupcakes can be stored at room temp or refrigerated; frosted cupcakes must be refrigerated.",
           "uses": []
         },
         {
-          "n": 11,
+          "n": 10,
           "section": "Cook",
           "text": "If fat isn’t an issue, sprinkle with cacoa nibs, or they are amazing topped with natural nut butter.",
           "uses": []
         },
         {
-          "n": 12,
+          "n": 11,
           "section": "Cook",
           "text": "ENJOY!!!",
           "uses": []
@@ -70125,107 +70104,71 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            5,
-            6
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Cook",
-          "text": "Preheat the oven to 350°F. Line a 13x9x2 pan with parchment, and spray with cooking spray.",
-          "uses": []
-        },
-        {
-          "n": 3,
-          "section": "Cook",
-          "text": "Process uncooked pasta in a food processor until very finely ground.",
-          "uses": []
-        },
-        {
-          "n": 4,
-          "section": "Cook",
-          "text": "Add in remaining dry ingredients and process together.",
+          "section": "Ingredients",
+          "text": "Preheat the oven to 350°F. Line a 13x9x2 pan with parchment and spray with cooking spray.",
           "uses": [
             0,
-            1
-          ]
-        },
-        {
-          "n": 5,
-          "section": "Cook",
-          "text": "In a separate mixing bowl, combine applesauce through brown rice syrup.",
-          "uses": [
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "Combine dry and wet mixes, then fold in blueberries.",
-          "uses": [
-            4,
-            13
-          ]
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "Spread in prepared pan and bake for 25 minutes, until set.",
-          "uses": [],
-          "timer_minutes": 25
-        },
-        {
-          "n": 8,
-          "section": "Cook",
-          "text": "Cool in the pan, then cut into bars.",
-          "uses": []
-        },
-        {
-          "n": 9,
-          "section": "Cook",
-          "text": "Store refrigerated or frozen.",
-          "uses": []
-        },
-        {
-          "n": 10,
-          "section": "Cook",
-          "text": "Allow frozen bars to thaw overnight in the fridge. No Bake Chocolate Caramel MRB 115g uncooked edamame spaghetti 49 18 6 6 Tbsp chocolate protein powder 18 10 6 pinch salt 1 Tbsp brown rice syrup 18 3 Tbsp chocolate (date) caramel sauce* 29 3",
-          "uses": [
-            2,
-            3,
-            7,
-            12,
             14
           ]
         },
         {
-          "n": 11,
-          "section": "Cook",
-          "text": "Process uncooked pasta in a food processer until fine.",
+          "n": 2,
+          "section": "Ingredients",
+          "text": "Process the uncooked pasta in a food processor until very finely ground.",
+          "uses": [
+            2
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Ingredients",
+          "text": "Add in the remaining dry ingredients and process together.",
+          "uses": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Ingredients",
+          "text": "In a separate mixing bowl, combine the applesauce through brown rice syrup.",
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Ingredients",
+          "text": "Combine the dry and wet mixes, then fold in the blueberries.",
+          "uses": [
+            13
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Ingredients",
+          "text": "Spread in the prepared pan and bake for 25 minutes, until set.",
+          "uses": [],
+          "timer_minutes": 25
+        },
+        {
+          "n": 7,
+          "section": "Ingredients",
+          "text": "Cool in the pan, then cut into bars.",
           "uses": []
         },
         {
-          "n": 12,
-          "section": "Cook",
-          "text": "Stir in all remaining ingredients and press into a pan or silicone cookie pan.",
-          "uses": []
-        },
-        {
-          "n": 13,
-          "section": "Cook",
-          "text": "Refrigerate until firm.",
-          "uses": []
-        },
-        {
-          "n": 14,
-          "section": "Cook",
-          "text": "Allow to warm slightly for best texture.",
+          "n": 8,
+          "section": "Ingredients",
+          "text": "Store refrigerated or frozen. Allow frozen bars to thaw overnight in the fridge.",
           "uses": []
         }
       ],
@@ -74667,50 +74610,98 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
+          "section": "Ingredients",
+          "text": "Preheat the oven to 325°F. Spray a 9x13 pan well with coconut oil or other cooking spray.",
           "uses": [
-            0,
-            13
+            0
           ]
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Preheat the oven to 325°F. Spray a 9x13 pan well with coconut oil or other cooking spray.",
-          "uses": [
-            4,
-            9,
-            11
-          ]
+          "section": "Ingredients",
+          "text": "Let the bag of cherries sit out on your counter while you’re prepping everything.",
+          "uses": []
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "Let the bag of cherries sit out on your counter while you’re prepping everything.",
+          "section": "Ingredients",
+          "text": "In a small bowl, use a fork to dissolve the egg replacer with the 3/4 cup protein shake.",
+          "uses": [
+            2,
+            3
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Ingredients",
+          "text": "Set aside for at least one minute to thicken.",
+          "uses": [],
+          "timer_minutes": 1
+        },
+        {
+          "n": 5,
+          "section": "Ingredients",
+          "text": "In a large mixing bowl, whisk together the coconut milk, goat milk, vanilla, cinnamon, the 1 1/4 cup protein shake, coconut oil and the egg replacer mixture.",
+          "uses": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Ingredients",
+          "text": "Add in the cherries and stir to combine.",
           "uses": [
             1
           ]
         },
         {
-          "n": 4,
-          "section": "Cook",
-          "text": "In a small bowl, use a fork to dissolve the egg replacer with the 3/4 Cup protein shake.",
+          "n": 7,
+          "section": "Ingredients",
+          "text": "Fold in the bread cubes until completely moistened.",
           "uses": [
-            2,
-            3,
-            5,
-            6,
-            7,
-            8,
-            10,
-            12
+            10
           ]
         },
         {
-          "n": 5,
-          "section": "Cook",
-          "text": "Set aside for at least one minute to thicken.",
+          "n": 8,
+          "section": "Ingredients",
+          "text": "Pour the mixture into the prepared pan and cover with foil.",
+          "uses": []
+        },
+        {
+          "n": 9,
+          "section": "Ingredients",
+          "text": "Bake 1 hour, remove the foil and bake another 10–15 minutes to brown the top.",
+          "uses": [],
+          "timer_minutes": 70
+        },
+        {
+          "n": 10,
+          "section": "Ingredients",
+          "text": "Let sit 10 minutes before cutting.",
+          "uses": [],
+          "timer_minutes": 10
+        },
+        {
+          "n": 11,
+          "section": "Ingredients",
+          "text": "Combine the Earth Balance through salt in a small saucepan. Simmer 3–4 minutes, until thickened.",
+          "uses": [
+            11,
+            12,
+            13
+          ],
+          "timer_minutes": 4
+        },
+        {
+          "n": 12,
+          "section": "Ingredients",
+          "text": "Cool slightly, then pour or spoon over the bread pudding at serving.",
           "uses": []
         }
       ],
@@ -78277,54 +78268,47 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            4
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Cook",
-          "text": "Heat EVOO in a large sauté pan over medium heat.",
+          "section": "Ingredients",
+          "text": "Heat the EVOO in a large sauté pan over medium heat.",
           "uses": [
             0
           ]
         },
         {
-          "n": 3,
-          "section": "Cook",
-          "text": "Season salmon with S&P and cook in EVOO 2-3 minutes, starting skin side down.",
+          "n": 2,
+          "section": "Ingredients",
+          "text": "Season the salmon with S&P and cook in the EVOO 2–3 minutes, starting skin side down.",
           "uses": [
-            0,
+            1,
             2
           ],
-          "timer_minutes": 2
+          "timer_minutes": 3
+        },
+        {
+          "n": 3,
+          "section": "Ingredients",
+          "text": "Flip and separate the skin with a spatula and discard.",
+          "uses": []
         },
         {
           "n": 4,
-          "section": "Cook",
-          "text": "Flip and separate skin with spatula and discard.",
+          "section": "Ingredients",
+          "text": "S&P on the newly skin-free side.",
           "uses": []
         },
         {
           "n": 5,
-          "section": "Cook",
-          "text": "S&P on newly skin-free side.",
-          "uses": []
-        },
-        {
-          "n": 6,
-          "section": "Cook",
+          "section": "Ingredients",
           "text": "Cook another couple of minutes.",
           "uses": []
         },
         {
-          "n": 7,
-          "section": "Cook",
-          "text": "Add 1/2 the box of chopped tomatoes along with herbs and spices.",
+          "n": 6,
+          "section": "Ingredients",
+          "text": "Add 1/2 the box of chopped tomatoes along with the herbs and spices (basil paste, garlic powder, onion powder, rosemary, parsley).",
           "uses": [
             3,
+            4,
             5,
             6,
             7,
@@ -78332,51 +78316,49 @@
           ]
         },
         {
+          "n": 7,
+          "section": "Ingredients",
+          "text": "Flip the fish again, stir and cook until the juices are reduced slightly.",
+          "uses": []
+        },
+        {
           "n": 8,
-          "section": "Cook",
-          "text": "Flip fish again, stir and cook until juices are reduced slightly.",
+          "section": "Ingredients",
+          "text": "Add the remaining tomatoes.",
           "uses": []
         },
         {
           "n": 9,
-          "section": "Cook",
-          "text": "Add remaining tomatoes.",
+          "section": "Ingredients",
+          "text": "Lower the heat to medium-low or low and cover.",
           "uses": []
         },
         {
           "n": 10,
-          "section": "Cook",
-          "text": "Lower heat to medium low or low and cover.",
-          "uses": []
+          "section": "Ingredients",
+          "text": "Cook another 5–10 minutes until the salmon is completely cooked through.",
+          "uses": [],
+          "timer_minutes": 10
         },
         {
           "n": 11,
-          "section": "Cook",
-          "text": "Cook another 5-10 minutes until salmon is completely cooked through.",
-          "uses": [
-            1
-          ],
-          "timer_minutes": 8
-        },
-        {
-          "n": 12,
-          "section": "Cook",
-          "text": "Remove fish to a plate, leaving veggies in the pan.",
+          "section": "Ingredients",
+          "text": "Remove the fish to a plate, leaving the veggies in the pan.",
           "uses": []
         },
         {
-          "n": 13,
-          "section": "Cook",
-          "text": "Stir in lemon juice and Greek yogurt and heat through.",
+          "n": 12,
+          "section": "Ingredients",
+          "text": "Stir in the lemon juice and Greek yogurt and heat through.",
           "uses": [
             9,
             10
           ]
         },
         {
-          "n": 14,
-          "section": "Cook",
-          "text": "Serve cream sauce with fish.",
+          "n": 13,
+          "section": "Ingredients",
+          "text": "Serve the cream sauce with the fish.",
           "uses": []
         }
       ],
@@ -90476,20 +90458,12 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            5
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 350°F.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Sweat the mushrooms with garlic in a pan with a lid until soft.",
           "uses": [
@@ -90498,7 +90472,7 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Season with S&P.",
           "uses": [
@@ -90506,7 +90480,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Spray a muffin pan with cooking spray.",
           "uses": [
@@ -90514,7 +90488,7 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Press a wonton wrapper into each tin.",
           "uses": [
@@ -90522,13 +90496,15 @@
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Spoon cooled mushrooms into muffin tins, then an equal portion of cheese.",
-          "uses": []
+          "uses": [
+            5
+          ]
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Spoon 3 Tbsp of liquid egg whites into each cup of the muffin tin.",
           "uses": [
@@ -90536,14 +90512,14 @@
           ]
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Bake 18-20 minutes until eggs are puffed and fully cooked and tops are lightly browned.",
           "uses": [],
           "timer_minutes": 19
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Cook",
           "text": "Leave to cool slightly in muffin tins before moving to wire racks to cool.",
           "uses": []
@@ -91043,39 +91019,32 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            3
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Spray one side of tortilla(s) with cooking spray. Cut into 1/8ths, and sprinkle with coarse or fine salt (depending on how salty you like your chips!).",
           "uses": [
             0,
             1,
             2,
+            3,
             4,
             5
           ]
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Bake, spread out on a sprayed baking sheet at 350 for 8-10 minutes (rotate pan halfway through cooking time), until browned - watch carefully for burning!",
           "uses": [],
           "timer_minutes": 9
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Test one - if they aren’t crispy enough, turn off the oven and put the pan back in the warm oven for just a bit longer - again, watching very carefully - these like to burn quickly!",
           "uses": []
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Remove from pan to cool.",
           "uses": []
@@ -92212,72 +92181,62 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 350°F.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Line a baking sheet with parchment paper.",
+          "uses": []
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Combine dry ingredients first, then mix in wet ingredients, smashing rasberries with a fork.",
           "uses": [
+            0,
             1,
-            2
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Combine dry ingredients first, then mix in wet ingredients, smashing rasberries with a fork.",
-          "uses": [
-            3,
-            4,
-            5,
-            7
-          ]
-        },
-        {
-          "n": 5,
-          "section": "Cook",
           "text": "The mix is going to look like it won’t come together, but trust me, it will - just keep smashing and stirring.",
           "uses": []
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Drop small scoops of batter onto a parchment lined baking sheet; don’t flatten.",
           "uses": []
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Bake 7-9 minutes, until puffed and lightly browned on the bottom.",
           "uses": [],
           "timer_minutes": 8
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Slide parchment with cookies off the pan and allow to cool slightly.",
-          "uses": [
-            6
-          ]
+          "uses": []
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Eat warm! The bitter aftertaste starts to creep in as they cool.",
-          "uses": [
-            8
-          ]
+          "uses": []
         }
       ],
       "calories_per_serving": 260,
@@ -92827,32 +92786,26 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 400°F. Spray 2 rimmed baking sheets with cooking spray.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Use a sharp knife to score the fish with shallow cuts.",
           "uses": []
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Divide fish between the two pans; tuck any skinny ends under the fish.",
-          "uses": []
+          "uses": [
+            0
+          ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Chop the lemons (already juiced) into medium chunks and place the chunks at random intervals under the fish.",
           "uses": [
@@ -92860,54 +92813,51 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "This will prop up the fish in some places, allowing those scored spots to open up a bit more.",
           "uses": []
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Combine EVOO, juice from the lemons and garlic in a 2 Cup glass measuring cup.",
           "uses": [
-            1,
             2,
-            3,
-            4
+            3
           ]
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Microwave, covered, for three 20-second intervals, stirring at each stop.",
           "uses": []
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Drizzle the EVOO mix over the fish and massage down into the cuts.",
-          "uses": [
-            2
-          ]
+          "uses": []
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Cook",
           "text": "Sprinkle fish with S&P, paprika and dried parsley.",
           "uses": [
+            4,
             5,
             6
           ]
         },
         {
-          "n": 11,
+          "n": 10,
           "section": "Cook",
           "text": "Bake 12-15 minutes, depending on thickness of the fish.",
           "uses": [],
           "timer_minutes": 14
         },
         {
-          "n": 12,
+          "n": 11,
           "section": "Cook",
           "text": "Remove and cool before storing, pouring any juice from the pan over the fish in your storage container.",
           "uses": []
@@ -93944,38 +93894,32 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 400°F.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Pat fish dry with paper towels.",
           "uses": []
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Make shallow cuts on the skinless side to score the flesh of the fish.",
           "uses": []
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Place in a glass 13x9x2 baking dish.",
-          "uses": []
+          "uses": [
+            0
+          ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Sprinkle with sea salt. Distribute lemon juice over the fish.",
           "uses": [
@@ -93984,7 +93928,7 @@
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Sprinkle with bread crumbs, then drizzle with EVOO.",
           "uses": [
@@ -93993,14 +93937,14 @@
           ]
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Cover and let sit at room temp 30-45 minutes.",
           "uses": [],
           "timer_minutes": 38
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Bake, uncovered, 15-20 minutes, or until cooked through.",
           "uses": [],
@@ -94834,20 +94778,12 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            9
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat broiler. Line a rimmed baking sheet with foil.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Chop shrimp into bite sized pieces.",
           "uses": [
@@ -94855,14 +94791,14 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Gently combine shrimp, crabmeat, spices, onion and sour cream with a spatula in a mixing bowl.",
           "uses": [
-            0,
             1,
             2,
             3,
+            4,
             5,
             6,
             7,
@@ -94870,7 +94806,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Lay out chips on the prepared baking sheet.",
           "uses": [
@@ -94878,28 +94814,28 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Top evenly with seafood topping.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Sprinkle with cheese.",
           "uses": [
-            4
+            9
           ]
         },
         {
           "n": 7,
-          "section": "Cook",
-          "text": "Sprinkle with cheese.",
-          "uses": []
-        },
-        {
-          "n": 8,
           "section": "Cook",
           "text": "Broil 2-3 minutes, just until cheese melts.",
           "uses": [],
           "timer_minutes": 2
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Top with additional green onions and jalapenos, if using.",
           "uses": [
@@ -98177,14 +98113,6 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Cut roast into 6-8 large chunks. Season well with S&P.",
           "uses": [
@@ -98193,21 +98121,21 @@
           ]
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Heat oil in a large skillet and brown beef chunks on all sides.",
           "uses": [
-            7
+            0
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Transfer to a slow cooker.",
           "uses": []
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Combine chipotles through lime juice in the warm skillet where you browned the beef, stirring to scrape up browned bits.",
           "uses": [
@@ -98216,12 +98144,13 @@
             4,
             5,
             6,
+            7,
             8,
             9
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Pour warm sauce over beef and add bay leaves and S&P to taste.",
           "uses": [
@@ -98229,14 +98158,14 @@
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Cover and cook over low 8-10 hours.",
           "uses": [],
           "timer_minutes": 540
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Discard bay leaves. Remove and shred meat and return to slow cooker along with cilantro.",
           "uses": [
@@ -98245,14 +98174,14 @@
           ]
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Heat through about 10 minutes more.",
           "uses": [],
           "timer_minutes": 10
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Cook",
           "text": "After cooling and refrigerating overnight, remove the fat that will solidify.",
           "uses": []
@@ -98607,14 +98536,6 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            9
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Place roast in a slow cooker.",
           "uses": [
@@ -98622,7 +98543,7 @@
           ]
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Make shallow slits all over the roast and insert slivers of garlic.",
           "uses": [
@@ -98630,40 +98551,9 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Combine spices through water in a small saucepan and bring to a boil.",
-          "uses": [
-            11
-          ]
-        },
-        {
-          "n": 5,
-          "section": "Cook",
-          "text": "Pour over roast.",
-          "uses": []
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "Cover and cook on low 10-12 hours, until meat shreds easily with a fork.",
-          "uses": [],
-          "timer_minutes": 660
-        },
-        {
-          "n": 7,
-          "section": "Cook",
-          "text": "Remove beef and bay leaf; shred beef and return to slow cooker for another 60-90 minutes, discarding the bay leaf.",
-          "uses": [
-            8,
-            10
-          ],
-          "timer_minutes": 75
-        },
-        {
-          "n": 8,
-          "section": "Cook",
-          "text": "Season to taste.",
           "uses": [
             2,
             3,
@@ -98671,11 +98561,42 @@
             5,
             6,
             7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Pour over roast.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Cover and cook on low 10-12 hours, until meat shreds easily with a fork.",
+          "uses": [],
+          "timer_minutes": 660
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Remove beef and bay leaf; shred beef and return to slow cooker for another 60-90 minutes, discarding the bay leaf.",
+          "uses": [],
+          "timer_minutes": 75
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Season to taste.",
+          "uses": [
             12
           ]
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "After refrigerating overnight, easily remove any solidified fat.",
           "uses": []
@@ -98979,20 +98900,12 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            5
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 425°F.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Allow roast to come to room temperature.",
           "uses": [
@@ -99000,7 +98913,7 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Rub 1 Tbsp avocado all over the roast and set in a heavy rimmed baking pan.",
           "uses": [
@@ -99008,7 +98921,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Season well with S&P.",
           "uses": [
@@ -99016,58 +98929,61 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Roast in the top third of your oven for 20 minutes.",
           "uses": [],
           "timer_minutes": 20
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "To make the crust mixture, combine remaining ingredients except remaining oil in a food processor.",
-          "uses": []
-        },
-        {
-          "n": 8,
-          "section": "Cook",
-          "text": "Add in the oil and process to form moist crumbs.",
           "uses": [
             3,
             4,
+            5,
             6,
             7,
             8
           ]
         },
         {
-          "n": 9,
+          "n": 7,
+          "section": "Cook",
+          "text": "Add in the oil and process to form moist crumbs.",
+          "uses": [
+            1
+          ]
+        },
+        {
+          "n": 8,
           "section": "Cook",
           "text": "Remove pan from oven and press crust mixture firmly onto top of roast.",
           "uses": []
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Cook",
           "text": "Lower oven temp to 400 and bake another 25 minutes or so, or until cooked to desired doneness.",
           "uses": [],
           "timer_minutes": 25
         },
         {
-          "n": 11,
+          "n": 10,
           "section": "Cook",
           "text": "Remove roast to a cutting board to rest for 15 minutes.",
           "uses": [],
           "timer_minutes": 15
         },
         {
-          "n": 12,
+          "n": 11,
           "section": "Cook",
           "text": "Place rimmed pan over burners and reheat pan, scraping up browned bits.",
           "uses": []
         },
         {
-          "n": 13,
+          "n": 12,
           "section": "Cook",
           "text": "Serve meat with pan juices poured over top.",
           "uses": []
@@ -99174,14 +99090,6 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            8
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Score the cabbage around the core, place the head in a bowl and microwave for 3 minutes. Let sit to cool slightly.",
           "uses": [
@@ -99190,7 +99098,7 @@
           "timer_minutes": 3
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Meanwhile, grate zucchini, then wrap in a double thickness of paper towels and squeeze out excess water.",
           "uses": [
@@ -99198,27 +99106,25 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "When your cabbage is cool enough to handle, peel off the outer layers and set aside.",
           "uses": []
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "They should be softened and pliable. When you reach tougher layers, put the head back in the bowl and microwave 3 more minutes.",
-          "uses": [
-            0
-          ]
+          "uses": []
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Let sit again. You should be able to remove remaining cabbage leaves once slightly cooled.",
           "uses": []
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Beat the egg in a medium sized mixing bowl.",
           "uses": [
@@ -99226,7 +99132,7 @@
           ]
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Stir in milk, zucchini, onion, beef, salt and pepper.",
           "uses": [
@@ -99239,31 +99145,33 @@
           ]
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Divide filling into equal portions and place in the center of a softened cabbage leaf. Roll up and tuck ends under.",
           "uses": []
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Cook",
           "text": "Cover the bottom of your slow cooker pot with softened cabbage leaves.",
           "uses": []
         },
         {
-          "n": 11,
+          "n": 10,
           "section": "Cook",
           "text": "Place your cabbage rolls on top of the leaves, then top each roll with an equal portion of sauce.",
-          "uses": []
+          "uses": [
+            8
+          ]
         },
         {
-          "n": 12,
+          "n": 11,
           "section": "Cook",
           "text": "Top with a final layer of cabbage leaves.",
           "uses": []
         },
         {
-          "n": 13,
+          "n": 12,
           "section": "Cook",
           "text": "Cook on low in your slow cooker for 9 hours.",
           "uses": [],
@@ -106996,9 +106904,8 @@
           "section": "Cook",
           "text": "Cover dried cranberries in a small bowl with water while you cook the sausage.",
           "uses": [
-            2,
-            3,
-            6
+            1,
+            2
           ]
         },
         {
@@ -107006,8 +106913,8 @@
           "section": "Cook",
           "text": "Cook sausage in remaining oil over high heat about 5 minutes. Add celery and sauté another 5 minutes.",
           "uses": [
-            4,
-            5
+            3,
+            4
           ],
           "timer_minutes": 5
         },
@@ -107022,6 +106929,8 @@
           "section": "Cook",
           "text": "Add drained cranberries and nuts to the sausage pan and cook for 2 more minutes. Stir in S&P and remove from heat.",
           "uses": [
+            5,
+            6,
             7
           ]
         },
@@ -107037,9 +106946,7 @@
           "n": 8,
           "section": "Cook",
           "text": "To reserved cranberry soaking liquid, add water to total 1.3 Cups; pour into sausage pan and heat, scraping up any browned bits.",
-          "uses": [
-            1
-          ]
+          "uses": []
         },
         {
           "n": 9,
@@ -109980,49 +109887,14 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            9,
-            10
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Cook",
+          "section": "Ingredients",
           "text": "Preheat the oven to 350°F. Line a large rimmed baking sheet with parchment.",
-          "uses": [
-            6,
-            7
-          ]
-        },
-        {
-          "n": 3,
-          "section": "Cook",
-          "text": "Combine all dough ingredients and stir until well mixed.",
-          "uses": [
-            8,
-            11,
-            13
-          ]
-        },
-        {
-          "n": 4,
-          "section": "Cook",
-          "text": "Spread to cover the bottom of the prepared pan.",
           "uses": []
         },
         {
-          "n": 5,
-          "section": "Cook",
-          "text": "Bake at least 30 minutes, or until center springs back when lightly pressed.",
-          "uses": [],
-          "timer_minutes": 30
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "While still hot, turn dough out onto a clean cloth kitchen towel sprinkled with just a bit of monkfruit sweetener (prevents sticking).",
+          "n": 2,
+          "section": "Ingredients",
+          "text": "Combine all the dough ingredients and stir until well mixed.",
           "uses": [
             0,
             1,
@@ -110030,8 +109902,80 @@
             3,
             4,
             5,
-            12
+            6,
+            7
           ]
+        },
+        {
+          "n": 3,
+          "section": "Ingredients",
+          "text": "Spread to cover the bottom of the prepared pan.",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Ingredients",
+          "text": "Bake at least 30 minutes, or until the center springs back when lightly pressed.",
+          "uses": [],
+          "timer_minutes": 30
+        },
+        {
+          "n": 5,
+          "section": "Ingredients",
+          "text": "While still hot, turn the dough out onto a clean cloth kitchen towel sprinkled with just a bit of monkfruit sweetener (prevents sticking).",
+          "uses": [
+            3
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Ingredients",
+          "text": "Rolling from the long side, roll up the towel and the dough together and allow to cool for 20–30 minutes.",
+          "uses": [],
+          "timer_minutes": 20
+        },
+        {
+          "n": 7,
+          "section": "Ingredients",
+          "text": "Use a hand mixer to mix all the filling ingredients until smooth. Taste and adjust seasonings as desired.",
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "n": 8,
+          "section": "Ingredients",
+          "text": "Unroll the dough and spread the filling to cover all but about a 1\" border on all sides.",
+          "uses": []
+        },
+        {
+          "n": 9,
+          "section": "Ingredients",
+          "text": "Don’t worry if there are tears in the dough. After filling and rolling up tightly overnight, it won’t be a problem when you slice the next day.",
+          "uses": []
+        },
+        {
+          "n": 10,
+          "section": "Ingredients",
+          "text": "Carefully re-roll (without the towel) tightly and wrap in foil or wax paper, twisting the ends like a giant tootsie roll.",
+          "uses": []
+        },
+        {
+          "n": 11,
+          "section": "Ingredients",
+          "text": "Refrigerate until the next day.",
+          "uses": []
+        },
+        {
+          "n": 12,
+          "section": "Ingredients",
+          "text": "Slice with a long, sharp knife. Store refrigerated.",
+          "uses": []
         }
       ],
       "calories_per_serving": 55,
@@ -110931,79 +110875,126 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            12
-          ]
+          "section": "Ingredients",
+          "text": "Line each cup of a silicone 12-cup peanut butter cup pan with a small square of wax or parchment paper.",
+          "uses": []
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Line each cup of a silicone 12 cup peanut butter cup pan with a small square of wax or parchment paper.",
-          "uses": [
-            8
-          ]
-        },
-        {
-          "n": 3,
-          "section": "Cook",
-          "text": "Combine sugar, cornstarch, flour and salt in a small saucepan.",
+          "section": "Ingredients",
+          "text": "Combine the sugar, cornstarch, flour and salt in a small saucepan.",
           "uses": [
             0,
             1,
             2,
-            3,
-            6,
-            7,
-            9,
-            10,
-            11
+            3
           ]
         },
         {
-          "n": 4,
-          "section": "Cook",
+          "n": 3,
+          "section": "Ingredients",
           "text": "Slowly add in the milk, whisking constantly until combined.",
           "uses": [
             4
           ]
         },
         {
-          "n": 5,
-          "section": "Cook",
-          "text": "Cook over medium heat until starts to bubble.",
+          "n": 4,
+          "section": "Ingredients",
+          "text": "Cook over medium heat until it starts to bubble.",
           "uses": []
         },
         {
-          "n": 6,
-          "section": "Cook",
+          "n": 5,
+          "section": "Ingredients",
           "text": "Cook and stir constantly for 2 minutes.",
           "uses": [],
           "timer_minutes": 2
         },
         {
-          "n": 7,
-          "section": "Cook",
+          "n": 6,
+          "section": "Ingredients",
           "text": "Remove from heat and add a tiny bit of the warm mixture to a small cup with the egg yolks.",
           "uses": [
             5
           ]
         },
         {
-          "n": 8,
-          "section": "Cook",
+          "n": 7,
+          "section": "Ingredients",
           "text": "Whisk to combine. Add a bit more of the warm mixture and repeat, to gradually bring the egg yolks up to temp.",
-          "uses": [
-            5
-          ]
+          "uses": []
+        },
+        {
+          "n": 8,
+          "section": "Ingredients",
+          "text": "Once there is no risk of scrambling, add the egg yolks into the saucepan and stir to completely incorporate.",
+          "uses": []
         },
         {
           "n": 9,
-          "section": "Cook",
-          "text": "Once there is no risk of scrambling, add the egg yolks into the sauce pan and stir to completely incorporate.",
+          "section": "Ingredients",
+          "text": "Cook another 2 minutes over low to medium heat.",
+          "uses": [],
+          "timer_minutes": 2
+        },
+        {
+          "n": 10,
+          "section": "Ingredients",
+          "text": "Stir in the coconut oil.",
           "uses": [
-            5,
+            6
+          ]
+        },
+        {
+          "n": 11,
+          "section": "Ingredients",
+          "text": "Press saran onto the top of the pudding and refrigerate to cool slightly.",
+          "uses": []
+        },
+        {
+          "n": 12,
+          "section": "Ingredients",
+          "text": "Once cool, stir in the emulsions. Return to the refrigerator.",
+          "uses": [
+            7,
+            8
+          ]
+        },
+        {
+          "n": 13,
+          "section": "Ingredients",
+          "text": "Mash the bananas in a large bowl, then mash in the cereal, salt and cinnamon.",
+          "uses": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "n": 14,
+          "section": "Ingredients",
+          "text": "Divide the banana mixture among the cups and press lightly with the back of a spoon.",
+          "uses": []
+        },
+        {
+          "n": 15,
+          "section": "Ingredients",
+          "text": "Divide the pudding among the banana/cereal \"crusts\".",
+          "uses": []
+        },
+        {
+          "n": 16,
+          "section": "Ingredients",
+          "text": "Refrigerate until thoroughly chilled.",
+          "uses": []
+        },
+        {
+          "n": 17,
+          "section": "Ingredients",
+          "text": "Top with cashews, if fat is not an issue, and reduced calorie whipped topping, if desired.",
+          "uses": [
             13
           ]
         }
@@ -111439,64 +111430,112 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            8
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Cook",
-          "text": "Preheat the oven to 400°F. Spray a rectangular (14” x 4.5”) tart pan with removable sides well (especially the sides) with coconut oil spray.",
+          "section": "Ingredients",
+          "text": "Preheat the oven to 400°F. Spray a rectangular (14\" x 4.5\") tart pan with removable sides well (especially the sides) with coconut oil spray.",
           "uses": []
         },
         {
-          "n": 3,
-          "section": "Cook",
-          "text": "Cook quinoa per directions on the box. Set aside to cool slightly.",
+          "n": 2,
+          "section": "Ingredients",
+          "text": "Cook the quinoa per the directions on the box. Set aside to cool slightly.",
           "uses": [
             0,
-            1,
-            5
+            1
           ]
+        },
+        {
+          "n": 3,
+          "section": "Ingredients",
+          "text": "Once the quinoa is cool enough that you’ll be able to work with it with your hands, transfer it to a mixing bowl.",
+          "uses": []
         },
         {
           "n": 4,
-          "section": "Cook",
-          "text": "Once the quinoa is cool enough that you’ll be able to work with it with your hands, transfer it to a mixing bowl.",
-          "uses": [
-            6,
-            7
-          ]
-        },
-        {
-          "n": 5,
-          "section": "Cook",
+          "section": "Ingredients",
           "text": "In a small bowl, beat the egg. Stir in a scoop of cooked quinoa.",
-          "uses": [
-            2,
-            3,
-            4
-          ]
-        },
-        {
-          "n": 6,
-          "section": "Cook",
-          "text": "You want to slowly add a bit of the warm quinoa to gently raise the temp of the egg without actually cooking it.",
           "uses": [
             2
           ]
         },
         {
-          "n": 7,
-          "section": "Cook",
+          "n": 5,
+          "section": "Ingredients",
+          "text": "You want to slowly add a bit of the warm quinoa to gently raise the temp of the egg without actually cooking it.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Ingredients",
           "text": "Once the egg has warmed without scrambling, add the egg and quinoa to the mixing bowl.",
+          "uses": []
+        },
+        {
+          "n": 7,
+          "section": "Ingredients",
+          "text": "Add in the lemon flavoring, zest and salt. Stir to thoroughly combine and add water as needed to get the dough to stick together in clumps.",
           "uses": [
-            2,
-            9,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "n": 8,
+          "section": "Ingredients",
+          "text": "Use your hands, or the back of a large spoon, to press the dough into the bottom and slightly up the sides of the pan.",
+          "uses": []
+        },
+        {
+          "n": 9,
+          "section": "Ingredients",
+          "text": "Bake 20–25 minutes. Allow to cool while you make the filling. Reduce the oven temp to 350.",
+          "uses": [],
+          "timer_minutes": 25
+        },
+        {
+          "n": 10,
+          "section": "Ingredients",
+          "text": "For the filling: in a small bowl, whisk to combine the monkfruit sweetener, flour and baking powder.",
+          "uses": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "n": 11,
+          "section": "Ingredients",
+          "text": "Beat the 2 eggs in a mixer on high speed until the volume appears to be tripled.",
+          "uses": [
+            9
+          ]
+        },
+        {
+          "n": 12,
+          "section": "Ingredients",
+          "text": "Add the sugar mixture and mix on low just until mixed in.",
+          "uses": []
+        },
+        {
+          "n": 13,
+          "section": "Ingredients",
+          "text": "Add the lemon juice and beat just until incorporated.",
+          "uses": [
             10
           ]
+        },
+        {
+          "n": 14,
+          "section": "Ingredients",
+          "text": "Pour the filling into the warm crust and bake at 350 for about 18 minutes, or until the center is set.",
+          "uses": [],
+          "timer_minutes": 18
+        },
+        {
+          "n": 15,
+          "section": "Ingredients",
+          "text": "Allow to cool in the pan on a wire rack. Store refrigerated.",
+          "uses": []
         }
       ],
       "calories_per_serving": 65,
@@ -113272,17 +113311,6 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0,
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 350°F. Spray a 12-cup muffin pan with coconut oil spray.",
           "uses": [
@@ -113290,10 +113318,14 @@
           ]
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Combine everything in a food processor and process until smooth.",
           "uses": [
+            0,
+            1,
+            2,
+            3,
             5,
             6,
             7,
@@ -113303,14 +113335,14 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Divide among muffin cups and bake 25-35 minutes.",
           "uses": [],
           "timer_minutes": 30
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Test to ensure a toothpick inserted in the center comes out clean.",
           "uses": []
@@ -114205,28 +114237,22 @@
       "steps": [
         {
           "n": 1,
-          "section": "Before you start",
-          "text": "The source does not say when to add these, so add them where it makes sense.",
-          "uses": [
-            0
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
           "text": "Preheat the oven to 350°F.",
           "uses": []
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Cook",
           "text": "Combine protein powder and nut butter in a medium bowl and mash with a fork to form crumbs.",
           "uses": [
+            0,
+            1,
             6
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Chop chocolate and place in a microwave proof bowl.",
           "uses": [
@@ -114234,7 +114260,7 @@
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Chop banana into small dice.",
           "uses": [
@@ -114242,14 +114268,14 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Microwave chocolate 1 minute; stir. Repeat in 30 seconds incremenents until smooth.",
           "uses": [],
           "timer_minutes": 1
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Cook",
           "text": "Cover a plate with tortilla chips.",
           "uses": [
@@ -114257,7 +114283,7 @@
           ]
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Cook",
           "text": "Drizzle with chocolate, sprinkle chopped banana and top with peanut butter",
           "uses": [
@@ -114266,7 +114292,7 @@
           ]
         },
         {
-          "n": 9,
+          "n": 8,
           "section": "Cook",
           "text": "Heat 5-10 minutes, just to warm chips and bananas.",
           "uses": [
@@ -114275,7 +114301,7 @@
           "timer_minutes": 8
         },
         {
-          "n": 10,
+          "n": 9,
           "section": "Cook",
           "text": "Sprinkle with raspberries.",
           "uses": [
@@ -118359,9 +118385,7 @@
             4,
             5,
             6,
-            7,
-            8,
-            11
+            7
           ]
         },
         {
@@ -118370,13 +118394,7 @@
           "text": "Boil pasta in a pot, once cooked, reserve pasta water then set aside.",
           "uses": [
             12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            21,
-            25
+            21
           ]
         },
         {
@@ -118384,8 +118402,10 @@
           "section": "Honey BBQ Chicken",
           "text": "In a large pan on medium heat, add light butter, cook chicken for 10-12 mins or until golden and cooked. Lower the heat, add extra butter, BBQ sauce, honey and parsley. Mix and cook until well coated, juicy & caramelized.",
           "uses": [
+            8,
             9,
-            10
+            10,
+            11
           ],
           "timer_minutes": 12
         },
@@ -118394,6 +118414,11 @@
           "section": "Cheesy Garlic Mac & Cheese",
           "text": "Second pan medium heat, add light butter with minced garlic and seasoning. Cook 3-4 mins until fragrant, then add evaporated and skimmed milk, cholula hot sauce and garlic herb cream cheese. Stir till melted and smooth, then add cheddar and mozzarella. Mix until creamy and cheesy.",
           "uses": [
+            13,
+            14,
+            15,
+            16,
+            17,
             18,
             19,
             20,
@@ -118408,7 +118433,7 @@
           "section": "Honey BBQ Chicken",
           "text": "Add cooked macaroni, fold gently until rich and indulgent. Serve with smoky honey BBQ chicken, now you have 10 delicious meals ready for the week!",
           "uses": [
-            12
+            25
           ]
         }
       ],
@@ -118608,10 +118633,7 @@
             3,
             4,
             5,
-            6,
-            7,
-            8,
-            9
+            6
           ]
         },
         {
@@ -118622,8 +118644,7 @@
             10,
             11,
             12,
-            13,
-            15
+            13
           ],
           "timer_minutes": 3
         },
@@ -118632,14 +118653,19 @@
           "section": "Tuscan Parmesan Rice",
           "text": "Add grated parmesan and parsley. Mix thoroughly till fluffy and delicious",
           "uses": [
-            14
+            14,
+            15
           ]
         },
         {
           "n": 4,
           "section": "Garlic Butter Steak Bites",
           "text": "Pan on medium high, melt butter then cook steak bites 3-4 mins each side till golden and crispy. Lower the heat then add extra butter, minced garlic and parsley. Mix till well coated and juicy then set aside",
-          "uses": [],
+          "uses": [
+            7,
+            8,
+            9
+          ],
           "timer_minutes": 4
         },
         {
@@ -119591,9 +119617,7 @@
           "uses": [
             14,
             15,
-            16,
-            17,
-            18
+            16
           ]
         },
         {
@@ -119606,7 +119630,10 @@
           "n": 6,
           "section": "Creamy Sauce + Garnish",
           "text": "Now garnish and divide into 8 or more servings depending on your calorie needs and ENJOY!",
-          "uses": []
+          "uses": [
+            17,
+            18
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -120412,12 +120439,7 @@
             12,
             13,
             14,
-            15,
-            16,
-            18,
-            21,
-            22,
-            23
+            15
           ],
           "timer_minutes": 22
         },
@@ -120426,9 +120448,13 @@
           "section": "Chipotle Creamy Potatoes",
           "text": "Cook the garlic and onion for 5 mins till soft then add the herbs and chipotle paste. Mix this in well before adding the milk",
           "uses": [
+            16,
             17,
+            18,
             19,
-            20
+            20,
+            21,
+            22
           ],
           "timer_minutes": 5
         },
@@ -120436,7 +120462,9 @@
           "n": 6,
           "section": "Chipotle Creamy Potatoes",
           "text": "You do not need to cook the sauce, just mix it on low heat till smooth then add the potatoes",
-          "uses": []
+          "uses": [
+            23
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -121017,17 +121045,17 @@
             17,
             18,
             19,
-            20,
-            21,
-            22,
-            23
+            20
           ]
         },
         {
           "n": 3,
           "section": "Creamy Chipotle Sauce",
           "text": "Keep the heat low, add evaporated milk and cream cheese. Stir continuously until smooth, rich, and creamy.",
-          "uses": []
+          "uses": [
+            21,
+            22
+          ]
         },
         {
           "n": 4,
@@ -121047,7 +121075,9 @@
           "n": 5,
           "section": "Crispy Seasoned Potatoes",
           "text": "Spread marinated chicken on sheet pan, oven bake 25 mins 200C / 390F until golden and juicy. Cut into cubes, serve with creamy potatoes and ENJOY!",
-          "uses": [],
+          "uses": [
+            23
+          ],
           "timer_minutes": 25
         }
       ],
@@ -122215,12 +122245,7 @@
             2,
             3,
             4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
+            5
           ]
         },
         {
@@ -122228,13 +122253,7 @@
           "section": "Smokey Chipotle Mac & Cheese",
           "text": "Get a pot of water to boil, add uncooked macaroni, boil for 8 minutes then drain water and set aside",
           "uses": [
-            11,
-            13,
-            14,
-            15,
-            16,
-            18,
-            21
+            11
           ],
           "timer_minutes": 8
         },
@@ -122242,14 +122261,21 @@
           "n": 3,
           "section": "Honey Chipotle Chicken",
           "text": "Pan on medium heat, melt butter. Cook marinated chicken for 5 mins each side. Should be golden and crispy",
-          "uses": [],
+          "uses": [
+            10
+          ],
           "timer_minutes": 5
         },
         {
           "n": 4,
           "section": "Honey Chipotle Chicken",
           "text": "Lower the heat before adding extra butter, minced garlic, honey, chipotle hot sauce and parsley. Mix well till fully coated then set aside",
-          "uses": []
+          "uses": [
+            6,
+            7,
+            8,
+            9
+          ]
         },
         {
           "n": 5,
@@ -122257,7 +122283,12 @@
           "text": "Same pan on low heat, add spices, toast for 30 seconds. Then add milk, chipotle hot sauce, cream cheese. Stir till all is melted and smooth then add cheddar cheese",
           "uses": [
             12,
+            13,
+            14,
+            15,
+            16,
             17,
+            18,
             19,
             20
           ]
@@ -122266,7 +122297,9 @@
           "n": 6,
           "section": "Smokey Chipotle Mac & Cheese",
           "text": "Stir till creamy and cheesy, add macaroni with parsley then mix till fully combined and silky smooth!",
-          "uses": []
+          "uses": [
+            21
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -123361,7 +123394,12 @@
           "n": 4,
           "section": "Mexican Grilled Chicken",
           "text": "Remove chicken from pan, add sweetcorn, red onion, garlic powder and paprika. Mix in all the chicken juices then flatten evenly. Oven roast for just 15 mins until crispy.",
-          "uses": [],
+          "uses": [
+            9,
+            10,
+            11,
+            12
+          ],
           "timer_minutes": 15
         },
         {
@@ -123369,10 +123407,6 @@
           "section": "Creamy Street Corn Salad",
           "text": "Add roasted corn to a large mixing bowl, with all listed ingredients then mix well until creamy and delicious.",
           "uses": [
-            9,
-            10,
-            11,
-            12,
             13,
             14,
             15,
@@ -123707,7 +123741,12 @@
           "n": 4,
           "section": "Korean BBQ Steak Bites",
           "text": "Remove the steak, leaving the juices on the tray. Add the vegetables, toss in the juices, spread flat, and roast at 190C / 390F for 15 minutes until tender.",
-          "uses": [],
+          "uses": [
+            19,
+            21,
+            22,
+            23
+          ],
           "timer_minutes": 15
         },
         {
@@ -123715,11 +123754,7 @@
           "section": "Korean Sesame Fried Rice",
           "text": "While the tray is still hot, add garlic powder, cooked white rice (preferably leftover), green onion, soy sauce, and light butter. Mix gently until fluffy and well combined.",
           "uses": [
-            19,
             20,
-            21,
-            22,
-            23,
             24,
             25,
             26,
@@ -124337,10 +124372,7 @@
           "uses": [
             14,
             15,
-            16,
-            17,
-            18,
-            19
+            16
           ],
           "timer_minutes": 15
         },
@@ -124349,6 +124381,9 @@
           "section": "Toasted Sesame Fried Rice",
           "text": "Once cooked, add leftover rice, soy sauce, green onion and light butter. Mix gently till coated and fluffy. Add chicken, mix well then serve with creamy sauce & ENJOY!",
           "uses": [
+            17,
+            18,
+            19,
             20
           ]
         }
@@ -124783,7 +124818,7 @@
         {
           "n": 1,
           "section": "Grilled Chicken",
-          "text": "Cook the chicken cubes on medium high heat, 3-4 mins then turn them over and cook for another 3 mins",
+          "text": "Season the chicken cubes with the salt, Italian herbs, parsley, chilli flakes, garlic powder, paprika and olive oil. Mix until the colour changes.",
           "uses": [
             0,
             1,
@@ -124793,22 +124828,38 @@
             5,
             6,
             7
-          ]
+          ],
+          "added": true
         },
         {
           "n": 2,
           "section": "Grilled Chicken",
-          "text": "Once cooked, lower the heat, add a little more butter then mix it all in and set aside",
+          "text": "Cook the chicken in light butter on medium-high heat, 3–4 minutes, then turn and cook another 3 minutes until golden and crispy.",
+          "uses": [],
+          "timer_minutes": 7
+        },
+        {
+          "n": 3,
+          "section": "Grilled Chicken",
+          "text": "Lower the heat, add a little more butter, mix it in and set the chicken aside.",
           "uses": [
             8
           ]
         },
         {
-          "n": 3,
+          "n": 4,
           "section": "Creamy Alfredo Pasta",
-          "text": "Cook the onion for 5-6mins till soft then add the spices. Mix it in for a min before adding the tomato sauce",
+          "text": "Cook the pasta.",
           "uses": [
-            9,
+            9
+          ],
+          "added": true
+        },
+        {
+          "n": 5,
+          "section": "Creamy Alfredo Pasta",
+          "text": "In the same pan, cook the onion and garlic for 5–6 minutes until soft, then add the salt, Italian herbs, parsley, chilli flakes and paprika. Mix for a minute, then add the tomato sauce.",
+          "uses": [
             10,
             11,
             12,
@@ -124816,33 +124867,32 @@
             14,
             15,
             16,
-            17,
-            20
+            17
           ],
-          "timer_minutes": 6
-        },
-        {
-          "n": 4,
-          "section": "Creamy Alfredo Pasta",
-          "text": "You want to let this sauce cook for at least 5mins on low heat till it bubbles and separates a little",
-          "uses": [],
-          "timer_minutes": 5
-        },
-        {
-          "n": 5,
-          "section": "Creamy Alfredo Pasta",
-          "text": "Add the milk and cream cheese on low heat, then keep stirring till combined and thick",
-          "uses": [
-            18,
-            19
-          ]
+          "video_note": "The video cooks the chopped garlic and onion together for about 5 minutes."
         },
         {
           "n": 6,
           "section": "Creamy Alfredo Pasta",
-          "text": "To reheat, place both chicken and pasta in a pan, low heat, cover with a lid for 5 mins. Add a little milk if sauce is too solid",
+          "text": "Cook the sauce for at least 5 minutes on low heat until it bubbles and separates a little.",
           "uses": [],
           "timer_minutes": 5
+        },
+        {
+          "n": 7,
+          "section": "Creamy Alfredo Pasta",
+          "text": "Add the evaporated milk, cream cheese and parmesan on low heat and keep stirring until combined and thick, then add the cooked pasta.",
+          "uses": [
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "n": 8,
+          "section": "Creamy Alfredo Pasta",
+          "text": "To reheat, place the chicken and pasta in a pan on low heat, covered, for 5 minutes. Add a little milk if the sauce is too solid.",
+          "uses": []
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -125757,16 +125807,17 @@
             7,
             8,
             9,
-            10,
-            11,
-            12
+            10
           ]
         },
         {
           "n": 2,
           "section": "Peri Peri Chicken",
           "text": "Line a sheet pan and spread the marinated chicken in a single layer. Brush with peri peri sauce and lightly spray with avocado oil. Bake in a preheated oven at 200C / 400F for 22-25 minutes until golden and juicy. While it cooks, boil the pasta, drain, and set aside.",
-          "uses": [],
+          "uses": [
+            11,
+            12
+          ],
           "timer_minutes": 25
         },
         {
@@ -125774,6 +125825,7 @@
           "section": "Peri Peri Chicken",
           "text": "Remove the chicken and keep all the pan juices. Add chopped onion and bell pepper, toss in the juices, spread flat, and roast at 180C / 370F for 15 minutes until soft and lightly charred.",
           "uses": [
+            13,
             14
           ],
           "timer_minutes": 15
@@ -125783,7 +125835,6 @@
           "section": "Creamy Peri Peri Pasta",
           "text": "While the pan is hot, add extra seasoning, tomato paste, cream cheese, milk, and peri peri sauce. Mix gently until melted and creamy - the residual heat will help emulsify the sauce. If needed, return to the oven for 5 minutes.",
           "uses": [
-            13,
             15,
             16,
             17,
@@ -125791,9 +125842,7 @@
             19,
             20,
             21,
-            22,
-            23,
-            24
+            22
           ],
           "timer_minutes": 5
         },
@@ -125801,7 +125850,10 @@
           "n": 5,
           "section": "Peri Peri Chicken",
           "text": "Stir in the cooked pasta and parsley until coated. Slice the peri peri chicken, serve over the pasta, and ENJOY!",
-          "uses": []
+          "uses": [
+            23,
+            24
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -126022,15 +126074,16 @@
           "uses": [
             15,
             16,
-            17,
-            18
+            17
           ]
         },
         {
           "n": 5,
           "section": "BBQ Filling + Garnish",
           "text": "Garnish then divide into 8 equal portions and ENJOY!",
-          "uses": []
+          "uses": [
+            18
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -126214,10 +126267,7 @@
             4,
             5,
             6,
-            7,
-            8,
-            9,
-            10
+            7
           ],
           "timer_minutes": 30
         },
@@ -126225,14 +126275,19 @@
           "n": 2,
           "section": "Garlic Parm Steak Bites",
           "text": "Cook the steak bites on medium high heat in some butter. 2 mins each side, you want to develop and beautiful golden crust!",
-          "uses": [],
+          "uses": [
+            8
+          ],
           "timer_minutes": 2
         },
         {
           "n": 3,
           "section": "Garlic Parm Steak Bites",
           "text": "Once cooked, lower the heat and add extra butter, garlic and parmesan. Give it a mix for 1 min till well coated then remove and set aside",
-          "uses": [],
+          "uses": [
+            9,
+            10
+          ],
           "timer_minutes": 1
         },
         {
@@ -126240,7 +126295,8 @@
           "section": "Garlic Parm Steak Bites",
           "text": "Cook the onion and garlic on medium low heat for 5-6 mins till soft and translucent then add spices and mix for a minute",
           "uses": [
-            11
+            11,
+            12
           ],
           "timer_minutes": 6
         },
@@ -126249,7 +126305,6 @@
           "section": "Alfredo Pasta",
           "text": "Add the milk and cream cheese on low heat then mix till smooth. Let it bubble slightly till thick then add the cooked pasta. Mix till well combined",
           "uses": [
-            12,
             13,
             14,
             15,
@@ -126501,39 +126556,65 @@
         {
           "n": 1,
           "section": "Garlic Steak Bites",
-          "text": "Cook on medium high heat for 2-3 mins each side until a crust develops.",
+          "text": "Slice the steak into cubes and season with the salt, black pepper, garlic powder, parsley and olive oil. Mix until well coated.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            5,
-            6,
-            7,
-            8,
-            9
+            5
           ],
-          "timer_minutes": 3
+          "added": true
         },
         {
           "n": 2,
           "section": "Creamy Mashed Potatoes",
-          "text": "Boil for 12-14 mins until fork tender, drain then steam for 5 mins before mashing till smooth",
+          "text": "Cut the potatoes into chunks, place in cold water and boil for 12–14 minutes until fork tender. Drain, then steam for 5 minutes before mashing until smooth.",
           "uses": [
-            10,
+            10
+          ],
+          "timer_minutes": 14
+        },
+        {
+          "n": 3,
+          "section": "Creamy Mashed Potatoes",
+          "text": "Add the butter, cream cheese, milk, salt, pepper and garlic powder and mix until creamy, soft and fluffy.",
+          "uses": [
             11,
             12,
             13,
             14,
             15,
             16
-          ]
+          ],
+          "added": true
         },
         {
-          "n": 3,
+          "n": 4,
+          "section": "Garlic Steak Bites",
+          "text": "Cook the steak bites in light butter on medium-high heat for 2–3 minutes each side until a crust develops.",
+          "uses": [
+            6
+          ],
+          "added": true,
+          "timer_minutes": 5
+        },
+        {
+          "n": 5,
+          "section": "Garlic Steak Bites",
+          "text": "Lower the heat, add more butter with the garlic, chilli flakes and parsley, mix until juicy, then set the beef aside.",
+          "uses": [
+            7,
+            8,
+            9
+          ],
+          "added": true
+        },
+        {
+          "n": 6,
           "section": "Garlicky Alfredo Sauce",
-          "text": "Blend cottage with milk for 2 mins till completely smooth.",
+          "text": "In the same pan, cook the butter, smoked paprika, chilli flakes, salt, mustard, garlic and parsley for about 5 minutes until fragrant.",
           "uses": [
             17,
             18,
@@ -126541,14 +126622,22 @@
             20,
             21,
             22,
-            23,
-            24,
-            25
+            23
           ],
-          "timer_minutes": 2
+          "added": true,
+          "timer_minutes": 5
         },
         {
-          "n": 4,
+          "n": 7,
+          "section": "Garlicky Alfredo Sauce",
+          "text": "Blend the cottage cheese with the milk for 2 minutes until completely smooth, then stir it into the pan until smooth and creamy.",
+          "uses": [
+            24,
+            25
+          ]
+        },
+        {
+          "n": 8,
           "section": "Garlicky Alfredo Sauce",
           "text": "Simmer on low heat to avoid splitting the sauce.",
           "uses": []
@@ -127070,10 +127159,7 @@
             12,
             13,
             14,
-            15,
-            18,
-            19,
-            21
+            15
           ],
           "timer_minutes": 4
         },
@@ -127083,7 +127169,9 @@
           "text": "Lower the heat then add milk, cream cheese & parmesan",
           "uses": [
             16,
-            17
+            17,
+            18,
+            19
           ]
         },
         {
@@ -127091,7 +127179,8 @@
           "section": "Tuscan Garlic Alfredo",
           "text": "Stir for 2-3 mins till slightly thickened then add cooked pasta of choice",
           "uses": [
-            20
+            20,
+            21
           ],
           "timer_minutes": 3
         }
@@ -127627,9 +127716,7 @@
           "section": "Fluffy Mashed Potatoes",
           "text": "Peel and slice your potatoes into chunks, place in pot of cold water, boil for 18-20 mins till fork tender",
           "uses": [
-            8,
-            10,
-            11
+            8
           ],
           "timer_minutes": 20
         },
@@ -127645,7 +127732,9 @@
           "section": "Fluffy Mashed Potatoes",
           "text": "Mash till smooth, add butter milk and salt. Mix till fluffy",
           "uses": [
-            9
+            9,
+            10,
+            11
           ]
         },
         {
@@ -129732,8 +129821,7 @@
             6,
             7,
             8,
-            9,
-            10
+            9
           ],
           "timer_minutes": 8
         },
@@ -129742,6 +129830,7 @@
           "section": "Cajun Honey Butter Chicken",
           "text": "Once cooked, lower the heat completely, then add more butter, spice mix, honey and parsley",
           "uses": [
+            10,
             11,
             12
           ]
@@ -129761,8 +129850,7 @@
             14,
             15,
             16,
-            17,
-            18
+            17
           ],
           "timer_minutes": 22
         },
@@ -129770,7 +129858,9 @@
           "n": 5,
           "section": "Creamy Garlic Herb Potatoes",
           "text": "Cook onions on medium heat, 3-4 mins till soft",
-          "uses": [],
+          "uses": [
+            18
+          ],
           "timer_minutes": 4
         },
         {
@@ -130275,51 +130365,20 @@
         {
           "n": 1,
           "section": "For the Shrimp",
-          "text": "You can use raw or par cooked shrimp, just make sure you cook the latter for less time",
+          "text": "Marinate the shrimp with the soy sauces, black pepper, garlic powder, onion powder and chilli flakes for 30 minutes. Raw or par-cooked shrimp both work; cook par-cooked shrimp for less time.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            5,
-            6
+            5
           ]
         },
         {
           "n": 2,
-          "section": "For the Shrimp",
-          "text": "Marinate for 30mins for enhanced flavor",
-          "uses": [],
-          "timer_minutes": 30
-        },
-        {
-          "n": 3,
-          "section": "For the Shrimp",
-          "text": "You can use cooking spray for cooking to lower calories",
-          "uses": []
-        },
-        {
-          "n": 4,
-          "section": "Fried Rice",
-          "text": "If you don't have day old rice, just cook some rice and place in the freezer to cooldown",
-          "uses": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            21,
-            22
-          ]
-        },
-        {
-          "n": 5,
           "section": "Yum Yum Sauce",
-          "text": "Make the yum yum sauce in batches to store for other meals too!",
+          "text": "Mix the mayo, ketchup, sriracha, rice vinegar, paprika and ginger powder until smooth, adding water for the consistency you like. Make it in batches to use for other meals.",
           "uses": [
             7,
             8,
@@ -130330,9 +130389,53 @@
           ]
         },
         {
+          "n": 3,
+          "section": "For the Shrimp",
+          "text": "Cook the shrimp in light butter (or cooking spray to lower calories) on medium heat for 2 minutes on each side, then set aside.",
+          "uses": [
+            6
+          ],
+          "added": true,
+          "timer_minutes": 4
+        },
+        {
+          "n": 4,
+          "section": "Fried Rice",
+          "text": "Cook the chopped garlic and green onion for 2 minutes, then add the peas and carrots.",
+          "uses": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "added": true,
+          "timer_minutes": 2
+        },
+        {
+          "n": 5,
+          "section": "Fried Rice",
+          "text": "Add the eggs and stir until scrambled, then add the day-old rice with the soy sauce, oyster sauce and butter. If you don’t have day-old rice, cook some and cool it in the freezer.",
+          "uses": [
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        {
           "n": 6,
+          "section": "Fried Rice",
+          "text": "Add the shrimp back in with green onion, then top with the yum yum sauce.",
+          "uses": [
+            22
+          ],
+          "added": true
+        },
+        {
+          "n": 7,
           "section": "Yum Yum Sauce",
-          "text": "You can reheat in a microwave or pan and only serve the sauce when ready to eat",
+          "text": "Reheat in a microwave or pan and add the sauce only when ready to eat.",
           "uses": []
         }
       ],
@@ -130345,10 +130448,7 @@
       "prep_minutes": 16,
       "notes": "Creator's macros per serving: 503 kcal and 46 g protein (from the caption). Servings: 4, from the caption. Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: green onion for garnish.",
       "image": "images/high-protein-garlic-shrimp-fried-rice-only-503-calories.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video cooks the shrimp about 2 minutes per side, then makes the rice in the same pan with garlic, green onion, peas, carrots, eggs, day-old rice, soy and oyster sauce; the steps here are only tips and do not cover this."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-harissa-chicken-rice-bowls",
@@ -130965,7 +131065,6 @@
             5,
             6,
             7,
-            8,
             9
           ],
           "timer_minutes": 8
@@ -130975,8 +131074,8 @@
           "section": "Juicy Chipotle Beef",
           "text": "Add splash of water if too dry, lower the heat and add drizzle if honey. Give final mix.",
           "uses": [
-            10,
-            14
+            8,
+            10
           ]
         },
         {
@@ -130987,6 +131086,7 @@
             11,
             12,
             13,
+            14,
             15,
             16,
             17,
@@ -131287,14 +131387,7 @@
             14,
             15,
             16,
-            17,
-            18,
-            19,
-            20,
-            21,
-            22,
-            23,
-            24
+            17
           ],
           "timer_minutes": 6
         },
@@ -131302,7 +131395,15 @@
           "n": 4,
           "section": "Kimchi Fried Rice",
           "text": "Once you add the rice and sauces, mix thoroughly till each grain of rice is coloured. Add extra soy sauce if needed",
-          "uses": []
+          "uses": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -131791,8 +131892,8 @@
       "steps": [
         {
           "n": 1,
-          "section": "Lemon Garlic Chicken Marinade",
-          "text": "Let this marinate for a few hours or overnight for best flavour - you can also cook right away if short on time",
+          "section": "Lemon Garlic Chicken",
+          "text": "Trim some fat off the chicken thighs and mix them with the salt, mixed herbs, garlic powder, smoked paprika, chilli flakes, mustard, lemon juice and olive oil.",
           "uses": [
             0,
             1,
@@ -131803,35 +131904,42 @@
             6,
             7,
             8
-          ]
+          ],
+          "added": true
         },
         {
           "n": 2,
           "section": "Lemon Garlic Chicken Marinade",
-          "text": "Oven Bake or Air Fry for 25 mins at 200C / 400F. Can cook up to 30mins to get a better crust - I recommend filling the sheet pan surface with as much chicken for efficiency",
+          "text": "Let this marinate for a few hours or overnight for best flavour - you can also cook right away if short on time",
           "uses": []
         },
         {
           "n": 3,
           "section": "Lemon Garlic Chicken Marinade",
-          "text": "Highly advice to use baking paper instead of foil",
+          "text": "Oven Bake or Air Fry for 25 mins at 200C / 400F. Can cook up to 30mins to get a better crust - I recommend filling the sheet pan surface with as much chicken for efficiency",
           "uses": []
         },
         {
           "n": 4,
           "section": "Lemon Garlic Chicken Marinade",
-          "text": "Also you'll be left with a lot of flavourful juice/broth in the pan from the chicken - make sure you add to your chicken when serving!",
+          "text": "Highly advice to use baking paper instead of foil",
           "uses": []
         },
         {
           "n": 5,
+          "section": "Lemon Garlic Chicken Marinade",
+          "text": "Also you'll be left with a lot of flavourful juice/broth in the pan from the chicken - make sure you add to your chicken when serving!",
+          "uses": []
+        },
+        {
+          "n": 6,
           "section": "Lemon Garlic Chicken Marinade",
           "text": "Let the chicken rest for 4-5mins before cutting into delicious cubes",
           "uses": [],
           "timer_minutes": 5
         },
         {
-          "n": 6,
+          "n": 7,
           "section": "Crispy Seasoned Potatoes",
           "text": "Mix till well coated then place on a lined baking sheet - make sure you put as much potatoes on the surface area of the sheet pan",
           "uses": [
@@ -131846,33 +131954,33 @@
           ]
         },
         {
-          "n": 7,
+          "n": 8,
           "section": "Crispy Seasoned Potatoes",
           "text": "Oven bake or air fry for 25-28 mins at 200C / 400F",
           "uses": [],
           "timer_minutes": 28
         },
         {
-          "n": 8,
+          "n": 9,
           "section": "Crispy Seasoned Potatoes",
           "text": "You can cook both the chicken and potatoes together to save time!",
           "uses": []
         },
         {
-          "n": 9,
+          "n": 10,
           "section": "Crispy Seasoned Potatoes",
           "text": "To reheat, you can either put everything in a pan on low heat for 5mins or place in the air fryer to crisp up again",
           "uses": [],
           "timer_minutes": 5
         },
         {
-          "n": 10,
+          "n": 11,
           "section": "Lemon Garlic Chicken Marinade",
           "text": "A side salad consisting of fresh cherry tomatoes, red bell peppers, onion, lemon zest and lemon juice, pinch of salt and pepper",
           "uses": []
         },
         {
-          "n": 11,
+          "n": 12,
           "section": "Lemon Garlic Chicken Marinade",
           "text": "A classic sauce such as a creamy spicy sauce / spicy mayo",
           "uses": []
@@ -132137,11 +132245,7 @@
             12,
             13,
             14,
-            16,
-            17,
-            18,
-            19,
-            20
+            15
           ],
           "timer_minutes": 20
         },
@@ -132156,9 +132260,7 @@
             3,
             4,
             5,
-            6,
-            7,
-            8
+            6
           ]
         },
         {
@@ -132166,6 +132268,11 @@
           "section": "Fresh Side Salad",
           "text": "Make the buffalo sauce & side salad in advance. You can bottle and store the sauce in the fridge for other meals",
           "uses": [
+            16,
+            17,
+            18,
+            19,
+            20,
             21,
             22,
             23,
@@ -132180,7 +132287,8 @@
           "section": "Buffalo Chicken",
           "text": "Cook the chicken in light butter or cooking spray till golden and charred then Very Important lower the heat before adding the buffalo sauce in the pan. Let it mix and coat in the heat",
           "uses": [
-            15
+            7,
+            8
           ],
           "video_note": "The video cooks the chicken on medium-high heat for about 6 to 8 minutes before adding the buffalo sauce."
         }
@@ -132358,8 +132466,8 @@
       "steps": [
         {
           "n": 1,
-          "section": "Korean BBQ Chicken Marinade",
-          "text": "Oven bake or air fry for 16-18mins at 200C / 400F",
+          "section": "Korean BBQ Chicken",
+          "text": "Mix the chicken thighs with the black pepper, garlic paste, ginger paste, gochujang, sriracha, sesame seeds and soy sauce. You can use chicken breast sliced into thinner fillets.",
           "uses": [
             0,
             1,
@@ -132369,13 +132477,18 @@
             5,
             6,
             7
-          ],
-          "timer_minutes": 18
+          ]
         },
         {
           "n": 2,
+          "section": "Korean BBQ Chicken",
+          "text": "Marinate overnight for the best flavour, or cook straight after marinating.",
+          "uses": []
+        },
+        {
+          "n": 3,
           "section": "Crunchy & Tangy Cucumber Salad",
-          "text": "Mix and store this in a container and refrigerate to last for the entire week",
+          "text": "Thinly slice the cucumbers and mix with the salt, garlic, gochujang, honey, rice vinegar, sesame seeds, red pepper flakes and soy sauce. Store in a container in the fridge for the week; it gets better over the next days.",
           "uses": [
             8,
             9,
@@ -132385,45 +132498,28 @@
             13,
             14,
             15,
-            16,
+            16
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Korean BBQ Chicken",
+          "text": "Oven bake or air fry for 16–18 minutes at 200°C / 400°F. If your sheet pan isn’t full, the chicken may cook in about 12–13 minutes; make sure you get a nice char.",
+          "uses": [],
+          "timer_minutes": 18
+        },
+        {
+          "n": 5,
+          "section": "Crunchy & Tangy Cucumber Salad",
+          "text": "Slice the chicken and serve with 520 g cooked basmati rice (130 g per serving) and the cucumber salad, garnished with black sesame seeds.",
+          "uses": [
             17
           ]
         },
         {
-          "n": 3,
-          "section": "Crunchy & Tangy Cucumber Salad",
-          "text": "Serve with 520g Cooked Basmati Rice / 130g Per Serving",
-          "uses": []
-        },
-        {
-          "n": 4,
-          "section": "Korean BBQ Chicken Marinade",
-          "text": "You can use chicken breast for this recipe too, just slice into thinner fillets before marinating",
-          "uses": []
-        },
-        {
-          "n": 5,
-          "section": "Korean BBQ Chicken Marinade",
-          "text": "Marinate the chicken overnight for the best flavour, trust me. But you can cook straight after marinating too!",
-          "uses": []
-        },
-        {
           "n": 6,
           "section": "Crunchy & Tangy Cucumber Salad",
-          "text": "Make the cucumber salad in batches and store to use for any meal! The flavours get even better the next days",
-          "uses": []
-        },
-        {
-          "n": 7,
-          "section": "Korean BBQ Chicken Marinade",
-          "text": "When you air fry the chicken, keep an eye on it, if your sheet pan is not full then the chicken will cook in less time (approx 12-13mins) make sure you get a nice char!",
-          "uses": [],
-          "timer_minutes": 13
-        },
-        {
-          "n": 8,
-          "section": "Crunchy & Tangy Cucumber Salad",
-          "text": "To reheat, best to store the cucumbers separately as it's served cold. Warm up the chicken and rice in a pan for a few mins on low heat",
+          "text": "To reheat, keep the cucumbers separate since they’re served cold, and warm the chicken and rice in a pan for a few minutes on low heat.",
           "uses": []
         }
       ],
@@ -133819,7 +133915,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Slice the chicken into thin strips and marinate for 15-30mins for better flavour",
+          "text": "Slice the chicken into thin strips and mix with the garlic, oregano, paprika, onion powder, chilli flakes, salt, pepper and lemon juice. Marinate for 15–30 minutes for better flavour.",
           "uses": [
             0,
             1,
@@ -133829,30 +133925,22 @@
             5,
             6,
             7,
-            8,
-            9,
-            10,
-            11,
-            12
-          ],
-          "timer_minutes": 30
+            8
+          ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Cook the chicken on medium heat for 3-4 muns each side. You want a golden brown sear",
-          "uses": []
+          "text": "Cook the chicken in the olive oil on medium heat for 3–4 minutes each side until you get a golden brown sear. Don’t overcrowd the pan, or the chicken releases liquid.",
+          "uses": [
+            9
+          ],
+          "timer_minutes": 8
         },
         {
           "n": 3,
-          "section": "Cook",
-          "text": "Don't overcrowd the pan, this will prevent liquid releasing from the chicken",
-          "uses": []
-        },
-        {
-          "n": 4,
           "section": "Spicy Sauce",
-          "text": "You can make the sauce in batches to store in the fridge",
+          "text": "Mix the yogurt, sriracha, garlic, parsley, salt, pepper and lemon juice until smooth. You can make the sauce in batches to store in the fridge.",
           "uses": [
             13,
             14,
@@ -133861,6 +133949,17 @@
             17,
             18
           ]
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Fill the tortilla wraps with lettuce, red onion, tomato, the chicken and the spicy sauce.",
+          "uses": [
+            10,
+            11,
+            12
+          ],
+          "added": true
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -134777,8 +134876,7 @@
             2,
             3,
             4,
-            5,
-            6
+            5
           ]
         },
         {
@@ -134796,7 +134894,9 @@
           "n": 4,
           "section": "Cook",
           "text": "When cooking the steak, make sure the pan is on high heat to develop a good crust - 2 mins each side!",
-          "uses": [],
+          "uses": [
+            6
+          ],
           "timer_minutes": 2
         },
         {
@@ -135023,7 +135123,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Season with Salt & Pepper on both sides",
+          "text": "Slice the sweet potatoes into small cubes and season with the salt, black pepper, garlic powder, onion powder, smoked paprika and olive oil. Mix well.",
           "uses": [
             0,
             1,
@@ -135031,29 +135131,20 @@
             3,
             4,
             5,
-            6,
-            7,
-            8,
-            9
+            6
           ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Slice the sweet potatoes into cubes then once seasoned place of a sheet pan",
-          "uses": []
-        },
-        {
-          "n": 3,
-          "section": "Cook",
-          "text": "Oven bake or Air fry for 25-30mins at 200C/400F till golden and cripsy",
+          "text": "Oven bake or air fry for 25–30 minutes at 200°C / 400°F until golden and crispy.",
           "uses": [],
           "timer_minutes": 30
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Special Sauce",
-          "text": "While the potatoes are cooking make the special sauce and salad to save time",
+          "text": "While the potatoes cook, make the special sauce: mix the mayo, ketchup, mustard, onion powder, pepper, paprika and pickle juice until smooth. Bottle and store in the fridge.",
           "uses": [
             10,
             11,
@@ -135065,15 +135156,9 @@
           ]
         },
         {
-          "n": 5,
-          "section": "Special Sauce",
-          "text": "Make sure you add the pickle juice to the sauce, adds such a good flavour! Bottle the sauce and store in the fridge",
-          "uses": []
-        },
-        {
-          "n": 6,
+          "n": 4,
           "section": "Pickle Salad",
-          "text": "Tip for the salad. Store the lettuce separate from the other veggies. This will prevent it from becoming soggy. Serve together when ready to eat",
+          "text": "Mix the lettuce, red onion, tomatoes and pickles. Store the lettuce separately so it doesn’t get soggy, and combine when ready to eat.",
           "uses": [
             17,
             18,
@@ -135082,11 +135167,30 @@
           ]
         },
         {
+          "n": 5,
+          "section": "Cook",
+          "text": "Cook the beef in the butter for 6–8 minutes until golden brown and crispy, breaking it into pieces. Add more butter and mix.",
+          "uses": [
+            7,
+            8
+          ],
+          "timer_minutes": 8,
+          "added": true
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Serve the beef with the sweet potatoes, cheese, pickle salad and special sauce.",
+          "uses": [
+            9
+          ],
+          "added": true
+        },
+        {
           "n": 7,
           "section": "Cook",
-          "text": "Reheat the beef and potatoes together in a pan on lpw heat or air fryer for 5 mins",
-          "uses": [],
-          "timer_minutes": 5
+          "text": "Reheat the beef and potatoes together in a pan on low heat or in the air fryer for 5 minutes.",
+          "uses": []
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -135098,10 +135202,7 @@
       "prep_minutes": 16,
       "notes": "Creator's macros per serving: 493 kcal and 50 g protein (from the caption). Servings: 4, from the caption. Salt: table salt 6 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none.",
       "image": "images/high-protein-cheese-burger-potato-bowls-only-493-calories.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video also cooks the ground beef in light butter for 6 to 8 minutes and breaks it up before serving; the steps here do not cover cooking the beef."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-spicy-honey-crispy-chicken-mac-n-cheese-only-535-calories",
@@ -135782,8 +135883,8 @@
       "steps": [
         {
           "n": 1,
-          "section": "Butter Garlic Steak Bites + Chimichurri",
-          "text": "Season the steak bites generously, i use topside beef as it's a very lean cut of beef",
+          "section": "Butter Garlic Steak Bites",
+          "text": "Cut the steak into cubes and season generously with the salt, black pepper, parsley, oregano, garlic powder, smoked paprika and olive oil. Topside is a very lean cut that works well.",
           "uses": [
             0,
             1,
@@ -135792,55 +135893,64 @@
             4,
             5,
             6,
-            7,
-            9,
-            10,
-            11,
-            12,
-            13
+            7
           ]
         },
         {
           "n": 2,
           "section": "Cheesy Mashed Potatoes",
-          "text": "Peel the potatoes then slice into equal big chunks so they cook evenly. Boil for 12-14 mins till fork tender then drain the water and mask it up till smooth",
+          "text": "Peel the potatoes and cut them into equal big chunks so they cook evenly. Boil for 12–14 minutes until fork tender, then drain and mash until smooth.",
           "uses": [
-            14,
-            17,
-            18,
-            19
+            14
           ],
           "timer_minutes": 14
         },
         {
           "n": 3,
           "section": "Cheesy Mashed Potatoes",
-          "text": "Once you added the cheese and milk, give it a good mix till the cheese is stringy and melted",
+          "text": "Add the evaporated milk, mozzarella, garlic powder, salt and pepper and mix until the cheese is stringy and melted.",
           "uses": [
-            8,
             15,
-            16
+            16,
+            17,
+            18,
+            19
           ]
         },
         {
           "n": 4,
-          "section": "Butter Garlic Steak Bites + Chimichurri",
-          "text": "Cook the steak bites on medium high for 2 mins then turn over, you should get a beautiful brown crust. Make sure you don't overcrowd the pan!",
-          "uses": [],
-          "timer_minutes": 2
+          "section": "Butter Garlic Steak Bites",
+          "text": "Cook the steak bites in light butter on medium-high for 2 minutes, then turn them over; you should get a brown crust. Don’t overcrowd the pan.",
+          "uses": [
+            8
+          ],
+          "timer_minutes": 4
         },
         {
           "n": 5,
-          "section": "Butter Garlic Steak Bites + Chimichurri",
-          "text": "When adding the chimichurri mix, lower the heat of the pan. Mix well till each piece is coated",
-          "uses": []
+          "section": "Butter Garlic Steak Bites",
+          "text": "Lower the heat and add more butter with the minced garlic, chopped parsley, chilli flakes and lemon juice. Mix until each piece is coated.",
+          "uses": [
+            9,
+            10,
+            11,
+            12
+          ]
         },
         {
           "n": 6,
+          "section": "Butter Garlic Steak Bites",
+          "text": "Serve with the cheesy mashed potatoes and finish with flaky salt.",
+          "uses": [
+            13
+          ],
+          "added": true
+        },
+        {
+          "n": 7,
           "section": "Cheesy Mashed Potatoes",
-          "text": "To reheat, just place the whole meal in a pot on low heat for 5 mins. If the mash is dry, add a little milk to revive it",
-          "uses": [],
-          "timer_minutes": 5
+          "text": "To reheat, warm the whole meal in a pot on low heat for 5 minutes. If the mash is dry, add a little milk.",
+          "uses": []
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -136331,8 +136441,8 @@
       "steps": [
         {
           "n": 1,
-          "section": "Garlic Parmesan Crusted Chicken",
-          "text": "Mix till well coated on both sides, add more seasoning if needed",
+          "section": "Garlic Parmesan Creamy Chicken",
+          "text": "Slice the chicken and season with the garlic powder, Italian herbs, salt, paprika, olive oil and parmesan. Mix until both sides are coated equally, adding more seasoning if needed.",
           "uses": [
             0,
             1,
@@ -136346,9 +136456,17 @@
         {
           "n": 2,
           "section": "Creamy Mash Potatoes",
-          "text": "Mix till smooth & fluffy, add more seasoning to taste preference",
+          "text": "Cut the potatoes into 1-inch cubes (peel them if you like) and boil for 12–14 minutes until fork tender. Drain and mash until smooth.",
           "uses": [
-            7,
+            7
+          ],
+          "timer_minutes": 14
+        },
+        {
+          "n": 3,
+          "section": "Creamy Mash Potatoes",
+          "text": "Add the butter, evaporated milk, garlic powder, salt and pepper and mix until smooth and fluffy. Add more seasoning to taste.",
+          "uses": [
             8,
             9,
             10,
@@ -136357,29 +136475,16 @@
           ]
         },
         {
-          "n": 3,
-          "section": "Garlic Parmesan Crusted Chicken",
-          "text": "When coating the chicken, make sure both sides are covered equally. Add more seasoning if needed",
-          "uses": []
-        },
-        {
           "n": 4,
-          "section": "Garlic Parmesan Crusted Chicken",
-          "text": "Cook the chicken on medium low heat for 3-4 mins, I used a non stick pan without any butter or oil. The chicken should develop a golden crust",
+          "section": "Garlic Parmesan Creamy Chicken",
+          "text": "Cook the chicken on medium-low heat for 3–4 minutes in a non-stick pan without butter or oil until it develops a golden crust. Set aside.",
           "uses": [],
           "timer_minutes": 4
         },
         {
           "n": 5,
-          "section": "Creamy Mash Potatoes",
-          "text": "You can peel the potatoes if you want. Boil for 12-14 mins till fork tender. Drain the liquid then mash it up till smooth",
-          "uses": [],
-          "timer_minutes": 14
-        },
-        {
-          "n": 6,
           "section": "Creamy Sauce",
-          "text": "Make the creamy sauce on medium low heat and stir till in bubbles and thickens",
+          "text": "In the same pan, toast the seasoning, then add the milk, cream cheese and parmesan and stir on medium-low heat until it bubbles and thickens.",
           "uses": [
             13,
             14,
@@ -136388,11 +136493,10 @@
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Creamy Sauce",
-          "text": "To reheat just place all the components in a pan for 5 mins on low heat. Store the creamy sauce separately",
-          "uses": [],
-          "timer_minutes": 5
+          "text": "To reheat, warm all the components in a pan for 5 minutes on low heat. Store the creamy sauce separately.",
+          "uses": []
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -136615,15 +136719,16 @@
             4,
             5,
             6,
-            7,
-            8
+            7
           ]
         },
         {
           "n": 3,
           "section": "Beef Marinade",
           "text": "Add a little butter to the pan before cooking the beef. Cook on high heat for 1-2 mins each side till golden brown then set aside",
-          "uses": [],
+          "uses": [
+            8
+          ],
           "timer_minutes": 2
         },
         {
@@ -136794,46 +136899,49 @@
       "steps": [
         {
           "n": 1,
-          "section": "Crispy Potatoes",
-          "text": "Season with Salt, Pepper, Smoked Paprika, Garlic, Parsley",
-          "uses": [
-            9,
-            10
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
-          "text": "Slice the beef into 1 inch cubes to preven them from drying up when cooking and allowing to get a nice crust",
+          "text": "Slice the beef into 1-inch cubes so they don’t dry out and get a nice crust, then season with the salt, black pepper, garlic powder, parsley and olive oil.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            5,
-            6,
-            7,
-            8
+            5
           ]
+        },
+        {
+          "n": 2,
+          "section": "Crispy Potatoes",
+          "text": "Slice the potatoes and season with salt, pepper, smoked paprika, garlic and parsley, plus olive oil if you like (you don’t need it if you air fry). Oven bake or air fry until crispy.",
+          "uses": [
+            9,
+            10
+          ],
+          "video_note": "The video uses oven or air fryer settings shown only on screen; the caption gives no time or temperature."
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "You can Air fry the steak bites too, for 12-15 mins at 200C",
-          "uses": [],
-          "timer_minutes": 15
+          "text": "Cook the steak bites in light butter until golden and crispy. You can also air fry them for 12–15 minutes at 200°C.",
+          "uses": [
+            6
+          ]
         },
         {
           "n": 4,
-          "section": "Crispy Potatoes",
-          "text": "If you air fry the potatoes you don't need to add olive oil",
-          "uses": []
+          "section": "Cook",
+          "text": "Add more light butter with the minced garlic and fresh parsley and mix well.",
+          "uses": [
+            7,
+            8
+          ],
+          "added": true
         },
         {
           "n": 5,
           "section": "Spicy Mayo",
-          "text": "You can use store bought spicy mayo or make your own",
+          "text": "Mix the mayo, sriracha and lemon juice to make the spicy mayo, or use store-bought. Serve with the steak bites and potatoes.",
           "uses": [
             11,
             12,
@@ -137555,6 +137663,15 @@
           "text": "Cook the beef on medium high heat for 6-8 mins, make sure most of the liquid is evaporated before adding the sauce.",
           "uses": [
             0,
+            1
+          ],
+          "timer_minutes": 8
+        },
+        {
+          "n": 2,
+          "section": "Sauce",
+          "text": "Once the sauce is added cook for another 5 mins till it turns golden brown and crispy the set aside",
+          "uses": [
             8,
             9,
             10,
@@ -137563,13 +137680,6 @@
             13,
             14
           ],
-          "timer_minutes": 8
-        },
-        {
-          "n": 2,
-          "section": "Sauce",
-          "text": "Once the sauce is added cook for another 5 mins till it turns golden brown and crispy the set aside",
-          "uses": [],
           "timer_minutes": 5
         },
         {
@@ -137577,12 +137687,6 @@
           "section": "Cook",
           "text": "Cook your egg noodles in boiling water for 5 mins (I place them in a bowl) then remove to stop the cooking process",
           "uses": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
             7
           ],
           "timer_minutes": 5
@@ -137591,7 +137695,13 @@
           "n": 4,
           "section": "Sauce",
           "text": "Cook the veggies for 5 mins till soft then add the noodles with the remaining sauce on low heat. Keep mixing till fully coated",
-          "uses": [],
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
           "timer_minutes": 5
         },
         {
@@ -138827,7 +138937,7 @@
         {
           "n": 1,
           "section": "Beef Marinade",
-          "text": "Marinate the beef for 1 hour or overnight for best flavor",
+          "text": "Slice the beef into thin strips and mix with the soy sauce, black pepper, chilli flakes, chilli powder, garlic, ginger, sesame seeds and olive oil.",
           "uses": [
             0,
             1,
@@ -138837,37 +138947,70 @@
             5,
             6,
             7,
-            8,
-            9
-          ]
+            8
+          ],
+          "added": true
         },
         {
           "n": 2,
           "section": "Beef Marinade",
-          "text": "Cook the beef for 2-3 mins on high heat each side to develop a good crust",
-          "uses": [],
-          "timer_minutes": 3
+          "text": "Marinate the beef for 1 hour or overnight for best flavor.",
+          "uses": []
         },
         {
           "n": 3,
-          "section": "Kimchi Fried Rice",
-          "text": "You can use freshly cooked jasmine rice but i recommend day old as it gives it a much better texture",
+          "section": "Beef Marinade",
+          "text": "Cook the beef in the light butter on high heat, 2–3 minutes each side, to develop a good crust. Set it aside.",
           "uses": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
-          ]
+            9
+          ],
+          "timer_minutes": 6
         },
         {
           "n": 4,
           "section": "Kimchi Fried Rice",
-          "text": "Store these meals in bulk in the fridge or freezer and it reheats perfectly in a microwave or a pan for a few mins",
+          "text": "In the same pan, cook the chopped garlic, gochujang, green onion and grated carrots for 2 minutes.",
+          "uses": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "added": true,
+          "timer_minutes": 2
+        },
+        {
+          "n": 5,
+          "section": "Kimchi Fried Rice",
+          "text": "Add the rice and mix well. You can use freshly cooked jasmine rice, but day-old rice gives a much better texture.",
+          "uses": [
+            14
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Kimchi Fried Rice",
+          "text": "Add the kimchi and kimchi juice, the extra green onion and the soy sauce, then add the cooked beef and give it a final mix.",
+          "uses": [
+            15,
+            16,
+            17
+          ],
+          "added": true
+        },
+        {
+          "n": 7,
+          "section": "Kimchi Fried Rice",
+          "text": "Garnish with sesame seeds and divide into 4 servings.",
+          "uses": [
+            18
+          ],
+          "added": true
+        },
+        {
+          "n": 8,
+          "section": "Kimchi Fried Rice",
+          "text": "Store these meals in bulk in the fridge or freezer; they reheat well in a microwave or a pan in a few minutes.",
           "uses": []
         }
       ],
@@ -138880,10 +139023,7 @@
       "prep_minutes": 13,
       "notes": "Creator's macros per serving: 494 kcal and 55 g protein (from the caption). Servings: 4, from the caption. Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: extra green onion, garnish sesame seeds.",
       "image": "images/high-protein-beef-bulgogi-kimchi-fried-rice-less-than-500-calories.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video also cooks garlic, gochujang, green onion and carrots, then stirs in the rice, kimchi, kimchi juice and soy sauce before adding the beef; the steps here are only tips and do not cover the fried rice."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "the-most-delicious-high-protein-honey-chilli-lime-chicken-only-527-cal",
@@ -139262,49 +139402,53 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Cook the Macaroni first in boiling water then remove some pasta water to use later in the recipe",
+          "text": "Cook the macaroni in boiling water first, then save some pasta water to use later.",
           "uses": [
-            2,
-            7,
-            9,
             10,
-            11
+            9
           ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Cook the onions and bell peppers for 5-6 mins till fragrant and soft before adding the beef",
+          "text": "Melt the butter and cook the garlic, onion and bell peppers for 5–6 minutes until fragrant and soft.",
           "uses": [
+            1,
+            2,
             3,
-            4,
-            5
+            4
           ],
           "timer_minutes": 6
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "You can either remove the veg when cooking the beef or make a well in the middle like shown in the video",
+          "text": "Add the beef and season with the salt, pepper, paprika and chilli flakes. You can remove the veg while the beef cooks or make a well in the middle.",
           "uses": [
             0,
-            1
-          ]
+            5
+          ],
+          "timer_minutes": 8,
+          "video_note": "The video cooks the beef about 8 minutes until golden brown."
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Make sure you cook the beef thoroughly before adding the cream cheese",
+          "text": "Make sure the beef is cooked through, then lower the heat and add the cream cheese, mozzarella, cheese slices and pasta water. Stir until creamy.",
           "uses": [
             6,
+            7,
             8
           ]
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Lower the heat once you start making it creamy",
-          "uses": []
+          "text": "Add the cooked macaroni, mix, and garnish with parsley.",
+          "uses": [
+            11
+          ],
+          "added": true
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -140812,29 +140956,34 @@
         {
           "n": 1,
           "section": "Chipotle Chicken",
-          "text": "Marinate the chicken for 30mins or overnight for best flavour!",
+          "text": "Cube the chicken and mix with the chipotle paste, garlic, honey, lime juice, salt, cumin and smoked paprika. You can use other chilli pastes if you can’t find chipotle.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            5,
-            6,
-            7
-          ],
-          "timer_minutes": 30
+            5
+          ]
         },
         {
           "n": 2,
           "section": "Chipotle Chicken",
-          "text": "You can use other chilli pastes if you can't find chipotle paste",
+          "text": "Marinate the chicken for 30 minutes or overnight for best flavour.",
           "uses": []
         },
         {
           "n": 3,
+          "section": "Chipotle Chicken",
+          "text": "Cook the pasta in advance and save some pasta water for the sauce.",
+          "uses": [
+            7
+          ]
+        },
+        {
+          "n": 4,
           "section": "Creamy Sauce",
-          "text": "When blending the sauce make sure it's not too watery, it with thicken up when adding to the heated pan",
+          "text": "Blend the milk, cream cheese, parmesan, chipotle paste, chilli flakes, salt and pasta water until smooth. Don’t make it too watery; it thickens in the hot pan.",
           "uses": [
             8,
             9,
@@ -140842,20 +140991,32 @@
             11,
             12,
             13,
-            14,
-            15
+            14
           ]
         },
         {
-          "n": 4,
-          "section": "Creamy Sauce",
-          "text": "Cook your pasta in advance so it's ready and remove pasta water to use later for the sauce",
-          "uses": []
+          "n": 5,
+          "section": "Chipotle Chicken",
+          "text": "Cook the chicken in the light butter on medium heat for 8–10 minutes until golden brown.",
+          "uses": [
+            6
+          ],
+          "added": true,
+          "timer_minutes": 10
         },
         {
-          "n": 5,
+          "n": 6,
           "section": "Creamy Sauce",
-          "text": "You can store these for 4 days and reheat in a pan or microwave when ready to eat!",
+          "text": "Add the cooked pasta and the sauce, mix well and garnish with fresh parsley.",
+          "uses": [
+            15
+          ],
+          "added": true
+        },
+        {
+          "n": 7,
+          "section": "Creamy Sauce",
+          "text": "Store for up to 4 days and reheat in a pan or microwave.",
           "uses": []
         }
       ],
@@ -140868,10 +141029,7 @@
       "prep_minutes": 13,
       "notes": "Creator's macros per serving: 533 kcal and 55 g protein (from the caption). Servings: 4, from the caption. Salt: table salt, cumin, smoked paprika 9 g; table salt 6 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: chipotle chilli flakes or regular chilli flakes, garnish with fresh parsley.",
       "image": "images/high-protein-creamy-spicy-chipotle-chicken-pasta-only-533-calories.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video also cooks the chicken in butter for 8 to 10 minutes, then mixes in the cooked pasta and the blended sauce; the steps here are only tips and do not cover this."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-creamy-tuscan-chicken-meal-prep-only-502-calories",
@@ -141422,7 +141580,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Marinate the chicken for 30 mins or overnight for best flavour",
+          "text": "Season the chicken with the garlic, oregano, paprika, onion powder, salt, pepper and peri peri marinade. You can use all breast or all thighs; mixing gives extra flavour. Trim some fat from the thighs.",
           "uses": [
             0,
             1,
@@ -141430,42 +141588,43 @@
             3,
             4,
             5,
-            6,
-            7,
-            8
-          ],
-          "timer_minutes": 30
+            6
+          ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "You can use all chicken breast or thighs, i chose to mix to have extra flavour",
+          "text": "Marinate the chicken for 30 minutes or overnight for best flavour.",
           "uses": []
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Make sure yoo trim some of the fat from the chicken thighs",
-          "uses": []
+          "text": "Cook the chicken in light butter on medium-high heat for 4–5 minutes each side until you get a nice char.",
+          "uses": [
+            7
+          ],
+          "timer_minutes": 10
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "Cook the chicken on medium high heat for 4-5mins each side till you get a nice char",
-          "uses": [],
-          "timer_minutes": 5
+          "text": "Let the chicken rest for 5 minutes before chopping into cubes.",
+          "uses": []
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "Make sure you let the chicken rest for 5 mins before chopping into cubes",
-          "uses": [],
-          "timer_minutes": 5
+          "text": "Cook the macaroni.",
+          "uses": [
+            8
+          ],
+          "added": true
         },
         {
           "n": 6,
           "section": "Creamy Peri Peri Cheese Sauce",
-          "text": "When making the sauce, add everything on low heat so the milk and cheese doesn't split",
+          "text": "On low heat so the milk and cheese don’t split, cook the onion and tomato paste, then add the milk, cream cheese, cheddar, peri peri sauce and pasta water.",
           "uses": [
             9,
             10,
@@ -141473,16 +141632,17 @@
             12,
             13,
             14,
-            15,
-            16
+            15
           ],
-          "video_note": "The video cooks the chopped onion and tomato paste for about 5 minutes before adding the milk, cream cheese and cheddar."
+          "video_note": "The video cooks the chopped onion and tomato paste for about 5 minutes before adding the milk and cheeses."
         },
         {
           "n": 7,
           "section": "Creamy Peri Peri Cheese Sauce",
-          "text": "Mix everything till creamy and cheesy then remove from the heat and add the cooked macaroni",
-          "uses": []
+          "text": "Mix until creamy and cheesy, then remove from the heat, add the cooked macaroni and garnish with parsley.",
+          "uses": [
+            16
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -141624,66 +141784,60 @@
       "steps": [
         {
           "n": 1,
-          "section": "Serve with",
-          "text": "Season with Mixed Herbs, Salt, Chilli Flakes",
-          "uses": [
-            5,
-            13
-          ]
-        },
-        {
-          "n": 2,
           "section": "Cook",
-          "text": "Cut the steaks into thin strips, to allow the beef to stay tender when cooking",
+          "text": "Cut the steak into thin strips so the beef stays tender, and season with the salt, black pepper, garlic powder, paprika, chilli flakes and olive oil.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            6,
-            7
+            5,
+            6
           ]
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Marinate for 30 minutes or more for better flavour.",
+          "uses": []
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Marinate for 30mins or more for better flavour!",
-          "uses": [],
-          "timer_minutes": 30
-        },
-        {
-          "n": 4,
-          "section": "Cook",
-          "text": "Cook on high heat for 5-6 mins to allow a golden brown colour for more flavour",
-          "uses": [],
+          "text": "Cook the beef in the light butter on high heat for 5–6 minutes until golden brown.",
+          "uses": [
+            7
+          ],
           "timer_minutes": 6
         },
         {
-          "n": 5,
-          "section": "Cook",
-          "text": "Make sure you lower the heat before adding the milk and the rest of the ingredients",
+          "n": 4,
+          "section": "Creamy Sauce",
+          "text": "Lower the heat, then add the milk, cream cheese, parmesan and the extra salt, pepper and garlic powder. Mix until melted and smooth.",
           "uses": [
-            8
+            8,
+            9,
+            10,
+            11
           ]
+        },
+        {
+          "n": 5,
+          "section": "Creamy Sauce",
+          "text": "Add the spinach and let it simmer and thicken for 5–8 minutes.",
+          "uses": [
+            12
+          ],
+          "timer_minutes": 8
         },
         {
           "n": 6,
-          "section": "Creamy Sauce",
-          "text": "Mix everything till melted and smooth then add spinach",
+          "section": "Serve with",
+          "text": "Serve with the rice seasoned with mixed herbs, salt and chilli flakes.",
           "uses": [
-            9,
-            10,
-            11,
-            12
+            13
           ]
-        },
-        {
-          "n": 7,
-          "section": "Creamy Sauce",
-          "text": "Let this simmer and thicken for 5-8 mins",
-          "uses": [],
-          "timer_minutes": 8
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -141817,50 +141971,66 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Season with 1 tsp Salt & Pepper",
+          "text": "Cut the steak into cubes and season with the garlic, 1 tsp salt and pepper, parsley and olive oil.",
           "uses": [
+            0,
             1,
             2,
             3,
             4,
-            5,
-            6
+            5
           ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Marinate the steak for 30mins for extra flavor",
-          "uses": [
-            0
-          ],
-          "timer_minutes": 30
+          "text": "Marinate the steak for 30 minutes for extra flavor. Quick tip: add 1 tsp baking soda to the steak to tenderise it.",
+          "uses": []
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Quick tip - Add 1 tsp baking soda to the steak to tenderise it",
-          "uses": []
-        },
-        {
-          "n": 4,
-          "section": "Cook",
-          "text": "Make sure the sweet potatoes are evenly well seasoned",
+          "text": "Season the sweet potato cubes evenly with the parsley, smoked paprika and garlic, then oven bake or air fry until tender.",
           "uses": [
             7,
             8,
             9,
-            10,
-            11,
-            12
+            10
           ]
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Cook the steak bites in the light butter for about 6 minutes until golden brown.",
+          "uses": [
+            6
+          ],
+          "added": true,
+          "timer_minutes": 6
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "To reheat, warm up in the microwave or better in a pan for 3-5 mins",
-          "uses": [],
-          "timer_minutes": 5
+          "text": "Add fresh parsley and the cooked sweet potato, then add the cheddar and cover until it melts.",
+          "uses": [
+            11
+          ],
+          "added": true
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Garnish with fresh parsley and chilli flakes and divide into portions.",
+          "uses": [
+            12
+          ],
+          "added": true
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "To reheat, warm in the microwave or, better, in a pan for 3–5 minutes.",
+          "uses": []
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -141874,7 +142044,7 @@
       "image": "images/high-protein-cheesy-garlic-steak-and-sweet-potato-bites-only-507-calor.jpg",
       "video_checked": "2026-12-11",
       "video_notes": [
-        "The video cooks the steak bites in butter about 6 minutes, adds the cooked sweet potato, then the cheese, and covers until it melts; the steps here are only tips and do not cover this."
+        "The video's sweet potato is oven baked or air fried using settings shown only on screen; the caption gives no time or temperature."
       ]
     },
     {
@@ -142860,7 +143030,6 @@
             2,
             3,
             4,
-            6,
             7,
             8,
             9
@@ -142872,7 +143041,8 @@
           "section": "Cook",
           "text": "Bake the fries in the oven for 25mins at 210C or",
           "uses": [
-            5
+            5,
+            6
           ],
           "timer_minutes": 25
         },
@@ -142921,9 +143091,9 @@
         {
           "section": "Ingredients",
           "qty": 1.0,
-          "unit": "each",
-          "grams": null,
-          "item": "tbps oregano",
+          "unit": "tbsp",
+          "grams": 3.0,
+          "item": "oregano",
           "note": ""
         },
         {
@@ -143067,55 +143237,70 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Cook on high heat for 3-4 mins each side till golden brown",
+          "text": "Cube the chicken and mix with the oregano, cumin, paprika, chilli powder, garlic powder, salt, olive oil and lemon juice.",
           "uses": [
+            0,
             1,
+            2,
+            3,
             4,
+            5,
+            6,
             7,
-            8,
-            10,
-            11,
-            13,
-            14,
-            16,
-            18
+            8
           ],
-          "timer_minutes": 4
+          "added": true
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Season with Turmeric, Cumin, Paprika, Garlic, Salt",
-          "uses": [
-            2,
-            3,
-            5,
-            6,
-            12,
-            15,
-            17
-          ]
+          "text": "Cook on high heat for 3–4 minutes each side until golden brown.",
+          "uses": [],
+          "timer_minutes": 8
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Add water then bring to a boil then simmer on low heat for 8-10 mins till fully cooked",
-          "uses": [],
-          "timer_minutes": 10
+          "text": "Mix the yogurt, mayo, garlic, coriander, cumin, salt, pepper and lemon juice until smooth to make the garlic sauce.",
+          "uses": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "added": true
         },
         {
           "n": 4,
           "section": "Cook",
-          "text": "When reheating the meal prep, i would put the sauce and lettuce seperately then heat the rice and chicken in a microwave",
-          "uses": [
-            0,
-            9
-          ]
+          "text": "For the rice, season with turmeric, cumin, paprika, garlic and salt.",
+          "uses": [],
+          "video_note": "The caption lists no rice, water or turmeric amounts for the golden rice."
         },
         {
           "n": 5,
           "section": "Cook",
-          "text": "You can store the sauces in little containers in the meal prep box",
+          "text": "Add water, bring to a boil, then simmer on low heat for 8–10 minutes until fully cooked.",
+          "uses": [],
+          "timer_minutes": 10
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Serve with shredded lettuce, chopped tomatoes and coriander. When reheating, keep the sauce and lettuce separate and microwave the rice and chicken.",
+          "uses": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "You can store the sauces in little containers in the meal prep box.",
           "uses": []
         }
       ],
@@ -143545,7 +143730,7 @@
         {
           "n": 1,
           "section": "Creamy Sauce",
-          "text": "Make sure you let the tomato mix cooldown before adding in the blender and blending",
+          "text": "Heat the olive oil and cook the garlic, tomato and bell pepper with the Italian herbs, paprika, salt and pepper until soft.",
           "uses": [
             7,
             8,
@@ -143553,31 +143738,52 @@
             10,
             11,
             12,
-            13,
+            13
+          ],
+          "added": true,
+          "timer_minutes": 5,
+          "video_note": "The video cooks this for about 5 minutes; the caption gives no time."
+        },
+        {
+          "n": 2,
+          "section": "Creamy Sauce",
+          "text": "Let the tomato mix cool down, then blend it with the cream cheese and pasta water until smooth.",
+          "uses": [
             14,
             15
           ]
         },
         {
-          "n": 2,
+          "n": 3,
           "section": "Cook",
-          "text": "Cook the beef on medium high heat to get some colour, break it up with a spatula into smaller pieces",
+          "text": "Cook the beef with the Italian herbs, paprika, salt, pepper and olive oil on medium-high heat to get some colour, breaking it into smaller pieces with a spatula.",
           "uses": [
             0,
-            1,
             2,
             3,
             4,
-            5,
-            6
-          ]
+            5
+          ],
+          "timer_minutes": 8,
+          "video_note": "The video cooks the beef for about 8 minutes; the caption gives no time."
         },
         {
-          "n": 3,
+          "n": 4,
           "section": "Creamy Sauce",
-          "text": "After addind the pasta and the sauce to the pan, let it simmer for 2 mins for the sauce to thicken slightly",
-          "uses": [],
+          "text": "Add the cooked pasta and the sauce to the pan and let it simmer for 2 minutes so the sauce thickens slightly.",
+          "uses": [
+            1
+          ],
           "timer_minutes": 2
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Garnish with parsley and parmesan.",
+          "uses": [
+            6
+          ],
+          "added": true
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -143589,10 +143795,7 @@
       "prep_minutes": 13,
       "notes": "Creator's macros per serving: 477 kcal and 47 g protein (from the caption). Servings: 4, from the caption. Salt: table salt & pepper 6 g; table salt & pepper 6 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: garnish parsley & parmesan cheese.",
       "image": "images/high-protein-creamy-garlic-beef-pasta-only-477-calories-per-serving.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video cooks the garlic, tomato and bell pepper for about 5 minutes before blending, and the beef for about 8 minutes; the steps don't give these times."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-crispy-salmon-fried-rice-meal-prep",
@@ -144197,7 +144400,7 @@
         {
           "n": 2,
           "section": "Cook",
-          "text": "When you add the uncooked rice, let it toast with the spices for 1-2 mins to enhance flavours",
+          "text": "Cook the onion and bell pepper for 2 minutes, then add the black beans, rice and the same seasoning.",
           "uses": [
             9,
             10,
@@ -144205,10 +144408,17 @@
             12,
             13
           ],
+          "added": true,
           "timer_minutes": 2
         },
         {
           "n": 3,
+          "section": "Cook",
+          "text": "When you add the uncooked rice, let it toast with the spices for 1–2 minutes to enhance the flavours.",
+          "uses": []
+        },
+        {
+          "n": 4,
           "section": "Cook",
           "text": "After adding the water, mix well then cover and simmer on low heat for 12-15 mins. Stir halfway to prevent the rice from sticking to the bottom of the pan",
           "uses": [
@@ -144217,7 +144427,7 @@
           "timer_minutes": 15
         },
         {
-          "n": 4,
+          "n": 5,
           "section": "Cook",
           "text": "Add the chicken and mix in with coriander",
           "uses": [
@@ -144867,36 +145077,53 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "When seasoning the chicken make sure you cover both sides evenly",
+          "text": "Slice the chicken and season both sides evenly with the Italian herbs, paprika, garlic powder, salt, pepper and olive oil.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            5,
-            6,
-            7
+            5
           ]
         },
         {
           "n": 2,
-          "section": "Cook",
-          "text": "Cook the chicken on medium low heat for 3-4 mins on each side. You don't want the seasoning to burn",
-          "uses": [],
-          "timer_minutes": 4
-        },
-        {
-          "n": 3,
           "section": "Alfredo Sauce",
-          "text": "When adding the alfredo sauce to the pan, make sure the heat is on low. Stir gently till it thickens then add the cooked pasta",
+          "text": "Blend the milk, cream cheese, parmesan, Italian herbs, salt, pepper and pasta water until smooth to make the Alfredo sauce.",
           "uses": [
             8,
             9,
             10,
             11,
             12
-          ]
+          ],
+          "added": true
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Cook the chicken on medium-low heat for 3–4 minutes on each side so the seasoning doesn’t burn, then set it aside.",
+          "uses": [],
+          "timer_minutes": 8
+        },
+        {
+          "n": 4,
+          "section": "Alfredo Sauce",
+          "text": "With the heat on low, add the Alfredo sauce to the pan and stir gently until it thickens, then add the cooked pasta.",
+          "uses": [
+            6
+          ],
+          "video_note": "The video cooks chopped garlic and onion for about a minute before adding the sauce; the caption doesn’t list them."
+        },
+        {
+          "n": 5,
+          "section": "Alfredo Sauce",
+          "text": "Garnish with parsley and divide into 4 servings.",
+          "uses": [
+            7
+          ],
+          "added": true
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -144908,10 +145135,7 @@
       "prep_minutes": 13,
       "notes": "Creator's macros per serving: 511 kcal and 51 g protein (from the caption). Servings: 4, from the caption. Salt: table salt & pepper 6 g; italian herbs , table salt, pepper 6 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: garnish with parsley.",
       "image": "images/high-protein-creamy-chicken-alfredo-meal-prep-only-500-calories.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video cooks chopped garlic and onion for about a minute before adding the Alfredo sauce; the caption doesn't list them."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-creamy-butter-chicken-pasta-only-422-calories",
@@ -145058,59 +145282,70 @@
       "steps": [
         {
           "n": 1,
+          "section": "For the Chicken Marinade",
+          "text": "Mix the chicken with the garlic powder, paprika, chilli powder, turmeric, garam masala, lemon juice and yogurt.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "added": true
+        },
+        {
+          "n": 2,
           "section": "For the Pasta",
-          "text": "Boil for 8 mins",
+          "text": "Boil the penne for 8 minutes.",
           "uses": [
             9
           ],
           "timer_minutes": 8
         },
         {
-          "n": 2,
+          "n": 3,
           "section": "For the Butter Chicken Sauce",
-          "text": "Season again with paprika, cumin, turmeric, chilli powder, salt, garlic, garam masala",
+          "text": "Cook the onion in the light butter for about 5 minutes, then add the tomatoes (fresh tomatoes give a better flavour and a less acidic taste than canned), the same spices, the cashews and the yogurt. You can use cream cheese instead of yogurt.",
           "uses": [
-            1,
-            2,
-            3,
-            4,
-            5,
             10,
             11,
             12,
             13,
-            14,
-            15
-          ]
-        },
-        {
-          "n": 3,
-          "section": "For the Butter Chicken Sauce",
-          "text": "Cook the chicken for 3-4 mins on medium high heat till golden brown then lower the heat when adding the sauce and pasta",
-          "uses": [],
-          "timer_minutes": 4
+            14
+          ],
+          "timer_minutes": 5
         },
         {
           "n": 4,
           "section": "For the Butter Chicken Sauce",
-          "text": "You can use cream cheese instead of yogurt for the sauce",
-          "uses": []
+          "text": "Blend the sauce with the pasta water until completely smooth.",
+          "uses": [
+            15
+          ],
+          "added": true
         },
         {
           "n": 5,
-          "section": "For the Chicken Marinade",
-          "text": "Using fresh tomatoes instead of canned give a better flavour and less acidic taste",
-          "uses": [
-            0,
-            6,
-            7,
-            8
-          ]
+          "section": "For the Butter Chicken Sauce",
+          "text": "Season again with paprika, cumin, turmeric, chilli powder, salt, garlic and garam masala.",
+          "uses": []
         },
         {
           "n": 6,
+          "section": "For the Butter Chicken Sauce",
+          "text": "Cook the chicken in the olive oil or cooking spray for 3–4 minutes on medium-high heat until golden brown, then lower the heat and add the sauce and pasta.",
+          "uses": [
+            8
+          ],
+          "timer_minutes": 4
+        },
+        {
+          "n": 7,
           "section": "For the Chicken Marinade",
-          "text": "You can freeze these meals for weeks and reheat in a microwave or a pan, they last 4-5 days in the fridge",
+          "text": "You can freeze these meals for weeks and reheat in a microwave or a pan; they last 4–5 days in the fridge.",
           "uses": []
         }
       ],
@@ -145123,10 +145358,7 @@
       "prep_minutes": 16,
       "notes": "Creator's macros per serving: 422 kcal and 41 g protein (from the caption). Servings: 4, from the caption. Prep and cook times are this book's estimates; the caption gives none.",
       "image": "images/high-protein-creamy-butter-chicken-pasta-only-422-calories.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video cooks the onion in butter for about 5 minutes, then adds tomatoes, spices, cashews and yogurt and blends it into the sauce; the steps don't describe making the sauce."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "most-delicious-healthy-breakfast-crispy-potatoes-and-creamy-scrambled",
@@ -145656,16 +145888,7 @@
           "section": "Noodles + Sauce",
           "text": "Cook the noodles according to pack instructions - I simmered in boiling water for 4-5 mins",
           "uses": [
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16
+            7
           ],
           "timer_minutes": 5
         },
@@ -145673,13 +145896,24 @@
           "n": 3,
           "section": "Chicken Marinade",
           "text": "Slice all your vegetables before cooking the chicken to save time and to make it easy",
-          "uses": []
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
         },
         {
           "n": 4,
           "section": "Noodles + Sauce",
           "text": "You can add extra soy sauce or oyster sauce after mixing in the cooked noodles if the colours aren't dark enough",
-          "uses": []
+          "uses": [
+            13,
+            14,
+            15,
+            16
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
