@@ -1093,7 +1093,8 @@
           "uses": [
             11
           ],
-          "timer_minutes": 23
+          "timer_minutes": 23,
+          "video_note": "The video's on-screen text bakes the chicken at 200°C / 390°F for 25–28 minutes; this recipe uses 23 minutes plus a broil."
         },
         {
           "n": 5,
@@ -1111,7 +1112,8 @@
             17,
             18
           ],
-          "timer_minutes": 15
+          "timer_minutes": 15,
+          "video_note": "The video's on-screen text roasts the corn at 180°C / 370°F for 15–18 minutes."
         },
         {
           "n": 7,
@@ -1149,6 +1151,7 @@
       "notes": "Jalal already lists most amounts in grams and gives 637 calories, 57 g protein, 55 g carbs, and 21 g fat per serving; those macros are not estimated. Final cook plan is the 6-portion Street Corn-only playbook from 2026-11-15. Chicken salt is 15 g by weight (any type). Spoon equivalents: 2.5 tsp table, about 3 tsp Morton kosher, or about 5 tsp Diamond Crystal kosher. Table salt is fine for the rice (1/2 tsp / 3 g). If the corn and onion accidentally go into the dressing raw instead of getting roasted first, the salad is still good — canned corn is already cooked. You'll miss some char; 1 to 2 g smoked paprika or a little extra Tajín helps, or you can sear the strained corn in a dry pan on high for 5 minutes. The salad tastes better after a few hours in the fridge and keeps about 3 to 4 days. If you forget the corn's 5 g paprika and 6 g garlic powder, stir them into the salad (start with half, then taste). The 7 g onion powder belongs on the chicken, not the corn.",
       "source": "Jalal's Street Corn Chicken Bowls, Instagram reel",
       "image": "images/street-corn-chicken-bowls.jpg",
+      "video_checked": "2026-12-11",
       "url": "https://www.instagram.com/reel/Dc6V36LqGnV/"
     },
     {
@@ -13084,28 +13087,35 @@
           "section": "Place the chuck or blade roast into a large Dutch oven or heavy oven-safe pot.",
           "text": "Place the chuck or blade roast into a large Dutch oven or heavy oven-safe pot.",
           "uses": [
-            0,
+            0
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Place the chuck or blade roast into a large Dutch oven or heavy oven-safe pot.",
+          "text": "Add the grated apple, gochujang, onion, garlic, ginger, honey, apple cider vinegar, beef broth, soy sauce and kimchi to the pot.",
+          "uses": [
             1,
             2,
             3,
             4,
             5,
             6,
-            7
-          ]
-        },
-        {
-          "n": 3,
-          "section": "Cover the Dutch oven with a tight-fitting lid and place it in the oven. Cook for 4 hours, undisturbed, until the beef is very tender.",
-          "text": "Cover the Dutch oven with a tight-fitting lid and place it in the oven. Cook for 4 hours, undisturbed, until the beef is very tender.",
-          "uses": [
+            7,
             8,
             9,
             10
-          ]
+          ],
+          "added": true
         },
         {
           "n": 4,
+          "section": "Cover the Dutch oven with a tight-fitting lid and place it in the oven. Cook for 4 hours, undisturbed, until the beef is very tender.",
+          "text": "Cover the Dutch oven with a tight-fitting lid and place it in the oven. Cook for 4 hours, undisturbed, until the beef is very tender.",
+          "uses": []
+        },
+        {
+          "n": 5,
           "section": "Remove the pot from the oven. Using two forks, shred the beef directly in the pot, mixing it back into the cooking liquid so it stays moist and flavorful.",
           "text": "Remove the pot from the oven. Using two forks, shred the beef directly in the pot, mixing it back into the cooking liquid so it stays moist and flavorful.",
           "uses": []
@@ -14420,7 +14430,8 @@
       "notes": "Servings are not stated in the post; 12 slices is this book's estimate. Gram weights are the creator's where given; cups/tsp for flour and spices are standard conversions. Salt: caption says \"1 teaspoon salt\" with no type, so this book assumes table salt, 6 g. The split-batter step is described only as \"Split the batter then add\". Macros are estimated from USDA-ish values.",
       "source": "Instagram reel by @sendnoods",
       "image": "images/pumpkin-chai-latte-loaf.jpg",
-      "url": "https://www.instagram.com/reel/DeIvcChuf9m/"
+      "url": "https://www.instagram.com/reel/DeIvcChuf9m/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "kadai-paneer",
@@ -16892,7 +16903,8 @@
       "notes": "Sibling of the book's \"Loaf Pan Chicken\" from the same creator, with a different spice mix (no tomato paste). Salt: \"3–4 pinches of salt\" with no type or measure, so table salt and no gram amount. Keeps 4–5 days in the fridge. Servings not stated; 6 is this book's estimate. Macros estimated from USDA-ish values.",
       "source": "Instagram reel by @shredhappens",
       "image": "images/loaf-pan-chicken-shawarma.jpg",
-      "url": "https://www.instagram.com/reel/C2yTnDMuaRk/"
+      "url": "https://www.instagram.com/reel/C2yTnDMuaRk/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "no-bread-semolina-sandwich",
@@ -17280,7 +17292,8 @@
       "notes": "No salt in this recipe. Macros estimated with plain whole-milk yogurt and 1 tbsp honey; Greek yogurt adds about 8 g protein.",
       "source": "Instagram reel by @pov_homecook",
       "image": "images/quick-overnight-oats.jpg",
-      "url": "https://www.instagram.com/reel/DCQpwtKOBRx/"
+      "url": "https://www.instagram.com/reel/DCQpwtKOBRx/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "turkish-ezme",
@@ -17459,7 +17472,8 @@
       "notes": "Recipe from the creator's blog (Unicorns in the Kitchen), linked in the reel caption. Macros are the blog's: 87 kcal, 2 g protein per serving. Salt: kosher salt; this book uses Diamond Crystal, 2.8 g. Keeps 4 days in the fridge; do not freeze. Canned tomatoes will not work.",
       "source": "Instagram reel by @unicornsinthekitchen (Shadi); recipe from the creator's blog, https://www.unicornsinthekitchen.com/turkish-ezme-recipe/",
       "image": "images/turkish-ezme.jpg",
-      "url": "https://www.instagram.com/reel/Ddo54PWO-Yb/"
+      "url": "https://www.instagram.com/reel/Ddo54PWO-Yb/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "no-masala-moong-dal-khichdi",
@@ -19496,7 +19510,8 @@
       "notes": "Makes about 2–3 servings. The caption gives ingredients and the times (23 minutes on low, steam 3–5) but no step-by-step; the step order here is inferred from the ingredient list and those times, so check the reel if anything looks off. Salt: optional \"1–2 shakes\" with no type, so table salt; soy carries the seasoning. Macros estimated assuming a 250 g thigh.",
       "source": "Instagram reel by @mitamo.kitchen",
       "image": "images/japanese-chicken-green-onion-rice.jpg",
-      "url": "https://www.instagram.com/reel/DZwQ3B9RfB6/"
+      "url": "https://www.instagram.com/reel/DZwQ3B9RfB6/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "chipotle-al-pastor-chicken",
@@ -20054,7 +20069,8 @@
       "notes": "Creator's macros: 703 kcal, 53 g protein, 23 g fat, 67 g carbs per serving; serves 2. From his \"50/30 Noodles\" series (50 g+ protein in under 30 minutes). Salt: only salted noodle water, no amount or type given.",
       "source": "Instagram reel by @finntonry (Finn)",
       "image": "images/cumin-lamb-tofu-noodles.jpg",
-      "url": "https://www.instagram.com/reel/DZj1aa1OxYj/"
+      "url": "https://www.instagram.com/reel/DZj1aa1OxYj/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "crispy-air-fryer-pakora",
@@ -20476,7 +20492,8 @@
       "notes": "Creator's macros: 706 kcal, 52 g protein, 23 g fat, 70 g carbs per serving; serves 2. The method also adds \"sugar\" to the beef, but the only sugar listed is in the noodle sauce. Salt: only salted noodle water, no amount or type given.",
       "source": "Instagram reel by @finntonry (Finn)",
       "image": "images/dandan-ish-noodles.jpg",
-      "url": "https://www.instagram.com/reel/DZR5u-fuUp3/"
+      "url": "https://www.instagram.com/reel/DZR5u-fuUp3/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "dhaba-style-paneer-masala",
@@ -20977,7 +20994,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 2 is this book's estimate. Salt: table salt & pepper (to taste).",
       "source": "Instagram reel by @cookwithmrdots",
       "image": "images/air-fried-chicken-malai-tikka.jpg",
-      "url": "https://www.instagram.com/reel/DY4JZNET4Yo/"
+      "url": "https://www.instagram.com/reel/DY4JZNET4Yo/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "kesar-badam-milk",
@@ -21693,7 +21711,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: table salt 6 g.",
       "source": "Instagram reel by @chefsougata",
       "image": "images/viral-10-minute-paneer-makhani.jpg",
-      "url": "https://www.instagram.com/reel/DYofI7wylPt/"
+      "url": "https://www.instagram.com/reel/DYofI7wylPt/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "blender-condensed-milk",
@@ -23223,7 +23242,8 @@
       "notes": "Creator's macros: about 270 kcal and 20 g protein per serving. Salt: table salt (to taste).",
       "source": "Instagram reel by @stealth_health_life",
       "image": "images/black-bean-quesadillas.jpg",
-      "url": "https://www.instagram.com/reel/DXUmkD4EYNf/"
+      "url": "https://www.instagram.com/reel/DXUmkD4EYNf/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "korean-popcorn-chicken",
@@ -23496,7 +23516,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 5 is this book's estimate. Salt: table salt 4.5 g.",
       "source": "Instagram reel by @thecontrarianmoney",
       "image": "images/korean-popcorn-chicken.jpg",
-      "url": "https://www.instagram.com/reel/DVt39H3kvZ0/"
+      "url": "https://www.instagram.com/reel/DVt39H3kvZ0/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "coconut-milk-fish-curry",
@@ -23704,7 +23725,8 @@
       "notes": "Creator's macros: about 300 kcal and 32 g protein per serving. Salt: chicken stock cube (if using zero table salt then later season with salt) (to taste).",
       "source": "Instagram reel by @aathirasethumadhavan",
       "image": "images/coconut-milk-fish-curry.jpg",
-      "url": "https://www.instagram.com/reel/DVNXb2XieJc/"
+      "url": "https://www.instagram.com/reel/DVNXb2XieJc/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "firecracker-chicken-popcorn",
@@ -25133,17 +25155,6 @@
       "steps": [
         {
           "n": 1,
-          "section": "Prep",
-          "text": "For the sheera (syrup): grab 1 cup (200 g) sugar, 1 cup (237 g) water, 1/4 tsp (0.6 g) cardamom, and 1 tsp (4.9 g) rose water.",
-          "uses": [
-            6,
-            9,
-            11,
-            12
-          ]
-        },
-        {
-          "n": 2,
           "section": "Sheera",
           "text": "Make the sheera first: boil the 1 cup (200 g) sugar and 1 cup (237 g) water for 5–6 minutes, until slightly sticky.",
           "uses": [
@@ -25153,7 +25164,7 @@
           "timer_minutes": 6
         },
         {
-          "n": 3,
+          "n": 2,
           "section": "Sheera",
           "text": "Stir in the 1/4 tsp cardamom, 1 tsp rose water, and saffron if using. Set aside.",
           "uses": [
@@ -25164,17 +25175,17 @@
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Batter",
           "text": "Preheat the oven to 170°C (338°F). Whisk the 1/2 cup (122 g) yogurt, 1/2 cup (100 g) sugar, and 1/4 cup (57 g) ghee or melted butter until smooth.",
           "uses": [
             5,
-            7,
-            10
+            6,
+            7
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Batter",
           "text": "Add the 1 cup (244 g) milk powder, 1/2 cup (62 g) flour, 1 tsp baking powder, 1/4 tsp baking soda, and 1/4 tsp cardamom powder.",
           "uses": [
@@ -25186,23 +25197,23 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Batter",
           "text": "Add the 1/4 cup (61 g) milk gradually to make a thick but pourable batter, like pancake batter. Stir in 1 tsp rose water.",
           "uses": [
             8,
-            13
+            9
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "section": "Bake",
           "text": "Pour the batter into the pan and tap the pan gently. Bake 30–35 minutes, until a toothpick comes out clean.",
           "uses": [],
           "timer_minutes": 32
         },
         {
-          "n": 8,
+          "n": 7,
           "section": "Finish",
           "text": "Soak the cake with the sheera. Let it absorb and rest at least 1 hour.",
           "uses": [],
@@ -26086,7 +26097,8 @@
       "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (286 g) are left out. Salt: Small pinch of table salt (to taste). Servings: 6 (the caption gives no yield; about one glass each).",
       "source": "Instagram reel by @billandyallison",
       "image": "images/jamaican-irish-moss-drink.jpg",
-      "url": "https://www.instagram.com/reel/DUTFdTXCOPX/"
+      "url": "https://www.instagram.com/reel/DUTFdTXCOPX/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "jam-buttered-toast-cookies",
@@ -26312,7 +26324,8 @@
       "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (182 g) are left out; these have no weight in the source and are left out: slices sourdough, toasted, yolk. Servings are not stated in the post; 7 is this book's estimate. Salt: salted butter 14 g; cold unsalted butter 50 g.",
       "source": "Instagram reel by @lungisalwaysbaking",
       "image": "images/jam-buttered-toast-cookies.jpg",
-      "url": "https://www.instagram.com/reel/DTqVg_PDdxa/"
+      "url": "https://www.instagram.com/reel/DTqVg_PDdxa/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "jamaican-carrot-juice-with-guinness",
@@ -26463,7 +26476,8 @@
       "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (331 g) are left out; these have no weight in the source and are left out: can condensed milk. Salt: Small pinch of table salt (to taste). Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @billandyallison",
       "image": "images/jamaican-carrot-juice-with-guinness.jpg",
-      "url": "https://www.instagram.com/reel/DTiBcScjTK_/"
+      "url": "https://www.instagram.com/reel/DTiBcScjTK_/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "cottage-cheese-egg-bites",
@@ -26793,7 +26807,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Ramen Bricks (instant, discard flavour packets), Bok Choy. Salt: none listed in the source. Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @caillincooks",
       "image": "images/dump-bake-spicy-peanut-ramen.jpg",
-      "url": "https://www.instagram.com/reel/DMmqaVqJIvX/"
+      "url": "https://www.instagram.com/reel/DMmqaVqJIvX/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "apple-pie-cinnamon-roll-casserole",
@@ -28186,44 +28201,37 @@
       "steps": [
         {
           "n": 1,
-          "section": "Prep",
-          "text": "For the masala, grab 8.8 oz (250 g) shallots, 1 tbsp Kashmiri chilli powder, 1/4 tsp turmeric, 1 tsp coriander powder, curry leaves (amount not given), 1/2 tsp garam masala, a pinch of sugar, 2 tbsp coconut chips, and table salt to taste.",
+          "section": "Cook",
+          "text": "Coat the 1.1 lb (500 g) prawns with the marinade masalas (2 tbsp Kashmiri chilli powder, 1 tsp crushed pepper, 1 heaping tsp ginger-garlic paste, 1 tsp fennel powder, 1/4 tsp turmeric, 1 tsp lime juice or vinegar, and salt). Rest 20 minutes, then fry in coconut oil.",
           "uses": [
+            0,
             1,
+            2,
+            3,
+            4,
             5,
-            7,
+            6,
+            7
+          ],
+          "timer_minutes": 20
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Cook the shallots, curry leaves and masala spices (Kashmiri chilli powder, turmeric, coriander powder, garam masala), a pinch of sugar, the coconut chips and salt in the coconut oil left after frying the prawns. Add the fried prawns and finish with 1 tsp lime juice for more sourness.",
+          "uses": [
             8,
+            9,
             10,
             11,
             12,
             13,
             14,
-            15
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Cook",
-          "text": "Coat the 1.1 lb (500 g) prawns with the marinade masalas (2 tbsp Kashmiri chilli powder, 1 tsp crushed pepper, 1 heaping tsp ginger-garlic paste, 1 tsp fennel powder, 1/4 tsp turmeric, 1 tsp lime juice or vinegar, and salt). Rest 20 minutes, then fry in coconut oil.",
-          "uses": [
-            0,
-            2,
-            3,
-            4,
-            6,
-            9,
+            15,
             16,
             17
           ],
-          "timer_minutes": 20
-        },
-        {
-          "n": 3,
-          "section": "Cook",
-          "text": "The source lists the masala ingredients above and says to use the coconut oil left after frying the prawns, then finish with 1 tsp lime juice for more sourness, but it does not spell out the masala cooking steps.",
-          "uses": [
-            0
-          ]
+          "added": true
         }
       ],
       "calories_per_serving": 165,
@@ -28232,7 +28240,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: none listed in the source. Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @foodie_mom13",
       "image": "images/kerala-style-prawn-roast-chemmeen-roast.jpg",
-      "url": "https://www.instagram.com/reel/DHxwe99y6ad/"
+      "url": "https://www.instagram.com/reel/DHxwe99y6ad/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "greek-biftekia-burgers",
@@ -28964,62 +28973,20 @@
       "steps": [
         {
           "n": 1,
-          "section": "Prep",
-          "text": "For the meatballs, grab 1 lb (454 g) ground turkey, 1/3 cup (53 g) red onion, 1/4 cup (27 g) seasoned breadcrumbs, 1/3 cup (75 g) cottage cheese, 4 cloves (16 g) garlic, and 1 egg.",
+          "section": "Meatballs",
+          "text": "Mix the 1 lb (454 g) ground turkey with the 1/3 cup (53 g) red onion, 1/4 cup (27 g) breadcrumbs, 1/3 cup (75 g) cottage cheese, 4 garlic cloves, 1 egg, and the meatball seasonings. Shape into meatballs.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            6
+            6,
+            22
           ]
         },
         {
           "n": 2,
-          "section": "Prep",
-          "text": "For the tzatziki, grab 1/2 cup (114 g) Greek yogurt, 3 cloves (12 g) garlic, 1 tbsp (14 g) olive oil, and the zest and juice of 1/2 lemon.",
-          "uses": [
-            5,
-            7,
-            8,
-            19
-          ]
-        },
-        {
-          "n": 3,
-          "section": "Prep",
-          "text": "For the pickled onions, grab 1/2 (75 g) red onion, 1/2 cup (120 g) white wine vinegar, 1/4 cup (60 g) red wine vinegar, and 1 tbsp (12 g) sugar.",
-          "uses": [
-            9,
-            10,
-            11,
-            12
-          ]
-        },
-        {
-          "n": 4,
-          "section": "Prep",
-          "text": "For the pita, grab 1 cup (125 g) bread flour (add more if the dough is too sticky; it should be smooth), plus extra for the surface, 1 cup (227 g) plain non-fat Greek yogurt, and 3 tsp (12 g) baking powder.",
-          "uses": [
-            7,
-            15
-          ]
-        },
-        {
-          "n": 5,
-          "section": "Meatballs",
-          "text": "Mix the 1 lb (454 g) ground turkey with the 1/3 cup (53 g) red onion, 1/4 cup (27 g) breadcrumbs, 1/3 cup (75 g) cottage cheese, 4 garlic cloves, 1 egg, and the meatball seasonings. Shape into meatballs.",
-          "uses": [
-            0,
-            3,
-            6,
-            8,
-            9
-          ]
-        },
-        {
-          "n": 6,
           "section": "Meatballs",
           "text": "Preheat the oven to 350°F. Sear the meatballs on all sides in avocado oil, then transfer to a sheet pan and bake until they reach 165°F inside (typically 15–20 minutes at 375°F–425°F if you skip the sear).",
           "uses": [
@@ -29028,21 +28995,21 @@
           "timer_minutes": 18
         },
         {
-          "n": 7,
+          "n": 3,
           "section": "Tzatziki",
           "text": "Mix the 1/2 cup (114 g) Greek yogurt, 3 garlic cloves, lemon zest, juice of 1/2 lemon, 1 tbsp (14 g) olive oil, dill, salt, and pepper. Add cucumber if you have it.",
           "uses": [
             5,
             7,
             8,
-            16,
             18,
             19,
+            20,
             21
           ]
         },
         {
-          "n": 8,
+          "n": 4,
           "section": "Pickled onions",
           "text": "Slice the 1/2 red onion and cover it with the 1/2 cup (120 g) white wine vinegar, 1/4 cup (60 g) red wine vinegar, and 1 tbsp (12 g) sugar. Set aside.",
           "uses": [
@@ -29053,26 +29020,22 @@
           ]
         },
         {
-          "n": 9,
+          "n": 5,
           "section": "Pita",
           "text": "Mix the 1 cup (125 g) bread flour, 1 cup (227 g) yogurt, 3 tsp (12 g) baking powder, garlic powder, and salt in a bowl. Knead on a floured surface until smooth, adding flour as needed. Split into 4 balls, roll out, and cook on medium heat until golden, flipping when the pita starts to bubble.",
           "uses": [
-            8,
             13,
             14,
             15,
-            20,
-            22,
+            16,
             23
           ]
         },
         {
-          "n": 10,
+          "n": 6,
           "section": "Assemble",
           "text": "Fill the pitas with tzatziki, meatballs, grape tomatoes, chopped zucchini, chopped red onion, pickled onions, and a squeeze of lemon.",
           "uses": [
-            9,
-            18,
             24,
             25
           ]
@@ -29224,7 +29187,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: shredded iceberg lettuce, miracle whip. Servings are not stated in the post; 5 is this book's estimate. Salt: table salt and black pepper (to taste).",
       "source": "Instagram reel by @basicswithbails",
       "image": "images/mcchicken-smash-tacos.jpg",
-      "url": "https://www.instagram.com/reel/DHl8baYypEJ/"
+      "url": "https://www.instagram.com/reel/DHl8baYypEJ/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "sheet-pan-breakfast-burritos",
@@ -29960,7 +29924,8 @@
       "notes": "Creator's macros: about 510 kcal and 53 g protein per serving. Salt: table salt 9 g.",
       "source": "Instagram reel by @bettercheatmeals",
       "image": "images/one-dish-butter-chicken-pie.jpg",
-      "url": "https://www.instagram.com/reel/DCww2BwSeEQ/"
+      "url": "https://www.instagram.com/reel/DCww2BwSeEQ/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-spinach-soya-kadhi",
@@ -30973,7 +30938,8 @@
       "notes": "Creator's macros: about 918 kcal and 71 g protein per serving. Salt: table salt 18 g. The same post also has a Tropical Yogurt Bowl breakfast; this card covers the lunch bowls only.",
       "source": "Instagram reel by @lesss.getfit",
       "image": "images/philly-cheesesteak-fry-bowls.jpg",
-      "url": "https://www.instagram.com/reel/C_qiVqJJEt0/"
+      "url": "https://www.instagram.com/reel/C_qiVqJJEt0/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "kerala-fried-chicken",
@@ -31351,7 +31317,8 @@
             12,
             14
           ],
-          "timer_minutes": 10
+          "timer_minutes": 10,
+          "video_note": "The video says to air fry at 180°C (356°F) for 15 minutes; the caption says 185°C."
         },
         {
           "n": 3,
@@ -31366,7 +31333,8 @@
       "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (250 g) are left out. Servings are not stated in the post; 1 is this book's estimate. Salt: table salt 3 g; table salt 6 g.",
       "source": "Instagram reel by @whenmeateatsveg",
       "image": "images/air-fryer-crispy-okra-fries.jpg",
-      "url": "https://www.instagram.com/reel/C-YVurYooMq/"
+      "url": "https://www.instagram.com/reel/C-YVurYooMq/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "leftover-rice-chocolate-mousse",
@@ -31607,7 +31575,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: none listed in the source. Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @food.maize",
       "image": "images/chicken-65-fried.jpg",
-      "url": "https://www.instagram.com/reel/C6vym65yFnq/"
+      "url": "https://www.instagram.com/reel/C6vym65yFnq/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "chocolate-hazelnut-rice-cake-tiramisu",
@@ -31715,7 +31684,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: plain rice cakes, hazelnuts chopped, shot of black coffee. Salt: none listed in the source.",
       "source": "Instagram reel by @thesixpackrevolution",
       "image": "images/chocolate-hazelnut-rice-cake-tiramisu.jpg",
-      "url": "https://www.instagram.com/reel/C7RuBCXMdgK/"
+      "url": "https://www.instagram.com/reel/C7RuBCXMdgK/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "3-ingredient-chocolate-pb-cups",
@@ -31798,7 +31768,8 @@
           "text": "Once shaped, let the peanut butter balls cool in the fridge or freezer until firm enough to coat in chocolate.",
           "uses": [
             2
-          ]
+          ],
+          "video_note": "The video's on-screen text says to refrigerate for 10–15 minutes."
         },
         {
           "n": 6,
@@ -31825,7 +31796,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 6 is this book's estimate. Salt: none listed in the source.",
       "source": "Instagram reel by @cook__something",
       "image": "images/3-ingredient-chocolate-pb-cups.jpg",
-      "url": "https://www.instagram.com/reel/C6klsIIOZvG/"
+      "url": "https://www.instagram.com/reel/C6klsIIOZvG/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "gluten-free-scallion-pancake-focaccia",
@@ -32336,7 +32308,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 1 is this book's estimate. Salt: none listed in the source. The post credits this recipe to @fitfood_ae.",
       "source": "Instagram reel by @allenxspeigner",
       "image": "images/protein-brownie-skillet.jpg",
-      "url": "https://www.instagram.com/reel/C3TqjqbMsXb/"
+      "url": "https://www.instagram.com/reel/C3TqjqbMsXb/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "air-fryer-cinnamon-donuts",
@@ -33230,7 +33203,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 4 is this book's estimate. Salt: none listed in the source. Macros were recomputed as estimated after adding the 1/2 cup dark chocolate chips and 2 tsp coconut oil for the topping, which were in the source but missing from the book.",
       "source": "Instagram reel by @alyssacoadynutrition",
       "image": "images/peanut-butter-protein-bars.jpg",
-      "url": "https://www.instagram.com/reel/Cz8Q9njPY3p/"
+      "url": "https://www.instagram.com/reel/Cz8Q9njPY3p/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "baked-vada-pav-with-canned-biscuits",
@@ -35492,7 +35466,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: table salt 3 g. Recipe from the creator's website (the post says the full recipe is there).",
       "source": "Instagram reel by @rookiewithacookie; recipe from the creator's website, https://rookiewithacookie.com/reshmi-chicken/",
       "image": "images/reshmi-chicken.jpg",
-      "url": "https://www.instagram.com/reel/C8sjAx8yN3X/"
+      "url": "https://www.instagram.com/reel/C8sjAx8yN3X/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "brie-stuffed-meatballs-air-fryer",
@@ -36583,7 +36558,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 3 is this book's estimate. Salt: none listed in the source.",
       "source": "Instagram reel by @lindsay.keosayian",
       "image": "images/3-ingredient-nutter-butters.jpg",
-      "url": "https://www.instagram.com/reel/CtRtHVAsSr7/"
+      "url": "https://www.instagram.com/reel/CtRtHVAsSr7/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "one-pan-chicken-korma-tray-bake",
@@ -36893,7 +36869,9 @@
           "n": 1,
           "section": "Prep",
           "text": "Can be substituted for panko) (40 g in source).",
-          "uses": []
+          "uses": [
+            3
+          ]
         },
         {
           "n": 2,
@@ -36902,7 +36880,6 @@
           "uses": [
             1,
             2,
-            3,
             4,
             5,
             6,
@@ -37132,7 +37109,8 @@
       "notes": "Creator's macros: about 436 kcal and 25 g protein per serving. Salt: table salt as per taste. (to taste). The creator says low-fat paneer cuts about 150 calories.",
       "source": "Instagram reel by @riteshbhandarifit",
       "image": "images/paneer-sattu-gravy.jpg",
-      "url": "https://www.instagram.com/reel/Cr5ulsKI7yl/"
+      "url": "https://www.instagram.com/reel/Cr5ulsKI7yl/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "microwave-biryani",
@@ -39211,7 +39189,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: table salt (to taste). You don’t need a non stick pan to cook without oil, you just need to cook on low flame and/ or use a lid to cover and cook.",
       "source": "Instagram reel by @nithyaneelampath",
       "image": "images/kerala-chicken-roast-with-oats-dosa.jpg",
-      "url": "https://www.instagram.com/reel/CpaMyLzrN4t/"
+      "url": "https://www.instagram.com/reel/CpaMyLzrN4t/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "mini-ny-style-protein-cheesecakes",
@@ -39898,7 +39877,8 @@
           "text": "Cook the chicken in a pan with olive oil, or oven or air fry for 20-25 minutes at 210°C (410°F).",
           "uses": [
             8
-          ]
+          ],
+          "video_note": "In the video the chicken is pan-cooked for about 10 minutes until golden; the 20–25 minutes at 210°C is the caption's oven/air-fryer option."
         },
         {
           "n": 3,
@@ -40122,7 +40102,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: table salt (to taste). The post is a repost; it credits the recipe to @maya_yummyoyummy.",
       "source": "Instagram reel by @foodacityyyy",
       "image": "images/kerala-style-easy-chicken-roast.jpg",
-      "url": "https://www.instagram.com/reel/Cnb8w4VPJjI/"
+      "url": "https://www.instagram.com/reel/Cnb8w4VPJjI/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "korean-pajeon-vegetable-pancake",
@@ -40706,7 +40687,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: slices of bread; I used sprouted bread. Salt: table salt 2.2 g. Recipe from the creator's website (named in the post).",
       "source": "Instagram reel by @theglobalvegetarian; recipe from the creator's website, https://www.theglobalvegetarian.com/recipes/chatpata-paneer-sandwich",
       "image": "images/chatpata-paneer-sandwich.jpg",
-      "url": "https://www.instagram.com/reel/Co7gkeGML_A/"
+      "url": "https://www.instagram.com/reel/Co7gkeGML_A/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "pan-kebabs-with-rice",
@@ -40853,7 +40835,8 @@
             8,
             9,
             10
-          ]
+          ],
+          "video_note": "The video shapes about 10 mini kebabs."
         },
         {
           "n": 2,
@@ -40861,7 +40844,8 @@
           "text": "Cook the kebabs in a pan. No grill needed.",
           "uses": [
             11
-          ]
+          ],
+          "video_note": "The video cooks the kebabs in olive oil for 4–5 minutes on each side; the caption gives no time."
         },
         {
           "n": 3,
@@ -41076,7 +41060,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: inch ginger. Servings are not stated in the post; 3 is this book's estimate. Salt: table salt & Chilli powder (to taste).",
       "source": "Instagram reel by @chefguntas",
       "image": "images/jollof-rice.jpg",
-      "url": "https://www.instagram.com/reel/Co3910FjAV9/"
+      "url": "https://www.instagram.com/reel/Co3910FjAV9/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "matcha-orange-blossom-olive-oil-cake",
@@ -41310,7 +41295,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: lemon zest. Servings are not stated in the post; 9 is this book's estimate. Salt: Diamond Crystal kosher salt 1.4 g; softened unsalted butter 85 g.",
       "source": "Instagram reel by @lahbco",
       "image": "images/matcha-orange-blossom-olive-oil-cake.jpg",
-      "url": "https://www.instagram.com/reel/CopfOWSgwQW/"
+      "url": "https://www.instagram.com/reel/CopfOWSgwQW/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "sweet-potato-hash-brown-waffles",
@@ -41564,8 +41550,19 @@
           "section": "Cook",
           "text": "Mix all mentioned ingredients and marinate the meat for at least 4-6 hours.",
           "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
             5,
-            6
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
           ],
           "timer_minutes": 300
         },
@@ -41579,7 +41576,9 @@
           "n": 3,
           "section": "Cook",
           "text": "Take some oil in the palm of your hands to shape the kababs.",
-          "uses": []
+          "uses": [
+            13
+          ]
         },
         {
           "n": 4,
@@ -41591,20 +41590,7 @@
           "n": 5,
           "section": "Cook",
           "text": "Cook on medium to high heat for 4 minutes on both sides without touching. Cover and cook until the chicken cooks through.",
-          "uses": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ],
+          "uses": [],
           "timer_minutes": 4
         },
         {
@@ -41620,7 +41606,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 4 is this book's estimate. Salt: table salt (or to taste) 18 g.",
       "source": "Instagram reel by @myuniversalkitchen",
       "image": "images/chicken-kababs.jpg",
-      "url": "https://www.instagram.com/reel/CoC306ogq9X/"
+      "url": "https://www.instagram.com/reel/CoC306ogq9X/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-meal-prep-chicken-tikka-masala",
@@ -41997,7 +41984,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 2 is this book's estimate. Salt: none listed in the source.",
       "source": "Instagram reel by @nourishing.niki",
       "image": "images/apple-crumble-overnight-oats.jpg",
-      "url": "https://www.instagram.com/reel/CobubZWKAvx/"
+      "url": "https://www.instagram.com/reel/CobubZWKAvx/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "spicy-tuna-bowl",
@@ -42408,7 +42396,8 @@
       "notes": "Macros are estimated from USDA-ish values. Salt: none listed in the source. Recipe from the creator's blog, linked in the post. Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @iankewks; recipe from the creator's blog, https://iankewks.com/bistek-filipino-beef-steak/",
       "image": "images/bistek-tagalog-filipino-beef-steak.jpg",
-      "url": "https://www.instagram.com/reel/CoSWCsfpXYE/"
+      "url": "https://www.instagram.com/reel/CoSWCsfpXYE/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "oatmeal-protein-pancakes",
@@ -42653,7 +42642,8 @@
       "notes": "Creator's macros: about 320 kcal and 16 g protein per serving. Servings are not stated in the post; 1 is this book's estimate. Salt: fine sea salt (to taste).",
       "source": "Instagram reel by @melissaschererstrength",
       "image": "images/chocolate-chip-cookie-dough-baked-oats.jpg",
-      "url": "https://www.instagram.com/reel/CoAEc4zAWSb/"
+      "url": "https://www.instagram.com/reel/CoAEc4zAWSb/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-meal-prep-creamy-cajun-chicken-pasta",
@@ -42863,7 +42853,8 @@
       "notes": "Creator's macros: about 390 kcal and 39 g protein per serving. Salt: none listed in the source. Recipe from the post's caption, tidied into a list. Where the caption says just \"tbsp\" or \"tsp\" with no number, this book reads it as 1.",
       "source": "Instagram reel by @zack.chug",
       "image": "images/high-protein-meal-prep-creamy-cajun-chicken-pasta.jpg",
-      "url": "https://www.instagram.com/reel/CnhUXwnquib/"
+      "url": "https://www.instagram.com/reel/CnhUXwnquib/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "air-fryer-salmon-rice-paper-rolls",
@@ -44214,7 +44205,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 1 is this book's estimate. Salt: flaky sea salt, for topping (to taste).",
       "source": "Instagram reel by @jar.of.lemons",
       "image": "images/peanut-butter-cup-rice-cake.jpg",
-      "url": "https://www.instagram.com/reel/CnnHNnEv9XH/"
+      "url": "https://www.instagram.com/reel/CnnHNnEv9XH/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "no-bake-blueberry-earl-grey-tart",
@@ -44559,7 +44551,8 @@
       "notes": "Creator's macros: about 59 kcal and 2 g protein per serving. Salt: Pinch of table salt (to taste). Recipe from the creator's blog (the post says the printable recipe is on her website). The blog's current version uses 1/3 cup water; the post said 1/4 cup.",
       "source": "Instagram reel by @detoxinista; recipe from the creator's blog, https://detoxinista.com/date-sweetened-flourless-brownie-recipe/",
       "image": "images/date-brownies-fruit-sweetened.jpg",
-      "url": "https://www.instagram.com/reel/CnKeT84JSuD/"
+      "url": "https://www.instagram.com/reel/CnKeT84JSuD/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "carrot-cake-overnight-oats",
@@ -47464,7 +47457,8 @@
       "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (170 g) are left out. Salt: none listed in the source.",
       "source": "Instagram reel by @geniuseatss",
       "image": "images/chili-oil-spam-rice-bowl.jpg",
-      "url": "https://www.instagram.com/reel/CdnXZa0K8Lx/"
+      "url": "https://www.instagram.com/reel/CdnXZa0K8Lx/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-creamy-egg-sandwich",
@@ -50078,7 +50072,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: Fresh coriander, Ginger, inch. Salt: table salt (to taste). Servings not stated in the source; estimated for this book. The source does not give amounts for salt or lime, or for the water or curd you add when serving.",
       "source": "Instagram reel by @homechefalison",
       "image": "images/hari-chutney-premix-instant-green-chutney.jpg",
-      "url": "https://www.instagram.com/reel/C2O7EewPVxr/"
+      "url": "https://www.instagram.com/reel/C2O7EewPVxr/",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "crunchy-spicy-tahini-chickpeas",
@@ -51838,7 +51833,8 @@
           "uses": [
             7
           ],
-          "timer_minutes": 18
+          "timer_minutes": 18,
+          "video_note": "The video's on-screen text says to broil for an extra 4–5 minutes; the caption says 5."
         }
       ],
       "calories_per_serving": 638,
@@ -51847,7 +51843,8 @@
       "notes": "Creator's macros: about 638 kcal and 58 g protein per serving. Salt: table salt 12 g; table salt 6 g.",
       "source": "Instagram reel by @jalalsamfit (Instagram DM share, 2026-11-28)",
       "image": "images/caramelized-onion-chicken-pasta.jpg",
-      "url": "https://www.instagram.com/reel/Ddje3lGil2_"
+      "url": "https://www.instagram.com/reel/Ddje3lGil2_",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "satay-chicken-skewers",
@@ -52040,7 +52037,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 2 is this book's estimate. Salt: table salt 6 g.",
       "source": "Instagram reel by @ricebenderr_ (Instagram DM share, 2026-09-23)",
       "image": "images/satay-chicken-skewers.jpg",
-      "url": "https://www.instagram.com/reel/Ddl58InP2Ws"
+      "url": "https://www.instagram.com/reel/Ddl58InP2Ws",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "jamaican-carrot-juice",
@@ -54824,7 +54822,8 @@
       "notes": "Macros are estimated from USDA-ish values. Servings are not stated in the post; 1 is this book's estimate. Salt: none listed in the source.",
       "source": "Instagram reel by @fit.khurana (Instagram DM share, 2025-04-09)",
       "image": "images/high-protein-kadhi-chawal.jpg",
-      "url": "https://www.instagram.com/reel/DH9IR-tzWxk"
+      "url": "https://www.instagram.com/reel/DH9IR-tzWxk",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "oven-baked-samosa-pot-pie",
@@ -55128,7 +55127,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: russet potatoes (boiled, skin removed and crushed into small pieces (not mashed finely)). Salt: sea salt 3 g; unsalted butter, cold and cut into 1/2 inch cubes, plus more to grease pie pan 227 g. Recipe from the creator's blog, linked in the post. Servings not stated in the source; estimated for this book.",
       "source": "Instagram reel by @moonriceshri (Instagram DM share, 2025-03-17); recipe from the creator's blog, https://moonrice.net/samosa-pot-pie/",
       "image": "images/oven-baked-samosa-pot-pie.jpg",
-      "url": "https://www.instagram.com/reel/DHLuVFePkvk"
+      "url": "https://www.instagram.com/reel/DHLuVFePkvk",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "spicy-peanut-butter-maggi-with-paneer-katsu",
@@ -56732,7 +56732,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: large bunch cilantro finely chopped. Servings are not stated in the post; 6 is this book's estimate. Salt: none listed in the source.",
       "source": "Instagram reel by @thewickedvegetarian (Instagram DM share, 2024-04-02)",
       "image": "images/tikka-masala-pasta.jpg",
-      "url": "https://www.instagram.com/reel/C5GlWVKxwfE"
+      "url": "https://www.instagram.com/reel/C5GlWVKxwfE",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "lahmacun-turkish-lamb-flatbread",
@@ -58153,28 +58154,23 @@
         {
           "n": 2,
           "section": "Cook",
-          "text": "Prepare the Ingredients:",
-          "uses": []
-        },
-        {
-          "n": 3,
-          "section": "Cook",
           "text": "Broccoli: Wash and cut 4 cups of fresh broccoli into bite-sized florets. If using frozen, thaw and pat dry to avoid excess moisture.",
           "uses": [
             0
           ]
         },
         {
-          "n": 4,
+          "n": 3,
           "section": "Cook",
           "text": "Grilled Chicken: Ensure you have 2 cups of cooked, shredded, or diced grilled chicken. If not pre-cooked, grill or bake 2 medium chicken breasts (seasoned with salt and pepper) at 400°F (200°C) for 15-20 minutes until cooked through (internal temp 165°F/74°C), then shred or dice.",
           "uses": [
+            1,
             4
           ],
           "timer_minutes": 18
         },
         {
-          "n": 5,
+          "n": 4,
           "section": "Cook",
           "text": "Alfredo Sauce: Measure out 1.5 cups of low-carb Alfredo sauce. Check the label for carb content if store-bought, or use a homemade version with cream, butter, and Parmesan for keto-friendly results.",
           "uses": [
@@ -58182,7 +58178,7 @@
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "section": "Cook",
           "text": "Parmesan Cheese: Grate or measure 1 cup of Parmesan cheese",
           "uses": [
@@ -58190,34 +58186,23 @@
           ]
         },
         {
-          "n": 7,
-          "section": "Cook",
-          "text": "Mix the Ingredients:",
-          "uses": []
-        },
-        {
-          "n": 8,
+          "n": 6,
           "section": "Cook",
           "text": "In a large mixing bowl, combine the 4 cups of broccoli, 2 cups of grilled chicken, and 1.5 cups of Alfredo sauce. Stir gently until everything is evenly coated with the sauce.",
           "uses": [
+            0,
             1,
             2
           ]
         },
         {
-          "n": 9,
-          "section": "Cook",
-          "text": "Assemble the Bake:",
-          "uses": []
-        },
-        {
-          "n": 10,
+          "n": 7,
           "section": "Cook",
           "text": "Transfer the mixture to an 8x8-inch baking dish, spreading it out evenly.",
           "uses": []
         },
         {
-          "n": 11,
+          "n": 8,
           "section": "Cook",
           "text": "Sprinkle 1 cup of grated Parmesan cheese evenly over the top.",
           "uses": [
@@ -58225,13 +58210,7 @@
           ]
         },
         {
-          "n": 12,
-          "section": "Cook",
-          "text": "Dont forget to track this meal with @cronometer!",
-          "uses": []
-        },
-        {
-          "n": 13,
+          "n": 9,
           "section": "Cook",
           "text": "DM for credit (no copyright intended) ©️ All rights and credits reserved to the respective owner(s)",
           "uses": []
@@ -58424,10 +58403,8 @@
             2,
             3,
             4,
-            5,
             6,
             7,
-            8,
             9,
             10,
             11,
@@ -58449,6 +58426,8 @@
           "section": "Butter glaze",
           "text": "Add the sumac, paprika and dried parsley and let it sizzle for a few seconds.",
           "uses": [
+            5,
+            8,
             16,
             17,
             18
@@ -58467,7 +58446,8 @@
       "notes": "Corrected on 2026-12-05 from the original caption: the Butter Glaze (1 tbsp butter, 1 tsp sumac, 1 tsp paprika, 1 tsp dried parsley) was missing most of its ingredients. Salt type was not named; table salt assumed. Macros were not listed in the source; calories and protein are an estimate for 4 servings.",
       "source": "Instagram reel by @chefwithpalette (Instagram DM share, 2023-10-02)",
       "image": "images/yogurt-butter-chicken-kebabs-air-fryer.jpg",
-      "url": "https://www.instagram.com/reel/Cw9p0F_oK-K"
+      "url": "https://www.instagram.com/reel/Cw9p0F_oK-K",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "easy-dal-premix",
@@ -61158,7 +61138,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: fajita mix. Salt: none listed in the source.",
       "source": "Instagram reel by @drchintalskitchen (Instagram DM share, 2023-06-30)",
       "image": "images/halloumi-fajita-traybake.jpg",
-      "url": "https://www.instagram.com/reel/CtG3mGeICtG"
+      "url": "https://www.instagram.com/reel/CtG3mGeICtG",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-chicken-fajita-rice",
@@ -61667,7 +61648,8 @@
       "notes": "Macros are estimated from USDA-ish values; ingredients without a weight or match (320 g) are left out; these have no weight in the source and are left out: Toor Daal, inch Cinnamon stick, Cloves, cardamom pods. Salt: none listed in the source. Servings: 4 (the caption gives no yield; about 540 kcal each).",
       "source": "Instagram reel by @feashts (Instagram DM share, 2022-10-25)",
       "image": "images/bisi-bele-bath.jpg",
-      "url": "https://www.instagram.com/reel/CjsmaxQg2tQ"
+      "url": "https://www.instagram.com/reel/CjsmaxQg2tQ",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "buffalo-chicken-chili",
@@ -61833,7 +61815,8 @@
       "notes": "Macros are estimated from USDA-ish values; these have no weight in the source and are left out: stalks celery. Salt: table salt and pepper (to taste). Recipe from the creator's blog, linked in the post. Macros corrected on 2026-12-05 to the source's own figures (278 calories, 31 g protein per serving).",
       "source": "Instagram reel by @mybizzykitchen (Instagram DM share, 2024-01-16); recipe from the creator's blog, https://mybizzykitchen.com/2010/02/06/best-buffalo-chicken-chili/",
       "image": "images/buffalo-chicken-chili.jpg",
-      "url": "https://www.instagram.com/reel/C15ieIkrYYm"
+      "url": "https://www.instagram.com/reel/C15ieIkrYYm",
+      "video_checked": "2026-12-11"
     },
     {
       "id": "chicken-stroganoff-with-veggies",
@@ -73143,8 +73126,6 @@
             1,
             2,
             3,
-            4,
-            5,
             6
           ]
         },
@@ -73158,7 +73139,10 @@
           "n": 5,
           "section": "Cook",
           "text": "Continue simmering to reduce and thicken coconut sauce, about 2 minutes.",
-          "uses": [],
+          "uses": [
+            4,
+            5
+          ],
           "timer_minutes": 2
         },
         {
@@ -74697,7 +74681,9 @@
           "section": "Cook",
           "text": "Preheat the oven to 325°F. Spray a 9x13 pan well with coconut oil or other cooking spray.",
           "uses": [
-            9
+            4,
+            9,
+            11
           ]
         },
         {
@@ -74715,13 +74701,11 @@
           "uses": [
             2,
             3,
-            4,
             5,
             6,
             7,
             8,
             10,
-            11,
             12
           ]
         },
@@ -79248,7 +79232,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "425 oven",
+          "text": "Preheat the oven to 425°F.",
           "uses": []
         },
         {
@@ -80571,7 +80555,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "400 degree oven",
+          "text": "Preheat the oven to 400°F.",
           "uses": []
         },
         {
@@ -81542,7 +81526,6 @@
             3,
             4,
             5,
-            6,
             7,
             8
           ]
@@ -81573,7 +81556,9 @@
           "n": 5,
           "section": "Cook",
           "text": "Place chicken in a freezer bag. Pour marinade over. Seal bag and place flat on a plate.",
-          "uses": []
+          "uses": [
+            6
+          ]
         },
         {
           "n": 6,
@@ -83935,7 +83920,6 @@
             0,
             1,
             2,
-            3,
             4,
             5,
             6,
@@ -83948,7 +83932,9 @@
           "n": 2,
           "section": "Cook",
           "text": "Add steaks to a large Ziploc freezer bag. Fork the meat all over. Pour marinade over.",
-          "uses": []
+          "uses": [
+            3
+          ]
         },
         {
           "n": 3,
@@ -88444,9 +88430,7 @@
           "uses": [
             1,
             2,
-            3,
             4,
-            5,
             6
           ]
         },
@@ -88455,7 +88439,9 @@
           "section": "Cook",
           "text": "Spray a skillet with coconut oil and heat over medium heat.",
           "uses": [
-            0
+            0,
+            3,
+            5
           ]
         },
         {
@@ -91849,6 +91835,11 @@
           "section": "Cook",
           "text": "Combine first 5 (dry) ingredients.",
           "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
             9
           ]
         },
@@ -91856,27 +91847,23 @@
           "n": 2,
           "section": "Cook",
           "text": "Combine next 3 (wet) ingredients in a separate bowl, or a glass measuring cup.",
-          "uses": []
+          "uses": [
+            5,
+            6,
+            7
+          ]
         },
         {
           "n": 3,
           "section": "Cook",
           "text": "Add dry ingredients to wet ingredients and stir to combine.",
-          "uses": [
-            0
-          ]
+          "uses": []
         },
         {
           "n": 4,
           "section": "Cook",
           "text": "Fold in the toasted chopped nuts.",
           "uses": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
             8
           ]
         },
@@ -91884,9 +91871,7 @@
           "n": 5,
           "section": "Cook",
           "text": "Heat waffle iron and spray very well with coconut oil spray.",
-          "uses": [
-            1
-          ]
+          "uses": []
         },
         {
           "n": 6,
@@ -92456,7 +92441,6 @@
             4,
             5,
             6,
-            7,
             8,
             9,
             10,
@@ -92476,6 +92460,7 @@
           "section": "Cook",
           "text": "Spray muffin tins well with coconut oil spray.",
           "uses": [
+            7,
             12
           ]
         },
@@ -93878,7 +93863,6 @@
             5,
             6,
             7,
-            9,
             10,
             11
           ]
@@ -93889,6 +93873,7 @@
           "text": "Season to taste with coarse salt. Add more sriracha powder if you like heat.",
           "uses": [
             8,
+            9,
             11
           ]
         }
@@ -94126,7 +94111,6 @@
             2,
             3,
             4,
-            6,
             7
           ]
         },
@@ -94148,7 +94132,9 @@
           "n": 4,
           "section": "Cook",
           "text": "Season both sides of the fish and add to the pan. Cook 4-5 minutes on each side until cooked through.",
-          "uses": [],
+          "uses": [
+            6
+          ],
           "timer_minutes": 4
         },
         {
@@ -99467,7 +99453,6 @@
             1,
             2,
             3,
-            4,
             5,
             6,
             8,
@@ -99491,6 +99476,7 @@
           "section": "Cook",
           "text": "Add green beans, cover and simmer another 10 minutes.",
           "uses": [
+            4,
             14
           ],
           "timer_minutes": 10
@@ -99692,10 +99678,6 @@
           "uses": [
             0,
             1,
-            3,
-            4,
-            5,
-            6,
             7
           ]
         },
@@ -99711,7 +99693,12 @@
           "n": 3,
           "section": "Cook",
           "text": "Top with 1/3 beef, 1/3 cheese and 1/3 veggies.",
-          "uses": []
+          "uses": [
+            3,
+            4,
+            5,
+            6
+          ]
         },
         {
           "n": 4,
@@ -103188,20 +103175,19 @@
           "section": "Cook",
           "text": "Combine all ingredients except choc chips in a small bowl and stir to combine.",
           "uses": [
-            0
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Cook",
-          "text": "Taste and adjust add-ins and/or milk to suit desired flavor and consistency.",
-          "uses": [
+            0,
             1,
             2,
             3,
             4,
             6
           ]
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Taste and adjust add-ins and/or milk to suit desired flavor and consistency.",
+          "uses": []
         },
         {
           "n": 3,
@@ -107604,7 +107590,8 @@
           "text": "Spray tortilla with coconut oil spray and crisp in the oven for 6-8 minutes, staying close by to make sure it doesn’t burn.",
           "uses": [
             0,
-            1
+            1,
+            3
           ],
           "timer_minutes": 7
         },
@@ -107620,7 +107607,6 @@
           "text": "Mix together peanut butter through warm water. Fold in yogurt, then stir in protein powder.",
           "uses": [
             2,
-            3,
             4,
             5,
             6,
@@ -112642,16 +112628,7 @@
           "section": "Cook",
           "text": "Sprinkle coconut sugar on top of the bread/chocolate/raisin layer.",
           "uses": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
+            3
           ]
         }
       ],
@@ -116081,11 +116058,7 @@
           "section": "Cook",
           "text": "Wrap cauliflower in a clean kitchen towel and squeeze to remove all of the moisture.",
           "uses": [
-            0,
-            1,
-            2,
-            3,
-            4
+            0
           ]
         },
         {
@@ -116093,6 +116066,10 @@
           "section": "Cook",
           "text": "Add to food processor with remaining ingredients.",
           "uses": [
+            1,
+            2,
+            3,
+            4,
             5
           ]
         },
@@ -119683,87 +119660,85 @@
           "grams": 3.6,
           "item": "fresh parsley, chopped",
           "note": ""
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 9.2,
+          "unit": "oz",
+          "grams": 260,
+          "item": "uncooked white rice",
+          "note": "or use cooked or leftover cooked rice"
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 0.7,
+          "unit": "oz",
+          "grams": 20,
+          "item": "reduced fat butter",
+          "note": ""
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 1.2,
+          "unit": "oz",
+          "grams": 35,
+          "item": "garlic cloves, finely chopped",
+          "note": ""
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 6.0,
+          "unit": "oz",
+          "grams": 170,
+          "item": "white onion, finely chopped",
+          "note": ""
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 6.0,
+          "item": "table salt",
+          "note": "the source did not name a salt type, so table salt is assumed"
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "oregano, parsley, chilli flakes",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 1.2,
+          "unit": "oz",
+          "grams": 35,
+          "item": "shredded/desiccated coconut",
+          "note": ""
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 4.0,
+          "item": "lemon zest",
+          "note": ""
+        },
+        {
+          "section": "Garlic Coconut Rice",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "lemon, juiced",
+          "note": ""
         }
       ],
       "steps": [
         {
           "n": 1,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "Spread light layer of bang bang sauce on the chicken before cooking",
-          "uses": [
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "n": 2,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "Oven Bake or Air Fry 22-25mins at 200C/400F till crispy & golden",
-          "uses": [],
-          "timer_minutes": 25
-        },
-        {
-          "n": 3,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "Spread extra sauce layer once cooked!",
-          "uses": []
-        },
-        {
-          "n": 4,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "260g Uncooked White Rice (use cooked or leftover cooked rice)",
-          "uses": []
-        },
-        {
-          "n": 5,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "20G Reduced Fat Butter",
-          "uses": []
-        },
-        {
-          "n": 6,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "35G Garlic Cloves, finely chopped",
-          "uses": []
-        },
-        {
-          "n": 7,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "170g White Onion, finely chopped",
-          "uses": []
-        },
-        {
-          "n": 8,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "Extra Seasoning: 1 Tsp Salt, Oregano, Parsley, Chilli Flakes",
-          "uses": []
-        },
-        {
-          "n": 9,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "35G Shredded/Desiccated Coconut",
-          "uses": []
-        },
-        {
-          "n": 10,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "2 Tsp Lemon Zest",
-          "uses": []
-        },
-        {
-          "n": 11,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "1/2 Lemon Juice",
-          "uses": []
-        },
-        {
-          "n": 12,
           "section": "Chicken Marinade",
-          "text": "Cook onion & garlic for 5-6 mins till fragrant",
+          "text": "Mix the chicken with the salt, black pepper, garlic powder, onion powder, smoked paprika, ginger powder and olive oil.",
           "uses": [
             0,
             1,
@@ -119774,20 +119749,80 @@
             6,
             7
           ],
+          "added": true
+        },
+        {
+          "n": 2,
+          "section": "Low Calorie Bang Bang Sauce",
+          "text": "Mix the mayo, yogurt, sweet chilli sauce, sriracha, rice vinegar and parsley into a sauce.",
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "added": true
+        },
+        {
+          "n": 3,
+          "section": "Chicken",
+          "text": "Spread a light layer of bang bang sauce on the chicken before cooking.",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Chicken",
+          "text": "Oven bake or air fry at 200°C / 400°F for 22–25 minutes until crispy and golden.",
+          "uses": [],
+          "timer_minutes": 25
+        },
+        {
+          "n": 5,
+          "section": "Chicken",
+          "text": "Spread an extra layer of sauce on once cooked.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Garlic Coconut Rice",
+          "text": "Cook the rice (or use cooked or leftover rice).",
+          "uses": [
+            14
+          ],
+          "added": true
+        },
+        {
+          "n": 7,
+          "section": "Garlic Coconut Rice",
+          "text": "Melt the butter, then cook the onion and garlic for 5–6 minutes until fragrant.",
+          "uses": [
+            15,
+            16,
+            17
+          ],
           "timer_minutes": 6
         },
         {
-          "n": 13,
-          "section": "Chicken Marinade",
-          "text": "After adding spices & coconut, mix and cook further 2-3 mins",
-          "uses": [],
+          "n": 8,
+          "section": "Garlic Coconut Rice",
+          "text": "Add the seasoning and coconut, mix and cook for 2–3 more minutes.",
+          "uses": [
+            18,
+            19,
+            20
+          ],
           "timer_minutes": 3
         },
         {
-          "n": 14,
-          "section": "Low Calorie Bang Bang Sauce",
-          "text": "After adding cooked rice, mix till well combined & fluffy",
-          "uses": []
+          "n": 9,
+          "section": "Garlic Coconut Rice",
+          "text": "Add the cooked rice, lemon zest and lemon juice and mix until well combined and fluffy.",
+          "uses": [
+            21,
+            22
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -119797,7 +119832,7 @@
       "macros_estimated": false,
       "cook_minutes": 34,
       "prep_minutes": 13,
-      "notes": "Creator's macros per serving: 595 kcal and 46 g protein (from the caption). Servings: 5, from the caption. Salt: table salt 9 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none.",
+      "notes": "Creator's macros per serving: 595 kcal and 46 g protein (from the caption). Servings: 5, from the caption. Salt: table salt 9 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none. Rice salt: table salt 6 g (1 tsp; the source did not name a salt type, so table salt is assumed). The rice amounts were moved from the old step list into the ingredient list unchanged.",
       "image": "images/bang-bang-chicken-rice-bowls-meal-prep.jpg",
       "video_checked": "2026-12-11",
       "video_notes": [
@@ -121200,7 +121235,7 @@
         {
           "n": 1,
           "section": "Honey Garlic Parmesan Chicken",
-          "text": "Marinade",
+          "text": "Cut chicken thighs into cubes. Add seasonings, grated Parmesan, honey and olive oil. Mix until evenly coated and set aside. Prepare the blended cream sauce.",
           "uses": [
             0,
             1,
@@ -121211,52 +121246,11 @@
             6,
             7,
             8,
-            9,
-            10,
-            11,
-            12
+            9
           ]
         },
         {
           "n": 2,
-          "section": "Honey Garlic Parmesan Chicken",
-          "text": "After Cooking",
-          "uses": []
-        },
-        {
-          "n": 3,
-          "section": "Creamy Parmesan Tuscan Sauce",
-          "text": "Blender",
-          "uses": [
-            18,
-            19,
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30
-          ]
-        },
-        {
-          "n": 4,
-          "section": "Creamy Parmesan Tuscan Sauce",
-          "text": "Pan",
-          "uses": []
-        },
-        {
-          "n": 5,
-          "section": "Honey Garlic Parmesan Chicken",
-          "text": "Cut chicken thighs into cubes. Add seasonings, grated Parmesan, honey and olive oil. Mix until evenly coated and set aside. Prepare the blended cream sauce.",
-          "uses": []
-        },
-        {
-          "n": 6,
           "section": "Crispy Roasted Potatoes",
           "text": "Cut potatoes into cubes and add to a large lined sheet pan. Season generously with cooking spray, mix well and spread evenly. Bake at 200C / 400F for 35-40 mins until golden and crispy.",
           "uses": [
@@ -121269,27 +121263,54 @@
           "timer_minutes": 40
         },
         {
-          "n": 7,
+          "n": 3,
+          "section": "Creamy Parmesan Tuscan Sauce",
+          "text": "Blend the cottage cheese, skimmed milk and evaporated milk until smooth.",
+          "uses": [
+            18,
+            19,
+            20
+          ],
+          "added": true
+        },
+        {
+          "n": 4,
           "section": "Creamy Parmesan Tuscan Sauce",
           "text": "Meanwhile, heat a large deep pan over medium heat. Add butter, chopped onions, garlic and sun-dried tomatoes. Cook for 10 mins until softened, then add seasonings and fresh basil.",
-          "uses": [],
+          "uses": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
           "timer_minutes": 10
         },
         {
-          "n": 8,
+          "n": 5,
           "section": "Creamy Parmesan Tuscan Sauce",
           "text": "Toast for 2 mins, then reduce heat to low. Add the blended cream sauce, grated Parmesan and Parmesan rind. Gently mix until smooth and creamy. Do not let the sauce boil.",
-          "uses": [],
+          "uses": [
+            29,
+            30
+          ],
           "timer_minutes": 2
         },
         {
-          "n": 9,
+          "n": 6,
           "section": "Honey Garlic Parmesan Chicken",
           "text": "Remove the cooked potatoes and spread the marinated chicken evenly on the same sheet pan. Bake at 190C / 380F for 20 mins, then broil/grill for 5-6 mins until golden and juicy. Finish with a light drizzle of honey and extra Parmesan.",
-          "uses": []
+          "uses": [
+            10,
+            11,
+            12
+          ]
         },
         {
-          "n": 10,
+          "n": 7,
           "section": "Crispy Roasted Potatoes",
           "text": "Add the crispy potatoes to the cream sauce and gently fold until evenly coated. Serve and ENJOY!",
           "uses": []
@@ -129366,16 +129387,7 @@
             3,
             4,
             5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
+            6
           ]
         },
         {
@@ -129389,7 +129401,17 @@
           "n": 3,
           "section": "Cook",
           "text": "When making the sauce, turn the heat down or off and add all the ingredients. Then turn it back on low heat and use a whisk to stir gently till thick and creamy. You don't want the sauce to split",
-          "uses": []
+          "uses": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -135665,7 +135687,6 @@
             5,
             6,
             7,
-            8,
             9,
             10,
             11,
@@ -135691,7 +135712,9 @@
           "n": 3,
           "section": "Cheesy Mashed Potatoes",
           "text": "Once you added the cheese and milk, give it a good mix till the cheese is stringy and melted",
-          "uses": []
+          "uses": [
+            8
+          ]
         },
         {
           "n": 4,
@@ -139138,14 +139161,9 @@
           "text": "Cook the Macaroni first in boiling water then remove some pasta water to use later in the recipe",
           "uses": [
             0,
-            1,
             2,
-            3,
             4,
-            5,
-            6,
             7,
-            8,
             9,
             10,
             11
@@ -139155,20 +139173,28 @@
           "n": 2,
           "section": "Cook",
           "text": "Cook the onions and bell peppers for 5-6 mins till fragrant and soft before adding the beef",
-          "uses": [],
+          "uses": [
+            3,
+            5
+          ],
           "timer_minutes": 6
         },
         {
           "n": 3,
           "section": "Cook",
           "text": "You can either remove the veg when cooking the beef or make a well in the middle like shown in the video",
-          "uses": []
+          "uses": [
+            1
+          ]
         },
         {
           "n": 4,
           "section": "Cook",
           "text": "Make sure you cook the beef thoroughly before adding the cream cheese",
-          "uses": []
+          "uses": [
+            6,
+            8
+          ]
         },
         {
           "n": 5,
@@ -139907,14 +139933,6 @@
           "grams": 40,
           "item": "parmesan",
           "note": ""
-        },
-        {
-          "section": "Creamy Sauce",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "my new meal prep cookbook is releasing SOON! join the waitlist",
-          "note": "amount not given in the source"
         }
       ],
       "steps": [
@@ -141702,13 +141720,7 @@
             3,
             4,
             5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12
+            6
           ]
         },
         {
@@ -141728,7 +141740,14 @@
           "n": 4,
           "section": "Cook",
           "text": "Make sure the sweet potatoes are evenly well seasoned",
-          "uses": []
+          "uses": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
         },
         {
           "n": 5,
@@ -141940,14 +141959,6 @@
           "unit": "",
           "grams": null,
           "item": "lime juice",
-          "note": "amount not given in the source"
-        },
-        {
-          "section": "For Cooking",
-          "qty": null,
-          "unit": "",
-          "grams": null,
-          "item": "don't forget to check out my digital cookbook for more easy & delicious recipes",
           "note": "amount not given in the source"
         }
       ],
@@ -142725,18 +142736,7 @@
           "n": 1,
           "section": "Cook",
           "text": "Season Salt, Pepper, Garlic Powder, Paprika",
-          "uses": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
+          "uses": []
         },
         {
           "n": 2,
@@ -142748,14 +142748,26 @@
           "n": 3,
           "section": "Cook",
           "text": "Mix the chicken till well combined, you can cook the chicken in the air fryer for 10-12 mins at 200C or cook like the video instructions",
-          "uses": [],
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
           "timer_minutes": 12
         },
         {
           "n": 4,
           "section": "Cook",
           "text": "Bake the fries in the oven for 25mins at 210C or",
-          "uses": [],
+          "uses": [
+            5
+          ],
           "timer_minutes": 25
         },
         {
@@ -142951,24 +142963,15 @@
           "section": "Cook",
           "text": "Cook on high heat for 3-4 mins each side till golden brown",
           "uses": [
-            0,
             1,
-            2,
-            3,
             4,
-            5,
-            6,
             7,
             8,
-            9,
             10,
             11,
-            12,
             13,
             14,
-            15,
             16,
-            17,
             18
           ],
           "timer_minutes": 4
@@ -142977,7 +142980,15 @@
           "n": 2,
           "section": "Cook",
           "text": "Season with Turmeric, Cumin, Paprika, Garlic, Salt",
-          "uses": []
+          "uses": [
+            2,
+            3,
+            5,
+            6,
+            12,
+            15,
+            17
+          ]
         },
         {
           "n": 3,
@@ -142990,7 +143001,10 @@
           "n": 4,
           "section": "Cook",
           "text": "When reheating the meal prep, i would put the sauce and lettuce seperately then heat the rice and chicken in a microwave",
-          "uses": []
+          "uses": [
+            0,
+            9
+          ]
         },
         {
           "n": 5,
@@ -144060,7 +144074,7 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "When you add the uncooked rice, let it toast with the spices for 1-2 mins to enhance flavours",
+          "text": "Season the chicken with the oregano, garlic powder, paprika, cumin, chilli powder, salt, pepper and lime juice, then cook it in the olive oil and set aside.",
           "uses": [
             0,
             1,
@@ -144070,29 +144084,39 @@
             5,
             6,
             7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15
+            8
           ],
-          "timer_minutes": 2
+          "added": true
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "After adding the water, mix well then cover and simmer on low heat for 12-15 mins. Stir halfway to prevent the rice from sticking to the bottom of the pan",
-          "uses": [],
-          "timer_minutes": 15
+          "text": "When you add the uncooked rice, let it toast with the spices for 1-2 mins to enhance flavours",
+          "uses": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "timer_minutes": 2
         },
         {
           "n": 3,
           "section": "Cook",
+          "text": "After adding the water, mix well then cover and simmer on low heat for 12-15 mins. Stir halfway to prevent the rice from sticking to the bottom of the pan",
+          "uses": [
+            14
+          ],
+          "timer_minutes": 15
+        },
+        {
+          "n": 4,
+          "section": "Cook",
           "text": "Add the chicken and mix in with coriander",
-          "uses": []
+          "uses": [
+            15
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -145126,14 +145150,7 @@
             2,
             3,
             4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12
+            5
           ],
           "timer_minutes": 5
         },
@@ -145141,7 +145158,11 @@
           "n": 2,
           "section": "Cook",
           "text": "When cooking the potatoes, make sure you let them crisp up for 4-5 mins on mdeium high heat before adding the rest of the ingredients. You can add more cooking spray or olive oil",
-          "uses": [],
+          "uses": [
+            6,
+            7,
+            8
+          ],
           "timer_minutes": 5,
           "video_note": "After the potatoes crisp, the video adds paprika, onion, bell pepper and turkey bacon and cooks about 5 more minutes."
         },
@@ -145149,7 +145170,12 @@
           "n": 3,
           "section": "Cook",
           "text": "Cook the eggs on medium low heat to get them nice and fluffy, add the cream cheese and mix till it melts and fully combined",
-          "uses": []
+          "uses": [
+            9,
+            10,
+            11,
+            12
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -145708,11 +145734,7 @@
             2,
             3,
             4,
-            5,
-            6,
-            7,
-            8,
-            9
+            5
           ],
           "timer_minutes": 30
         },
@@ -145731,11 +145753,23 @@
         {
           "n": 5,
           "section": "Cook",
+          "text": "Fill the flatbreads with the chicken, lettuce, red onion, tomato and sauce.",
+          "uses": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "added": true
+        },
+        {
+          "n": 6,
+          "section": "Cook",
           "text": "You can brush some melted light butter over the chicken before cooking",
           "uses": []
         },
         {
-          "n": 6,
+          "n": 7,
           "section": "Cook",
           "text": "You can use chicken breast for this recipe if preferred",
           "uses": []
@@ -145866,34 +145900,65 @@
         {
           "n": 1,
           "section": "Cook",
-          "text": "Cook chicken on medium low heat for 6-8 mins (3-4 mins each side) till golden brown",
+          "text": "Season the chicken with the garlic powder, paprika, parsley, chilli flakes and salt.",
           "uses": [
             0,
             1,
             2,
             3,
             4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
+            5
           ]
         },
         {
           "n": 2,
           "section": "Cook",
-          "text": "Cook pasta for 8 mins and remove 100ml of Pasta Water",
+          "text": "Cook the chicken on medium-low heat for 6–8 minutes (3–4 minutes each side) until golden brown.",
           "uses": [],
           "timer_minutes": 8
         },
         {
           "n": 3,
           "section": "Cook",
-          "text": "Turn down the heat completely when adding the milk and cream cheese. Let it thicken slowly then add the rest of the ingredients",
-          "uses": []
+          "text": "Cook the penne for 8 minutes, then save 100 ml of the pasta water.",
+          "uses": [
+            6
+          ],
+          "timer_minutes": 8
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Cook the chopped garlic and onion for about 1 minute.",
+          "uses": [],
+          "added": true,
+          "video_note": "The video cooks chopped garlic and onion here; the caption gives no amounts for them."
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Turn the heat all the way down, add the milk, cream cheese and pasta water, and let it thicken slowly.",
+          "uses": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Add the chicken, pasta and mozzarella and stir to combine.",
+          "uses": [
+            10
+          ]
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Garnish with chilli flakes and parsley.",
+          "uses": [
+            11
+          ]
         }
       ],
       "source": "Instagram recipe by @jalalsamfit (jalalsamfit on Instagram); the caption was read from the same recipe's public YouTube Short, (the Instagram reel link could not be listed without a login); imported 2026-12-05",
@@ -145905,10 +145970,7 @@
       "prep_minutes": 10,
       "notes": "Creator's macros per serving: 401 kcal and 42 g protein (from the caption). Servings: 4, from the caption. Salt: table salt 6 g (the source did not name a salt type, so table salt is assumed). Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: garnish chilli flakes & parsley.",
       "image": "images/high-protein-meal-prep-creamy-mozzarella-chicken-pasta-only-401-calori.jpg",
-      "video_checked": "2026-12-11",
-      "video_notes": [
-        "The video cooks chopped garlic and onion for about a minute before adding the sauce; the caption doesn't list them."
-      ]
+      "video_checked": "2026-12-11"
     },
     {
       "id": "high-protein-spicy-creamy-breakfast-wraps-only-300-calories",
