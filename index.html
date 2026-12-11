@@ -30,8 +30,25 @@
   <script src="./app.js"></script>
   <script>
     if ("serviceWorker" in navigator) {
+      /* v23: always check for a new service worker from the network, and reload once
+         if a newer service worker takes over a page that an older one was controlling. */
+      var hadController = !!navigator.serviceWorker.controller;
+      var reloading = false;
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        if (!hadController) { hadController = true; return; } /* first install: nothing stale to refresh */
+        if (reloading) return;
+        try {
+          var last = Number(sessionStorage.getItem("rb-sw-reload-at") || 0);
+          if (Date.now() - last < 30000) return; /* loop guard */
+          sessionStorage.setItem("rb-sw-reload-at", String(Date.now()));
+        } catch (e) {}
+        reloading = true;
+        window.location.reload();
+      });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(function (err) {
+        navigator.serviceWorker.register("./sw.js", { scope: "./", updateViaCache: "none" }).then(function (reg) {
+          reg.update().catch(function () {});
+        }).catch(function (err) {
           console.warn("SW registration failed", err);
         });
       });
