@@ -1,17 +1,20 @@
 /* Recipe Book service worker. Scope is ./ so this works under a /<repo>/ GitHub Pages path.
    The app shell and recipe book are precached. Images are cached as you view them
    so already-seen recipes still work offline, without a huge first-load download.
+   v24: adds dark mode files (theme.css, theme.js) to the precache.
    v23: navigations and app files are network-first (cache: "no-store"), so every
    visit shows the newest version while online. The saved cache is only used when
    the network fails (offline). Images stay cache-first. */
-const CACHE = "recipebook-v23";
-const IMAGE_CACHE = "recipebook-images-v23";
+const CACHE = "recipebook-v24";
+const IMAGE_CACHE = "recipebook-images-v24";
 const PRECACHE = [
   "./",
   "./index.html",
   "./app.js",
   "./app.css",
   "./app-pwa.css",
+  "./theme.css",
+  "./theme.js",
   "./manifest.webmanifest",
   "./recipes.json",
   "./credits.json",

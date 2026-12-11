@@ -129354,7 +129354,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken strips with the paprika, garlic powder, oregano and salt.",
           "uses": [
             0,
@@ -129366,7 +129366,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Coat the chicken strips in the buffalo sauce, then press them into the crushed cornflakes.",
           "uses": [
             5,
@@ -129376,13 +129376,13 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "If the crumbs do not stick well to the chicken, use a bowl with one whisked egg as a binder.",
           "uses": []
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add cooking spray to the chicken before cooking, then air fry for 12 minutes at 400F/200C.",
           "uses": [],
           "timer_minutes": 12,
@@ -129403,7 +129403,7 @@
         },
         {
           "n": 6,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Fill the tortilla wraps with the chicken, lettuce, tomato and buffalo garlic sauce, then roll up.",
           "uses": [
             7,
@@ -135341,7 +135341,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken pieces with the smoked paprika, salt, pepper, hot sauce and 1 tsp garlic and onion powder.",
           "uses": [
             0,
@@ -135352,7 +135352,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Coat the chicken in the beaten eggs, which helps bind the crumbs. Drip off the excess egg mix before placing the chicken into the crumbs.",
           "uses": [
             4
@@ -135613,7 +135613,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Marinate the chicken with the garlic, smoked paprika, onion powder, cinnamon, cumin, salt and pepper, olive oil, tomato paste and lemon juice for as long as possible. Overnight is best for flavor.",
           "uses": [
             0,
@@ -135630,13 +135630,13 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "When layering the meat, make sure it does not fall to the sides. You can use a regular baking dish to layer on.",
           "uses": []
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Bake the layered chicken in the oven until cooked through.",
           "uses": [],
           "added": true,
@@ -135644,7 +135644,7 @@
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "When the chicken is cooked, let it cool down, then use a sharp knife to cut it into thin strips and serve.",
           "uses": []
         },
@@ -137434,7 +137434,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken fillets with the oregano, garlic powder, chilli flakes, paprika and olive oil.",
           "uses": [
             0,
@@ -137448,7 +137448,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "To make the juiciest chicken, cook on medium heat for 5-6 minutes each side and let the chicken rest before chopping into cubes.",
           "uses": [],
           "timer_minutes": 6
@@ -139632,7 +139632,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Mix the soy sauce, honey, minced garlic, gochujang and sesame oil to make the sauce.",
           "uses": [
             1,
@@ -139645,7 +139645,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the beef in cooking spray or olive oil for 5-6 minutes, until brown, then add the sauce. Cook for another 5 minutes to get the beef golden and crispy.",
           "uses": [
             0
@@ -139654,7 +139654,7 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Sprinkle the beef with the sesame seeds.",
           "uses": [
             6
@@ -140744,7 +140744,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken with the salt, oregano, chilli flakes, onion powder, paprika and olive oil.",
           "uses": [
             0,
@@ -140759,7 +140759,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the chicken in the butter, making sure the heat is not too high. Lower the heat when adding the garlic, parsley and BBQ sauce.",
           "uses": [
             7,
@@ -140770,13 +140770,13 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Mix it all in until coated and juicy. This will give an incredible smoky flavor.",
           "uses": []
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Add the mozzarella on low heat, then cover until it melts. You can add a little water to steam better.",
           "uses": [
             11
@@ -141168,7 +141168,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken with the garlic, dried basil, chilli flakes, salt, smoked paprika and olive oil.",
           "uses": [
             0,
@@ -141361,7 +141361,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken with the garlic powder, black pepper, paprika and salt, then coat it well in the cornflour. You can skip the cornflour altogether if you do not have it.",
           "uses": [
             0,
@@ -141374,7 +141374,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the chicken in a pan until golden and cooked through, then set aside.",
           "uses": [],
           "added": true
@@ -142241,7 +142241,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken with the soy sauce, black pepper, garlic powder and chilli flakes, then cook it in the olive oil until cooked through. Set aside.",
           "uses": [
             0,
@@ -142503,7 +142503,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken with the oregano, garlic powder, onion powder, black pepper and light soy sauce, then coat it thoroughly with the corn flour to get the best crispy results. If you want to lower calories you can leave the cornflour out; the chicken will still taste amazing!",
           "uses": [
             0,
@@ -142517,7 +142517,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the chicken in the olive oil until golden and cooked through.",
           "uses": [
             7
@@ -142810,7 +142810,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Marinate the chicken with the garlic, tomato paste, salt and pepper, onion powder, cinnamon, paprika, olive oil and lemon juice, overnight for best flavor.",
           "uses": [
             0,
@@ -142871,7 +142871,7 @@
         },
         {
           "n": 7,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Oven bake the chicken for 15 minutes at 190C / 375F, or air fry for 12 minutes at 190C / 375F.",
           "uses": []
         },
@@ -143486,7 +143486,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Mix the soy sauce, honey, minced garlic, gochujang and sesame oil to make the sauce.",
           "uses": [
             1,
@@ -143499,13 +143499,13 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Use half of the sauce for the beef and the other half for the fried rice. You can add extra soy sauce if needed. To add more volume to the sauce, mix in a little water.",
           "uses": []
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the beef until most of the water has evaporated before adding the sauce. Let it cook with the sauce for a few minutes, until golden brown and crispy.",
           "uses": [
             0
@@ -143514,7 +143514,7 @@
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Sprinkle the beef with the sesame seeds and green onion.",
           "uses": [
             6,
@@ -143960,7 +143960,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the salmon cubes with the garlic powder, onion powder, paprika, black pepper and soy sauce.",
           "uses": [
             0,
@@ -143974,7 +143974,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Make sure each piece of salmon is well coated with cornflour to get the best crispness. Cook in the olive oil on medium heat for 2-3 minutes each side, until golden and crispy. You can use an air fryer or oven to cook the salmon and make it even crispier.",
           "uses": [
             6,
@@ -143984,7 +143984,7 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the mixed vegetables, scramble the eggs, then add the rice, soy sauce and oyster sauce and stir until combined.",
           "uses": [
             8,
@@ -144603,7 +144603,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Marinate the chicken with the garlic, smoked paprika, turmeric, garam masala, chilli powder, salt and pepper, yogurt and lemon juice, overnight for best flavor.",
           "uses": [
             0,
@@ -144619,7 +144619,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the chicken in a pan until cooked through, then set aside.",
           "uses": [],
           "added": true
@@ -144874,7 +144874,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season both sides of the steaks with the parsley, paprika, cumin, salt and pepper, 2 tsp garlic powder and olive oil. Marinate for as long as possible; overnight works perfectly for added flavor.",
           "uses": [
             0,
@@ -144887,13 +144887,13 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "When cooking the steak, make sure the heat is not too high, as you do not want the spices to burn. Depending on the thickness of the steak, cook 4 minutes each side, then repeat 2 minutes each side.",
           "uses": []
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Blend the avocado, yogurt, coriander, garlic, salt and pepper into a creamy avocado sauce.",
           "uses": [
             6,
@@ -145656,7 +145656,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Season the chicken strips with the paprika, parsley, cumin, garlic powder, chilli powder, salt, pepper and the lime juice.",
           "uses": [
             0,
@@ -145672,7 +145672,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Cook the chicken in a hot pan, stirring occasionally, until cooked through.",
           "uses": [],
           "added": true,
@@ -145693,7 +145693,7 @@
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Warm the wraps, then fill them with the chicken and avocado lime sauce and roll up.",
           "uses": [
             8
@@ -146410,7 +146410,7 @@
       "steps": [
         {
           "n": 1,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Peel and chop the boiled eggs (keep 3 egg yolks and 6 whites), then mix with the cream cheese, sriracha, red onion, parsley, sun dried tomatoes, salt, pepper and chilli flakes.",
           "uses": [
             0,
@@ -146425,7 +146425,7 @@
         },
         {
           "n": 2,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Spread the filling over the tortilla wraps and sprinkle with the mozzarella.",
           "uses": [
             7,
@@ -146436,13 +146436,13 @@
         },
         {
           "n": 3,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Fold and toast on a pan, then enjoy!",
           "uses": []
         },
         {
           "n": 4,
-          "section": "Ingredients",
+          "section": "Cook",
           "text": "Garnish with the parsley.",
           "uses": [
             9
