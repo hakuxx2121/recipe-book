@@ -114,12 +114,24 @@ function saveJson(key, val) {
   localStorage.setItem(key, JSON.stringify(val));
 }
 
+// Tag and source display labels. The "from Google Drive" tag shows as "RP books"
+// (Dec 11, 2026, 6:11 PM ET). Display only: recipes.json is unchanged, and filtering
+// matches on these display tags, so the renamed tag still filters and searches.
+const TAG_LABELS = { "from google drive": "RP books" };
+function displayTag(t) {
+  const key = String(t || "").trim().toLowerCase();
+  return Object.prototype.hasOwnProperty.call(TAG_LABELS, key) ? TAG_LABELS[key] : t;
+}
+function displaySource(s) {
+  return /^\s*google drive:?\s*$/i.test(String(s || "")) ? "RP books" : s;
+}
+
 function normalize(raw) {
   const macros = raw.macros || {};
   return {
     id: raw.id,
     title: raw.title || raw.name || "Untitled",
-    tags: Array.isArray(raw.tags) ? raw.tags : [],
+    tags: Array.isArray(raw.tags) ? raw.tags.map(displayTag) : [],
     servings: Number(raw.servings) || 1,
     prep: raw.prep_minutes ?? raw.prepMinutes ?? null,
     cook: raw.cook_minutes ?? raw.cookMinutes ?? null,
@@ -132,7 +144,7 @@ function normalize(raw) {
     ingredients: Array.isArray(raw.ingredients) ? raw.ingredients : [],
     steps: Array.isArray(raw.steps) ? [...raw.steps].sort((a, b) => (a.n || 0) - (b.n || 0)) : [],
     notes: raw.notes || "",
-    source: raw.source || "",
+    source: displaySource(raw.source || ""),
     image: raw.image || null,
     image_credit: raw.image_credit || null,
     url: raw.url || null,
@@ -809,13 +821,13 @@ function renderDetail(r) {
         ${stockPhotoCredit(r)}
         <p class="detail-times">${times.join("")}</p>
         <div class="detail-tags">${r.tags.map((t) => `<span class="mini-chip">${escapeHtml(t)}</span>`).join("")}</div>
+        ${sourceLink(r)}
         ${macrosBlock(r)}
         ${servingsBar(r)}
         <div class="detail-split">
           ${ingredientList(r)}
           ${stepsList(r)}
         </div>
-        ${sourceLink(r)}
         ${r.notes ? `<section class="notes"><h3>Notes</h3><p>${escapeHtml(r.notes)}</p></section>` : ""}
       </div>
     </main>
@@ -870,14 +882,54 @@ function sourceLink(r) {
     const m = String(r.source || "").match(/https?:\/\/[^\s;,)]+/);
     if (m) url = m[0].replace(/[.]+$/, "");
   }
-  if (!url) return "";
+  if (!url) return sourceBookPill(r);
   let host = "";
   try {
     const u = new URL(url);
     host = u.hostname.replace(/^www\./, "");
     if (/telegram/i.test(host) || /(^|\.)t\.me$/i.test(host)) return "";
   } catch (e) { return ""; }
-  return `<a class="src-link" href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">View original recipe<span>${escapeHtml(host)}</span></a>`;
+  const platform = sourcePlatform(host);
+  const platName = { instagram: "Instagram", tiktok: "TikTok", youtube: "YouTube" }[platform] || "";
+  return `<a class="src-link" href="${escapeAttr(url)}" target="_blank" rel="noopener" aria-label="Original recipe on ${escapeAttr(platName || host)} (opens in a new tab)">
+      <span class="src-ico" aria-hidden="true">${platform ? sourcePlatformIcon(platform) : linkIcon()}</span>
+      <span class="src-label">Original recipe</span>
+      <span class="src-host">${escapeHtml(host)}</span>
+      <span class="src-ext" aria-hidden="true">${externalIcon()}</span>
+    </a>`;
+}
+// RP cookbook credit: recipes from the RP cookbooks show the clean book name in the pill.
+// The map from recipe id to clean book name is written into rp-books.js by build_site.py.
+// Shown as a pill that is not a link, because no public URL is known for these books.
+function sourceBookPill(r) {
+  const books = (typeof window !== "undefined" && window.RP_BOOKS) || {};
+  const book = Object.prototype.hasOwnProperty.call(books, r.id) ? books[r.id] : "";
+  if (!book) return "";
+  return `<div class="src-link src-book">
+      <span class="src-ico" aria-hidden="true">${bookIcon()}</span>
+      <span class="src-label">Original recipe</span>
+      <span class="src-host">${escapeHtml(book)}</span>
+    </div>`;
+}
+function bookIcon() {
+  return `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg>`;
+}
+function sourcePlatform(host) {
+  if (/(^|\.)instagram\.com$/i.test(host)) return "instagram";
+  if (/(^|\.)tiktok\.com$/i.test(host)) return "tiktok";
+  if (/(^|\.)(youtube\.com|youtu\.be)$/i.test(host)) return "youtube";
+  return "";
+}
+function linkIcon() {
+  return `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.5-1.5"/></svg>`;
+}
+function sourcePlatformIcon(p) {
+  if (p === "instagram") return `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>`;
+  if (p === "tiktok") return `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.4 2.6 2.2 4.3 4.8 4.6"/></svg>`;
+  return `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none"/></svg>`;
+}
+function externalIcon() {
+  return `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>`;
 }
 function backIcon() {
   return `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M15.4 4.6 8 12l7.4 7.4 1.4-1.4L10.8 12l6-6z"/></svg>`;

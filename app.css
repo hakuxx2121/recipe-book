@@ -460,8 +460,20 @@ body.filters-open .tabbar { z-index: 1; }
 .tint-sand { background: linear-gradient(160deg, #dcc39a, #7A5A32); }
 
 
-.src-link { display: flex; flex-direction: column; justify-content: center; min-height: 48px; margin: 16px 0 4px; padding: 10px 14px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); color: var(--accent); font-weight: 650; font-size: 15px; text-decoration: none; }
-.src-link span { color: var(--muted); font-weight: 400; font-size: 12px; }
+/* Original recipe link: compact full-width row at the top of the recipe page (under the tags, above macros) */
+.src-link { display: flex; flex-direction: row; align-items: center; gap: 8px; min-height: 44px; margin: -4px 0 16px; padding: 8px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; box-shadow: var(--shadow); color: var(--ink); font-weight: 650; font-size: 14px; line-height: 1.2; text-decoration: none; }
+.src-link .src-ico { display: inline-flex; flex: none; color: var(--accent); }
+.src-link .src-label { color: var(--accent); white-space: nowrap; }
+.src-link .src-host { margin-left: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-weight: 400; font-size: 13px; text-align: right; }
+.src-link .src-ext { display: inline-flex; flex: none; color: var(--muted); }
+.src-link:hover { border-color: var(--accent); }
+.src-link:active { background: var(--surface-2); }
+.src-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.detail-tags:empty + .src-link { margin-top: 0; }
+/* RP cookbook credit: same pill, but not a link (no hover/active states, no arrow) */
+.src-link.src-book { cursor: default; }
+.src-link.src-book:hover { border-color: var(--line); }
+.src-link.src-book:active { background: var(--surface); }
 
 /* ——— Responsive layout: 390px phone through 1440px+ desktop ——— */
 .detail-split { display: flex; flex-direction: column; gap: 0; }
