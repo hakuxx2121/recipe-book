@@ -136,6 +136,7 @@ function normalize(raw) {
     image: raw.image || null,
     image_credit: raw.image_credit || null,
     url: raw.url || null,
+    videoNotes: Array.isArray(raw.video_notes) ? raw.video_notes.filter(Boolean) : [],
   };
 }
 function firstNum(...vals) {
@@ -205,6 +206,15 @@ function stepNote(ing) {
 }
 function addedLabel(step) {
   return step && step.added ? `<p class="step-added">Added by Recipe Bot, not in the original caption</p>` : "";
+}
+function videoNoteLabel(step) {
+  const n = step && typeof step.video_note === "string" ? step.video_note.trim() : "";
+  return n ? `<p class="video-note"><span aria-hidden="true">⚠</span> <span class="sr-only">Video check: </span>${escapeHtml(n)}</p>` : "";
+}
+function videoNotesBox(r) {
+  const list = (r.videoNotes || []).filter(Boolean);
+  if (!list.length) return "";
+  return `<div class="video-notes" role="note"><span class="video-notes-icon" aria-hidden="true">⚠</span><div>${list.map((t) => `<p>${escapeHtml(t)}</p>`).join("")}</div></div>`;
 }
 function stepAmount(ing, factor) {
   const base = formatAmount(ing, factor);
@@ -836,6 +846,7 @@ function stepsList(r) {
           <div class="step-main">
             <p class="step-text">${escapeHtml(text)}</p>
             ${addedLabel(step)}
+            ${videoNoteLabel(step)}
             ${timer}
             ${amounts ? `<div class="amts-block"><p class="amts-label">In this step</p>${amounts}</div>` : ""}
           </div>
@@ -847,6 +858,7 @@ function stepsList(r) {
     : "";
   return `<section class="steps">
     <div class="steps-head"><h3>Instructions</h3></div>
+    ${videoNotesBox(r)}
     ${scale}
     <ol class="step-list">${items}</ol>
   </section>`;

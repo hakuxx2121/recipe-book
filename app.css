@@ -542,3 +542,12 @@ body.filters-open .tabbar { z-index: 1; }
 
 .step-added { margin: -4px 0 8px; display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); font-size: 12px; line-height: 1.4; }
 .step-amts .ing-note { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+/* Video check notes (subtle amber) */
+.video-note { margin: -2px 0 8px; font-size: 12.5px; line-height: 1.4; color: #8A5A12; }
+.video-notes { display: flex; gap: 8px; align-items: flex-start; margin: 0 0 12px; padding: 8px 10px; border-radius: 10px;
+  background: rgba(214, 150, 30, 0.10); border: 1px solid rgba(214, 150, 30, 0.28); color: #8A5A12; font-size: 13px; line-height: 1.4; }
+.video-notes p { margin: 0 0 4px; }
+.video-notes p:last-child { margin-bottom: 0; }
+.video-notes-icon { flex: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
