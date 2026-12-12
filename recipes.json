@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "recipes": [
     {
       "id": "sweet-and-sticky-chicken",
@@ -146338,6 +146338,6408 @@
       "notes": "Creator's macros per serving: 311 kcal and 26 g protein (from the caption). Servings: 2, from the caption. Prep and cook times are this book's estimates; the caption gives none. No amount given in the source for: chopped red onion, fresh parsley, sun dried tomatoes (optional), salt, pepper, chilli flakes, low calorie tortilla wraps (brand: mission wraps), garnish w parsley. Steps rewritten 2026-12-06 as plain instructions based on the caption's method (times and temperatures unchanged); each ingredient's amount is listed under the step that uses it. Steps marked \"Added by Recipe Bot\" are not in the original caption.",
       "image": "images/high-protein-spicy-creamy-breakfast-wraps-only-300-calories.jpg",
       "video_checked": "2026-12-11"
+    },
+    {
+      "id": "soya-paratha",
+      "title": "Soya Paratha",
+      "tags": [
+        "indian",
+        "vegetarian",
+        "breakfast",
+        "high protein",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 12,
+      "cook_minutes": 30,
+      "ingredients": [
+        {
+          "section": "Recipe",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": 250,
+          "item": "soya bean flour",
+          "note": ""
+        },
+        {
+          "section": "Recipe",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": 340,
+          "item": "Greek yogurt",
+          "note": ""
+        },
+        {
+          "section": "Recipe",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 118,
+          "item": "warm water",
+          "note": ""
+        },
+        {
+          "section": "Recipe",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "amount not given in the source, so no gram weight; source did not name a salt type, so this book assumes table salt.; amount not given in the source, so no gram weight"
+        },
+        {
+          "section": "Recipe",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 27,
+          "item": "oil",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Dough",
+          "text": "Mix the soya bean flour, Greek yogurt, warm water, salt and oil, and knead into a dough.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Dough",
+          "text": "Cover and let the dough rest at least 30 minutes. If it seems dry after resting, add a splash of water and knead again.",
+          "uses": [],
+          "timer_minutes": 30
+        },
+        {
+          "n": 3,
+          "section": "Shape",
+          "text": "Form the dough into 10 even balls and roll each one out, using dry flour to stop it sticking.",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Shape",
+          "text": "Brush with a little oil, fold in half and then in half again into a triangle, and roll out the triangle.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Cook on a pan over medium-low heat, pressing so it cooks evenly, with a little oil on both sides.",
+          "uses": []
+        }
+      ],
+      "calories_per_serving": 465,
+      "protein_g_per_serving": 20,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 3 is this book's estimate. Salt: table salt (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption method.",
+      "source": "Instagram reel by @alaapmaniar",
+      "image": "images/soya-paratha.jpg",
+      "url": "https://www.instagram.com/reel/DXc_6MLjF86",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "crispy-nutty-bendekai",
+      "title": "Crispy Nutty Bendekai",
+      "tags": [
+        "indian",
+        "vegetarian",
+        "vegan",
+        "air fryer",
+        "snack",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 16,
+      "cook_minutes": 12,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 7.1,
+          "unit": "oz",
+          "grams": 200,
+          "item": "bhindi/ bendekai/ Ladyfingers, chopped",
+          "note": "200 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "grams": 12,
+          "item": "Rice flour",
+          "note": "1–2 tbsp in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 27,
+          "item": "Oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": null,
+          "item": "fried Bengal gram (Futana/ putani)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 36,
+          "item": "peanuts",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Handful of fried curry leaves",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": 12,
+          "item": "fried red chilies, chopped",
+          "note": "2–3 in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 11,
+          "item": "dry grated coconut",
+          "note": ""
+        },
+        {
+          "section": "Masala Mix",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "Red chili powder",
+          "note": ""
+        },
+        {
+          "section": "Masala Mix",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Turmeric powder",
+          "note": ""
+        },
+        {
+          "section": "Masala Mix",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Cumin powder",
+          "note": ""
+        },
+        {
+          "section": "Masala Mix",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 5.0,
+          "item": "powdered Sugar",
+          "note": ""
+        },
+        {
+          "section": "Masala Mix",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Okra",
+          "text": "Chop the okra into small pieces and put it in a mixing bowl. Add the rice flour and oil and toss until evenly coated.",
+          "uses": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Okra",
+          "text": "Air-fry at 200°C (392°F) for 10–15 minutes until crispy.",
+          "uses": [],
+          "timer_minutes": 12
+        },
+        {
+          "n": 3,
+          "section": "Mix",
+          "text": "In the same bowl, add the fried Bengal gram, peanuts, fried curry leaves, fried red chilies and dry grated coconut.",
+          "uses": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Masala mix",
+          "text": "Add the masala mix: red chili powder, turmeric, cumin, powdered sugar and salt.",
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Mix",
+          "text": "Toss everything together well. If it feels dry, add 1 tsp oil and mix again.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Serve right away, or let it cool and store in an airtight container.",
+          "uses": []
+        }
+      ],
+      "calories_per_serving": 615,
+      "protein_g_per_serving": 13,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (fried Bengal gram (Futana/ putani)). Servings are not stated in the source; 1 is this book's estimate. Salt: table salt (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @nids.lid",
+      "image": "images/crispy-nutty-bendekai.jpg",
+      "url": "https://www.instagram.com/reel/DVil2_FAlgR",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "matcha-earl-grey-tiramisu",
+      "title": "Matcha Earl Grey Tiramisu",
+      "tags": [
+        "dessert",
+        "vegetarian",
+        "make ahead",
+        "from Instagram"
+      ],
+      "servings": 5,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "marinate_minutes": 300,
+      "ingredients": [
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 51,
+          "item": "egg yolks",
+          "note": ""
+        },
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": 0.375,
+          "unit": "cup",
+          "grams": 80,
+          "item": "granulated sugar",
+          "note": "80 g in source"
+        },
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": null,
+          "item": "earl grey tea bags, cut open",
+          "note": ""
+        },
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.3,
+          "item": "vanilla",
+          "note": ""
+        },
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Pinch table salt",
+          "note": "a pinch (about 0.4 g, this book's estimate); source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": 8.0,
+          "unit": "oz",
+          "grams": 230,
+          "item": "mascarpone",
+          "note": "230 g in source"
+        },
+        {
+          "section": "Earl grey mascarpone cream",
+          "qty": 10.6,
+          "unit": "oz",
+          "grams": 300,
+          "item": "heavy cream, chilled",
+          "note": "300 g in source"
+        },
+        {
+          "section": "Assembly",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "pack of ladyfingers (you won’t use all)",
+          "note": ""
+        },
+        {
+          "section": "Matcha soak",
+          "qty": 2.75,
+          "unit": "tsp",
+          "grams": 7.0,
+          "item": "matcha powder sifted",
+          "note": "7 g in source"
+        },
+        {
+          "section": "Matcha soak",
+          "qty": 0.375,
+          "unit": "cup",
+          "grams": 100,
+          "item": "warm water",
+          "note": "100 g in source"
+        },
+        {
+          "section": "Matcha soak",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 8.3,
+          "item": "sugar",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Earl grey cream",
+          "text": "Blitz the granulated sugar and earl grey tea in a blender until it is a fine powder.",
+          "uses": [
+            1,
+            2
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Earl grey cream",
+          "text": "Add the sugar mixture to the egg yolks and whisk over a double boiler (the bowl should not touch the water) until doubled in size.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Earl grey cream",
+          "text": "Stir in the vanilla and salt and set aside.",
+          "uses": [
+            3,
+            4
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Earl grey cream",
+          "text": "In another bowl, whip the mascarpone and heavy cream to medium peaks. Do not over-whip or it turns grainy.",
+          "uses": [
+            5,
+            6
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Earl grey cream",
+          "text": "Gently fold the egg yolk mixture into the whipped cream.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Matcha soak",
+          "text": "Sift the matcha and whisk it with the warm water and sugar, ideally with a bamboo whisk or a frother.",
+          "uses": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "n": 7,
+          "section": "Assembly",
+          "text": "Dip each ladyfinger in the matcha soak and cover the bottom of the baking dish. Optionally sift a layer of matcha over it.",
+          "uses": [
+            7
+          ]
+        },
+        {
+          "n": 8,
+          "section": "Assembly",
+          "text": "Spread half of the cream over the ladyfingers.",
+          "uses": []
+        },
+        {
+          "n": 9,
+          "section": "Assembly",
+          "text": "Repeat with another layer of soaked ladyfingers and the rest of the cream.",
+          "uses": []
+        },
+        {
+          "n": 10,
+          "section": "Assembly",
+          "text": "Chill at least 5 hours, ideally overnight.",
+          "uses": [],
+          "timer_minutes": 300
+        },
+        {
+          "n": 11,
+          "section": "Serve",
+          "text": "Dust with matcha before serving.",
+          "uses": []
+        }
+      ],
+      "calories_per_serving": 510,
+      "protein_g_per_serving": 5,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (earl grey tea bags, cut open). Servings are not stated in the source; 5 is this book's estimate. Salt: Pinch table salt (about 0.4 g, estimated) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @emm_butter",
+      "image": "images/matcha-earl-grey-tiramisu.jpg",
+      "url": "https://www.instagram.com/reel/DSdqv_uivML",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "matcha-pistachio-chia-pudding",
+      "title": "Matcha Pistachio Chia Pudding",
+      "tags": [
+        "breakfast",
+        "dessert",
+        "vegetarian",
+        "meal prep",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 14,
+      "cook_minutes": 5,
+      "marinate_minutes": 180,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 80,
+          "item": "chia seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.75,
+          "unit": "cup",
+          "grams": 170,
+          "item": "plain Greek yogurt",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 244,
+          "item": "milk of choice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": null,
+          "item": "shelled pistachios (raw, unsalted)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tsp",
+          "grams": 5.0,
+          "item": "matcha powder (ceremonial grade if you can)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 59,
+          "item": "maple syrup",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.3,
+          "item": "vanilla extract",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Pinch of table salt",
+          "note": "a pinch (about 0.4 g, this book's estimate); source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Matcha milk",
+          "text": "Blend the milk, pistachios, matcha, maple syrup, vanilla and salt until completely smooth and bright green.",
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Pudding",
+          "text": "Put the Greek yogurt in a medium bowl, pour in the matcha pistachio milk and whisk until combined.",
+          "uses": [
+            1
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Pudding",
+          "text": "Stir in the chia seeds, wait 5 minutes, then stir again so they do not clump.",
+          "uses": [
+            0
+          ],
+          "timer_minutes": 5
+        },
+        {
+          "n": 4,
+          "section": "Pudding",
+          "text": "Cover and refrigerate at least 2–4 hours, or overnight, until thick and scoopable.",
+          "uses": [],
+          "timer_minutes": 180
+        },
+        {
+          "n": 5,
+          "section": "Serve",
+          "text": "Scoop into bowls and add toppings.",
+          "uses": []
+        }
+      ],
+      "calories_per_serving": 420,
+      "protein_g_per_serving": 20,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 2 is this book's estimate. Salt: Pinch of table salt (about 0.4 g, estimated) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover adds no amounts.",
+      "source": "Instagram reel by @lovelydelites",
+      "image": "images/matcha-pistachio-chia-pudding.jpg",
+      "url": "https://www.instagram.com/reel/DTizz-Rkmu-",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "air-fried-bhindi-masala",
+      "title": "Air-Fried Bhindi Masala",
+      "tags": [
+        "indian",
+        "vegetarian",
+        "air fryer",
+        "side dish",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 16,
+      "cook_minutes": 18,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 8.8,
+          "unit": "oz",
+          "grams": 250,
+          "item": "tender bhindi, chopped very small",
+          "note": "250 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 120,
+          "item": "small tomato, finely chopped",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "ginger–garlic paste",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "turmeric",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": null,
+          "item": "Kashmiri red chilli",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "cumin powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "coriander powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "amchur powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "pav bhaji masala (secret ingredient!)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 1.9,
+          "item": "kasuri methi",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "grams": 34,
+          "item": "ghee",
+          "note": "2–3 tbsp in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "lime juice (optional)",
+          "note": "amount not given in the source; \"a tiny drizzle\""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mix",
+          "text": "Put the chopped okra, tomato and ginger-garlic paste in a large bowl.",
+          "uses": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Mix",
+          "text": "Add the turmeric, Kashmiri chilli, cumin, coriander, amchur, pav bhaji masala, kasuri methi and salt.",
+          "uses": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Mix",
+          "text": "Add the ghee and mix well so the okra is fully coated.",
+          "uses": [
+            11
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Air fry",
+          "text": "Spread in the air fryer basket and air fry at 200°C (392°F) for 15–20 minutes, stirring every 5 minutes, until crisp and cooked through.",
+          "uses": [],
+          "timer_minutes": 18
+        },
+        {
+          "n": 5,
+          "section": "Serve",
+          "text": "Optionally finish with a little lime juice. Serve hot with dal or roti.",
+          "uses": [
+            12
+          ]
+        }
+      ],
+      "calories_per_serving": 375,
+      "protein_g_per_serving": 3,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out. Salt: table salt (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @_nibbly_",
+      "image": "images/air-fried-bhindi-masala.jpg",
+      "url": "https://www.instagram.com/reel/DRPFWDEEuQX",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "paneer-in-blankets-with-gravy",
+      "title": "Paneer in Blankets with Gravy",
+      "tags": [
+        "paneer",
+        "indian",
+        "vegetarian",
+        "high protein",
+        "snack",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 16,
+      "cook_minutes": 18,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Puff Pastry Sheet",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.21,
+          "unit": "lb",
+          "grams": 550,
+          "item": "Paneer",
+          "note": "550 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "grams": 35,
+          "item": "Greek Yogurt",
+          "note": "2-3 tbsp in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Garam masala",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 3.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Pepper",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Chilli Powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Turmeric",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "Cumin Powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "tsp",
+          "grams": 4.2,
+          "item": "Garlic (minced)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4.0,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "Gravy",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Chillies & Chives, garnish",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Paneer",
+          "text": "Slice the paneer into rectangles about half a finger long.",
+          "uses": [
+            1
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Marinade",
+          "text": "Mix the yogurt, garlic, turmeric, cumin, chilli powder, salt, pepper, garam masala and gravy. Add the paneer and coat it well.",
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Wrap",
+          "text": "Cut the puff pastry into squares a little bigger than the paneer. Wrap each piece tightly like a blanket and secure with a toothpick if needed.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Bake",
+          "text": "Bake at 180°C (356°F) for 15–20 minutes.",
+          "uses": [],
+          "timer_minutes": 18
+        },
+        {
+          "n": 5,
+          "section": "Serve",
+          "text": "Garnish with chives and chillies and drizzle with as much gravy as you like.",
+          "uses": [
+            11
+          ]
+        }
+      ],
+      "calories_per_serving": 565,
+      "protein_g_per_serving": 34,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (Puff Pastry Sheet, Gravy). Servings are not stated in the source; 3 is this book's estimate. Salt: table salt (3 g) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @whenmeateatsveg",
+      "image": "images/paneer-in-blankets-with-gravy.jpg",
+      "url": "https://www.instagram.com/reel/DRh9yGSCCaO",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "sweet-potato-casserole-with-braised-pork",
+      "title": "Sweet Potato Casserole with Braised Pork",
+      "tags": [
+        "pork",
+        "baking",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 12,
+      "prep_minutes": 16,
+      "cook_minutes": 215,
+      "ingredients": [
+        {
+          "section": "For the pork",
+          "qty": 4.0,
+          "unit": "lb",
+          "grams": 1814,
+          "item": "boneless pork butt/shoulder",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 140,
+          "item": "carrots",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": null,
+          "item": "stalks celery",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 150,
+          "item": "yellow onion",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": 4.0,
+          "unit": "each",
+          "grams": 16,
+          "item": "garlic",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": 4.0,
+          "unit": "each",
+          "grams": null,
+          "item": "rosemary sprigs",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": 360,
+          "item": "red wine",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Chicken stock to cover",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "For the pork",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 23,
+          "item": "AP flour",
+          "note": ""
+        },
+        {
+          "section": "For the pork",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt and pepper",
+          "note": "amount not given in the source (\"S&P\"); source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "For the pork",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Neutral oil for searing",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "For the potatoes",
+          "qty": 5.0,
+          "unit": "each",
+          "grams": 1000,
+          "item": "large sweet potatoes",
+          "note": ""
+        },
+        {
+          "section": "For the potatoes",
+          "qty": 5.0,
+          "unit": "oz",
+          "grams": 142,
+          "item": "@churnfoods cinnamon maples butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "chives",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Pork",
+          "text": "Season the pork heavily with salt and pepper.",
+          "uses": [
+            0,
+            9
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Pork",
+          "text": "Sear the pork in oil on all sides over medium-high heat.",
+          "uses": [
+            10
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Pork",
+          "text": "Remove the pork, add the carrots, celery, onion and garlic, and sauté 5 minutes.",
+          "uses": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "timer_minutes": 5
+        },
+        {
+          "n": 4,
+          "section": "Pork",
+          "text": "Add the flour and cook 2 more minutes.",
+          "uses": [
+            8
+          ],
+          "timer_minutes": 2
+        },
+        {
+          "n": 5,
+          "section": "Pork",
+          "text": "Add the wine and stir over medium heat until thickened.",
+          "uses": [
+            6
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Pork",
+          "text": "Return the pork, add the rosemary and enough chicken stock to just cover.",
+          "uses": [
+            5,
+            7
+          ]
+        },
+        {
+          "n": 7,
+          "section": "Pork",
+          "text": "Bring to a simmer, cover, and cook in the oven at 325°F for 2.5 hours.",
+          "uses": [],
+          "timer_minutes": 150
+        },
+        {
+          "n": 8,
+          "section": "Potatoes",
+          "text": "Prick the sweet potatoes all over with a fork and bake at 400°F for 1 hour, or until very tender.",
+          "uses": [
+            11
+          ],
+          "timer_minutes": 60
+        },
+        {
+          "n": 9,
+          "section": "Potatoes",
+          "text": "Purée the potatoes, season, and mix in the butter.",
+          "uses": [
+            12
+          ]
+        },
+        {
+          "n": 10,
+          "section": "Assemble",
+          "text": "Shred the cooked pork well.",
+          "uses": []
+        },
+        {
+          "n": 11,
+          "section": "Assemble",
+          "text": "Layer the pork, then the potatoes, and broil for 20 minutes.",
+          "uses": [],
+          "timer_minutes": 20
+        },
+        {
+          "n": 12,
+          "section": "Assemble",
+          "text": "Brush with more butter and finish with chives.",
+          "uses": [
+            13
+          ]
+        }
+      ],
+      "calories_per_serving": 565,
+      "protein_g_per_serving": 28,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (stalks celery, rosemary sprigs). Servings are not stated in the source; 12 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @chefalextrim",
+      "image": "images/sweet-potato-casserole-with-braised-pork.jpg",
+      "url": "https://www.instagram.com/reel/DPBtpKdDvu2",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "chicken-malai-seekh-kebab",
+      "title": "Chicken Malai Seekh Kebab",
+      "tags": [
+        "chicken",
+        "indian",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 21,
+      "cook_minutes": 30,
+      "ingredients": [
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.1,
+          "unit": "lb",
+          "grams": 500,
+          "item": "boneless chicken",
+          "note": "500 g in source"
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "medium onion",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 9.0,
+          "unit": "each",
+          "grams": 36,
+          "item": "garlic cloves",
+          "note": "8-10 in source"
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "inch piece of ginger",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": 12,
+          "item": "green chillies",
+          "note": "2-3 in source"
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Handful coriander leaves",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Handful mint leaves",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "coriander powder",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "cumin powder",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "garam masala powder",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": null,
+          "item": "crushed red chillies",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "chat malasa powder",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "ginger garlic paste",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "ghee",
+          "note": ""
+        },
+        {
+          "section": "For the kebab mixture",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "bread slice",
+          "note": ""
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 61,
+          "item": "curd",
+          "note": ""
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 119,
+          "item": "cream",
+          "note": ""
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": 3.5,
+          "unit": "tbsp",
+          "grams": 48,
+          "item": "mayonnaise",
+          "note": "3-4 tbsp in source"
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "note": "amount not given in the source",
+          "item": "Handful coriander leaves"
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": 10,
+          "note": "2-3 in source",
+          "item": "garlic cloves"
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": 1,
+          "unit": "each",
+          "grams": 5,
+          "note": "",
+          "item": "green chilli"
+        },
+        {
+          "section": "For the creamy malai mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "note": "to taste; source did not name a salt type, so this book assumes table salt.",
+          "item": "table salt"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Kebab mixture",
+          "text": "Coarsely blend the kebab ingredients together until well combined.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Kebab mixture",
+          "text": "Refrigerate the mixture for at least 30 minutes, then transfer it to a ziplock or piping bag (or shape the kebabs by hand).",
+          "uses": [],
+          "timer_minutes": 30
+        },
+        {
+          "n": 3,
+          "section": "Kebab mixture",
+          "text": "Press the mixture down by squeezing the bag to remove any air bubbles.",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Kebab mixture",
+          "text": "Grease the pan with a little oil and set the flame to low. Cut the tip of the bag and pipe the kebabs straight onto the pan. Once all are piped, raise the flame and cook until done. Smoke the kebabs for extra flavor and add a few sliced onions.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Malai mixture",
+          "text": "Blend the coriander leaves, garlic, green chilli and salt with a little water, then add to the curd, cream and mayonnaise and mix.",
+          "uses": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Add the malai mixture to the kebabs and mix. Serve with rumali roti or paratha.",
+          "uses": []
+        }
+      ],
+      "calories_per_serving": 570,
+      "protein_g_per_serving": 39,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (inch piece of ginger, bread slice). Servings are not stated in the source; 3 is this book's estimate. Salt: table salt (to taste, no amount given) — salt type is an added assumption; the source does not name one; table salt (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption. Ingredients and steps were already rebuilt by hand from the caption on 2026-12-12 and still match it.",
+      "source": "Instagram reel by @flavourtown_by_sana",
+      "image": "images/chicken-malai-seekh-kebab.jpg",
+      "url": "https://www.instagram.com/reel/DMxovrVhygO",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "chicken-tikka-biryani",
+      "title": "Chicken Tikka Biryani",
+      "tags": [
+        "chicken",
+        "curry",
+        "indian",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 14,
+      "cook_minutes": 8,
+      "marinate_minutes": 210,
+      "ingredients": [
+        {
+          "section": "Chicken marinade",
+          "qty": 1.1,
+          "unit": "lb",
+          "grams": 500,
+          "item": "chicken",
+          "note": "1/2 kg in source"
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "ginger garlic paste",
+          "note": ""
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "chopped coriander and mint leaves, a handful",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 122,
+          "item": "curd",
+          "note": ""
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "chicken tikka masala powder",
+          "note": ""
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "biryani masala powder",
+          "note": ""
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "food color, a pinch",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt, if required",
+          "note": "amount not given in the source, so no gram weight; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Chicken marinade",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "grams": 34,
+          "item": "oil",
+          "note": "2-3 tbsp in source"
+        },
+        {
+          "section": "Gravy",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "oil",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Gravy",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "bay leaf",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "cinnamon stick",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": null,
+          "item": "cloves",
+          "note": "2-3 in source"
+        },
+        {
+          "section": "Gravy",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": null,
+          "item": "green cardamom",
+          "note": "2-3 in source"
+        },
+        {
+          "section": "Gravy",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": null,
+          "item": "black peppercorns",
+          "note": "2-3 in source"
+        },
+        {
+          "section": "Gravy",
+          "qty": 2,
+          "unit": "each",
+          "grams": 300,
+          "item": "medium onions, thinly sliced",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "ginger garlic paste",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 3.5,
+          "unit": "each",
+          "grams": 420,
+          "item": "medium tomatoes, puréed",
+          "note": "3-4 in source"
+        },
+        {
+          "section": "Gravy",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "biryani masala powder",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "Kashmiri red chilli powder",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.5,
+          "item": "turmeric powder",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2,
+          "item": "coriander powder",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2,
+          "item": "garam masala powder",
+          "note": ""
+        },
+        {
+          "section": "Gravy",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "chopped coriander leaves, a few",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Gravy",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "slit green chillies, a few",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Gravy",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "water, to adjust consistency",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Rice",
+          "qty": 2,
+          "unit": "cup",
+          "grams": 450,
+          "item": "basmati rice, washed and soaked 30 minutes",
+          "note": "450 g / 2 cups in source"
+        },
+        {
+          "section": "Rice",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "water, enough to boil the rice",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Rice",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "amount not given in the source (\"the water should be salty enough\"), so no gram weight; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Rice",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "whole spices: cumin seeds, bay leaf, cinnamon stick, black peppercorns, cloves and green cardamom",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Rice",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "lemon juice",
+          "note": ""
+        },
+        {
+          "section": "Rice",
+          "qty": 4.5,
+          "unit": "each",
+          "grams": 22,
+          "item": "green chillies",
+          "note": "4-5 in source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Chicken marinade",
+          "text": "Mix the chicken with the ginger garlic paste, coriander and mint, curd, tikka masala, biryani masala, food color, salt if needed, and oil. Marinate at least 2–4 hours.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "timer_minutes": 180
+        },
+        {
+          "n": 2,
+          "section": "Chicken marinade",
+          "text": "Heat oil and fry the marinated chicken until cooked through.",
+          "uses": []
+        },
+        {
+          "n": 3,
+          "section": "Gravy",
+          "text": "Heat oil and add the bay leaf, cinnamon, cloves, cardamom and peppercorns.",
+          "uses": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Gravy",
+          "text": "Add the sliced onions and sauté until lightly golden, then add the ginger garlic paste and cook until the raw smell goes. Add any leftover marinade and sauté briefly.",
+          "uses": [
+            15,
+            16
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Gravy",
+          "text": "Add the tomato purée and the biryani masala, chilli powder, turmeric, coriander powder and garam masala. Mix, cover and cook until the oil separates.",
+          "uses": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Gravy",
+          "text": "Add a little water to adjust the consistency, add the chicken tikka pieces, cover and cook 7–10 minutes. Garnish with coriander and slit green chillies; optionally smoke for extra tikka flavor.",
+          "uses": [
+            23,
+            24,
+            25
+          ],
+          "timer_minutes": 8
+        },
+        {
+          "n": 7,
+          "section": "Rice",
+          "text": "Add salt, the whole spices, lemon juice and green chillies to enough water to boil the rice. The water should taste salty.",
+          "uses": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "n": 8,
+          "section": "Rice",
+          "text": "When the water boils, add the rice and cook until 90% done. Drain and set aside.",
+          "uses": [
+            26
+          ]
+        },
+        {
+          "n": 9,
+          "section": "Assemble",
+          "text": "Layer the rice over the chicken gravy, cover tightly and cook on low heat about 10 minutes so the rice finishes steaming.",
+          "uses": [],
+          "timer_minutes": 10,
+          "added": true
+        }
+      ],
+      "calories_per_serving": 775,
+      "protein_g_per_serving": 37,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 2 is this book's estimate. Salt: table salt- if required (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Steps marked \"added\" are in neither the caption nor the video audio; this book wrote them. Reel audio is music only (no speech), so steps follow the caption. The caption ends after par-boiling the rice, so the final layering step is added. Servings and macros re-estimated on 2026-12-12 for the full ingredient list (about 4 servings).",
+      "source": "Instagram reel by @flavourtown_by_sana",
+      "image": "images/chicken-tikka-biryani.jpg",
+      "url": "https://www.instagram.com/reel/DHyWc9tBO7J",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "boursin-sausage-and-veg-orzo",
+      "title": "Boursin Sausage and Veg Orzo",
+      "tags": [
+        "chicken",
+        "pasta",
+        "one pot",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 14,
+      "cook_minutes": 10,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "dry orzo",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "pack already cooked chicken sausage (4 sausages)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 200,
+          "item": "zucchini",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 120,
+          "item": "pint of cherry tomatoes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 4.0,
+          "item": "garlic & herb Boursin cheese",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": 474,
+          "item": "chicken bone broth @kettleandfire is our fav",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": 356,
+          "item": "water",
+          "note": "1-2 cup in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt, pepper & garlic powder",
+          "note": "amount not given in the source, so no gram weight; source did not name a salt type, so this book assumes table salt.; amount not given in the source, so no gram weight"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "oil",
+          "note": "amount not given in the source; \"a splash\""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "chili flakes (optional garnish)",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Prep",
+          "text": "Slice the sausage into thin rounds.",
+          "uses": [
+            1
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Prep",
+          "text": "Dice the zucchini and halve the cherry tomatoes.",
+          "uses": [
+            2,
+            3
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Heat a splash of oil in a large pot and add the sausage and vegetables.",
+          "uses": [
+            8
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Season with salt, pepper and garlic powder and cook, stirring, about 5 minutes until the vegetables soften.",
+          "uses": [
+            7
+          ],
+          "timer_minutes": 5
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Push the sausage and vegetables to the side and add the Boursin, orzo and broth.",
+          "uses": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Cover and simmer 10 minutes.",
+          "uses": [],
+          "timer_minutes": 10
+        },
+        {
+          "n": 7,
+          "section": "Cook",
+          "text": "Uncover, add 1 cup of water and stir until the cheese melts. Cook about 5 more minutes until thick and the orzo is cooked, adding a splash more water if it gets too thick.",
+          "uses": [
+            6
+          ],
+          "timer_minutes": 5
+        },
+        {
+          "n": 8,
+          "section": "Serve",
+          "text": "Serve, topped with chili flakes if you like. Reheat leftovers with a splash of water or broth.",
+          "uses": [
+            9
+          ]
+        }
+      ],
+      "calories_per_serving": 165,
+      "protein_g_per_serving": 26,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (dry orzo, pack already cooked chicken sausage (4 sausages)). Salt: table salt, pepper & garlic powder (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @happyandfull_",
+      "image": "images/boursin-sausage-and-veg-orzo.jpg",
+      "url": "https://www.instagram.com/reel/DMEmBOVsWMU",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "steak-buldak-ramen",
+      "title": "Steak Buldak Ramen",
+      "tags": [
+        "beef",
+        "eggs",
+        "noodles",
+        "korean",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 17,
+      "cook_minutes": 7,
+      "marinate_minutes": 120,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "each",
+          "grams": null,
+          "item": "steaks of choice",
+          "note": "1-2 in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "Packs Buldak Ramen",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4.0,
+          "unit": "tbsp",
+          "grams": 55,
+          "item": "Mayo",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 17,
+          "item": "Minced Garlic",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 34,
+          "item": "Egg Yolks",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 27,
+          "item": "Chili Oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Chopped green onions",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.5,
+          "unit": "each",
+          "grams": 125,
+          "item": "Ramen Eggs *See recipe Below",
+          "note": "2-3 in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.75,
+          "unit": "cup",
+          "grams": 191,
+          "item": "Soy Sauce",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 38,
+          "item": "Sugar",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "Sesame Oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "hot sauce",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "Rice Vinegar",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "oz",
+          "grams": 59,
+          "item": "Water",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Ramen eggs",
+          "text": "Boil the eggs for exactly 6 1/2 minutes, then plunge them into an ice bath.",
+          "uses": [
+            7
+          ],
+          "timer_minutes": 7
+        },
+        {
+          "n": 2,
+          "section": "Ramen eggs",
+          "text": "Stir together the soy sauce, sugar, sesame oil, hot sauce, rice vinegar and water.",
+          "uses": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Ramen eggs",
+          "text": "Put the eggs in a jar, pour over the marinade and marinate at least 2 hours, ideally overnight.",
+          "uses": [],
+          "timer_minutes": 120
+        },
+        {
+          "n": 4,
+          "section": "Steak",
+          "text": "Cook the steak the way you like it and slice it.",
+          "uses": [
+            0
+          ],
+          "added": true
+        },
+        {
+          "n": 5,
+          "section": "Noodles",
+          "text": "Boil the noodles, about 5 minutes.",
+          "uses": [
+            1
+          ],
+          "timer_minutes": 5
+        },
+        {
+          "n": 6,
+          "section": "Sauce",
+          "text": "In a bowl, stir the Buldak sauce packet and powder packet with the mayo, minced garlic and egg yolks.",
+          "uses": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 7,
+          "section": "Sauce",
+          "text": "Stir in 1/2 cup of the noodle water.",
+          "uses": []
+        },
+        {
+          "n": 8,
+          "section": "Assemble",
+          "text": "Add the noodles and top with chili oil, the steak, the ramen eggs and green onion.",
+          "uses": [
+            5,
+            6
+          ]
+        }
+      ],
+      "calories_per_serving": 685,
+      "protein_g_per_serving": 20,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (steaks of choice, Packs Buldak Ramen). Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Steps marked \"added\" are in neither the caption nor the video audio; this book wrote them. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @thebkydpalate",
+      "image": "images/steak-buldak-ramen.jpg",
+      "url": "https://www.instagram.com/reel/DLfMWvysRrp",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "foolproof-pork-chop",
+      "title": "Foolproof Pork Chop",
+      "tags": [
+        "pork",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 12,
+      "cook_minutes": 7,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "pork chops, bone in",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt and pepper",
+          "note": "amount not given in the source, so no gram weight; source did not name a salt type, so this book assumes table salt.; amount not given in the source, so no gram weight"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "avocado oil",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "sprig of rosemary",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "thyme",
+          "note": "from the video audio; not in the caption; amount not given"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "garlic",
+          "note": "from the video audio; not in the caption; amount not given"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Season",
+          "text": "Season the pork chops with salt and pepper and pat dry. The video seasons them 30 minutes before cooking.",
+          "uses": [
+            0,
+            1
+          ],
+          "timer_minutes": 30
+        },
+        {
+          "n": 2,
+          "section": "Sear",
+          "text": "Heat avocado oil in a stainless steel pan over medium heat, add the chops and sear 4 minutes until a crust forms.",
+          "uses": [
+            2
+          ],
+          "timer_minutes": 4
+        },
+        {
+          "n": 3,
+          "section": "Sear",
+          "text": "Turn the chops onto the fat cap and render the fat, about 4 minutes.",
+          "uses": [],
+          "timer_minutes": 4
+        },
+        {
+          "n": 4,
+          "section": "Sear",
+          "text": "Flip to the last side and sear another 4 minutes until a crust forms.",
+          "uses": [],
+          "timer_minutes": 4
+        },
+        {
+          "n": 5,
+          "section": "Baste",
+          "text": "Lower the heat, add the butter and rosemary (the video also adds thyme and garlic) and baste 2–4 minutes, until the pork reaches 135°F inside.",
+          "uses": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "timer_minutes": 3
+        },
+        {
+          "n": 6,
+          "section": "Rest",
+          "text": "Rest 5 minutes, then serve.",
+          "uses": [],
+          "timer_minutes": 5
+        }
+      ],
+      "calories_per_serving": 400,
+      "protein_g_per_serving": 40,
+      "macros_estimated": true,
+      "notes": "Salt: table salt and pepper (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Macros are a rough estimate for one bone-in chop (about 6 oz of meat) with its share of the butter; the source gives no weights. Checked against the caption and the reel voiceover (2026-12-12). The voiceover adds seasoning 30 minutes ahead and basting with thyme and garlic as well as rosemary.",
+      "source": "Instagram reel by @kellyscleankitchen",
+      "image": "images/foolproof-pork-chop.jpg",
+      "url": "https://www.instagram.com/reel/DLc1AoSRe9C",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "miso-salmon-bowl",
+      "title": "Miso Salmon Bowl",
+      "tags": [
+        "fish",
+        "rice",
+        "japanese",
+        "meal prep",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 18,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "pieces salmon, cubed",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 185,
+          "item": "cooked rice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "cucumber, thinly sliced",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 31,
+          "item": "miso paste",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 32,
+          "item": "soy sauce",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "mirin (optional, adds sweetness)",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 12,
+          "item": "sugar",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.5,
+          "item": "sesame oil",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 3.1,
+          "item": "grated ginger",
+          "note": ""
+        },
+        {
+          "section": "Miso marinade",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Cucumber salad",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "soy sauce",
+          "note": ""
+        },
+        {
+          "section": "Cucumber salad",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "rice vinegar",
+          "note": ""
+        },
+        {
+          "section": "Cucumber salad",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.2,
+          "item": "sugar",
+          "note": ""
+        },
+        {
+          "section": "My preferred toppings",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "green onions",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "My preferred toppings",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "sesame seeds",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Miso marinade",
+          "text": "Mix the miso, soy sauce, mirin, sugar, sesame oil, ginger and water until smooth and glossy.",
+          "uses": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Salmon",
+          "text": "Heat a pan, add the cubed salmon and sauté until lightly golden on all sides.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Salmon",
+          "text": "Pour the sauce over the salmon, lower the heat and simmer gently until coated and glossy.",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Cucumber salad",
+          "text": "Toss the cucumber slices with the soy sauce, rice vinegar and sugar.",
+          "uses": [
+            2,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Assemble",
+          "text": "Serve the salmon over the rice with the cucumber salad, topped with sesame seeds and green onions.",
+          "uses": [
+            1,
+            13,
+            14
+          ]
+        }
+      ],
+      "calories_per_serving": 530,
+      "protein_g_per_serving": 16,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (pieces salmon, cubed). Servings are not stated in the source; 1 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12). ⚠ The caption step dresses the cucumber with soy sauce, mirin and sugar, but its ingredient list says rice vinegar; the list is kept. The voiceover calls it a 3-ingredient sauce.",
+      "source": "Instagram reel by @jaida_ow",
+      "image": "images/miso-salmon-bowl.jpg",
+      "url": "https://www.instagram.com/reel/DJT_wzZTl_N",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "dahi-toast-sandwich",
+      "title": "Dahi Toast Sandwich",
+      "tags": [
+        "paneer",
+        "sandwich",
+        "indian",
+        "vegetarian",
+        "high protein",
+        "breakfast",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 14,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Sandwich",
+          "qty": 2,
+          "unit": "each",
+          "grams": null,
+          "item": "slices wholewheat bread",
+          "note": ""
+        },
+        {
+          "section": "Sandwich",
+          "qty": 2.8,
+          "unit": "oz",
+          "grams": 80,
+          "item": "low fat paneer (creator used Milky Mist)",
+          "note": "80 g in source"
+        },
+        {
+          "section": "Sandwich",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "grams": 8,
+          "item": "green chutney",
+          "note": ""
+        },
+        {
+          "section": "Sandwich",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "grams": 8,
+          "item": "Schezwan chutney",
+          "note": ""
+        },
+        {
+          "section": "Sandwich",
+          "qty": 5.5,
+          "unit": "each",
+          "grams": null,
+          "item": "cucumber and tomato slices",
+          "note": "5-6 in source"
+        },
+        {
+          "section": "Sandwich",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "slice cheese (optional)",
+          "note": ""
+        },
+        {
+          "section": "Besan mixture",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "grams": 11,
+          "item": "roasted besan",
+          "note": ""
+        },
+        {
+          "section": "Besan mixture",
+          "qty": 3.5,
+          "unit": "oz",
+          "grams": 100,
+          "item": "Greek yogurt or skyr",
+          "note": "100 g in source"
+        },
+        {
+          "section": "Besan mixture",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": 75,
+          "item": "onion, thinly sliced",
+          "note": ""
+        },
+        {
+          "section": "Besan mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "dhaniya (coriander leaves), a handful",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Besan mixture",
+          "qty": 1,
+          "unit": "each",
+          "grams": 5,
+          "item": "green chilli, chopped",
+          "note": ""
+        },
+        {
+          "section": "Besan mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "amount not given in the source, so no gram weight; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Besan mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "red chilli powder, aamchur and pepper",
+          "note": "amounts not given in the source"
+        },
+        {
+          "section": "Besan mixture",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "haldi (turmeric), a pinch",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Besan mixture",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 118,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Tadka",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 4.5,
+          "item": "ghee",
+          "note": ""
+        },
+        {
+          "section": "Tadka",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2,
+          "item": "jeera (cumin seeds)",
+          "note": ""
+        },
+        {
+          "section": "Tadka",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 3,
+          "item": "mustard seeds",
+          "note": ""
+        },
+        {
+          "section": "Tadka",
+          "qty": 7.5,
+          "unit": "each",
+          "grams": null,
+          "item": "curry leaves",
+          "note": "7-8 in source"
+        },
+        {
+          "section": "Sandwich",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "oil, for the pan",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Tadka",
+          "text": "Heat the ghee and add the jeera, mustard seeds and curry leaves until they sizzle.",
+          "uses": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "added": true
+        },
+        {
+          "n": 2,
+          "section": "Besan mixture",
+          "text": "Mix the besan, onion, Greek yogurt, dhaniya, green chilli, spices and 1/2 cup water, then pour in the sizzling tadka.",
+          "uses": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Toast",
+          "text": "Mix well and dunk the bread slices in the batter.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Toast",
+          "text": "Add some oil to a pan and fry the bread until golden brown on all sides.",
+          "uses": [
+            19
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Assemble",
+          "text": "Layer the toast with the chutneys, cheese, paneer and cucumber and tomato slices.",
+          "uses": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "calories_per_serving": 280,
+      "protein_g_per_serving": 26,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (Slices Wholewheat Bread, green chutney, Schezwan chutney, slice cheese (optional)). Servings are not stated in the source; 1 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Steps marked \"added\" are in neither the caption nor the video audio; this book wrote them. The reel voiceover is one intro line with no recipe detail, so steps follow the caption.",
+      "source": "Instagram reel by @fit.khurana",
+      "image": "images/dahi-toast-sandwich.jpg",
+      "url": "https://www.instagram.com/reel/DJZBiegTCm4",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "high-protein-jasmine-rice",
+      "title": "High-Protein Jasmine Rice",
+      "tags": [
+        "rice",
+        "high protein",
+        "side dish",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 13,
+      "cook_minutes": 40,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 185,
+          "item": "jasmine rice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "olive oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": 75,
+          "item": "onion, minced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": 356,
+          "item": "chicken stock",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 3.0,
+          "item": "table salt and pepper",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "note": "amount not given in the source; the caption line reads \"scoop\" with no number",
+          "item": "unflavored whey protein (Isopure)"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Prep",
+          "text": "Preheat the oven to 350°F.",
+          "uses": []
+        },
+        {
+          "n": 2,
+          "section": "Prep",
+          "text": "Rinse the rice until the water runs clear, then drain.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Rice",
+          "text": "In a small ovenproof pot over medium heat, sauté the onion in the olive oil, salting as you go, until translucent, 3–4 minutes. Add the rice and toast 2 minutes.",
+          "uses": [
+            1,
+            2
+          ],
+          "timer_minutes": 4
+        },
+        {
+          "n": 4,
+          "section": "Stock",
+          "text": "Meanwhile, bring the chicken stock to a simmer in another pot. Turn off the heat, whisk in the whey protein and season with salt and pepper.",
+          "uses": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Bake",
+          "text": "Stir the hot stock into the rice, bring to a simmer, cover and bake 18 minutes.",
+          "uses": [],
+          "timer_minutes": 18
+        },
+        {
+          "n": 6,
+          "section": "Bake",
+          "text": "Let it sit with the lid on 3 more minutes, then fluff with a fork.",
+          "uses": [],
+          "timer_minutes": 3
+        }
+      ],
+      "calories_per_serving": 635,
+      "protein_g_per_serving": 44,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 2 is this book's estimate. Salt: table salt and pepper (3 g) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption and gives no amount for the whey.",
+      "source": "Instagram reel by @kellyscleankitchen",
+      "image": "images/high-protein-jasmine-rice.jpg",
+      "url": "https://www.instagram.com/reel/DI1UbN-p6ub",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "lazy-salmon-rice",
+      "title": "Lazy Salmon Rice",
+      "tags": [
+        "fish",
+        "rice",
+        "japanese",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 185,
+          "item": "medium-grain white rice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "oz",
+          "grams": 170,
+          "item": ". salmon fillet",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "green onions, chopped",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "furikake",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 34,
+          "item": "sriracha",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "Kewpie mayo",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Optional: a splash of soy sauce",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Toppings",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "packet seaweed sheets",
+          "note": ""
+        },
+        {
+          "section": "Toppings",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 600,
+          "item": "Persian cucumbers, sliced",
+          "note": ""
+        },
+        {
+          "section": "Toppings",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 150,
+          "item": "avocado, sliced",
+          "note": ""
+        },
+        {
+          "section": "Toppings",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": null,
+          "item": "kimchi",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Rice",
+          "text": "Rinse and drain the rice 3–5 times, until the water runs clear.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Rice",
+          "text": "Put the rice and its usual amount of water in the rice cooker and lay the salmon on top.",
+          "uses": [
+            1
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Rice",
+          "text": "Cook on your usual setting (the creator uses Quick Cook).",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Mix",
+          "text": "When it is done, add the green onions, furikake, sriracha, Kewpie mayo and a splash of soy sauce if using.",
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Mix",
+          "text": "Gently break up the salmon and mix everything together.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Serve with more sriracha and mayo, seaweed sheets, cucumbers, avocado and kimchi.",
+          "uses": [
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "calories_per_serving": 565,
+      "protein_g_per_serving": 19,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (furikake, packet seaweed sheets, kimchi). Servings are not stated in the source; 3 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @mamalindacooks",
+      "image": "images/lazy-salmon-rice.jpg",
+      "url": "https://www.instagram.com/reel/DJKzsBXBnMs",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "samoa-style-apple-rings",
+      "title": "Samoa-Style Apple Rings",
+      "tags": [
+        "dessert",
+        "snack",
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 5,
+      "prep_minutes": 13,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 42,
+          "item": "sweetened coconut flakes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": 86,
+          "item": "creamy peanut butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 52,
+          "item": "nonfat Greek vanilla yogurt",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 20,
+          "item": "maple syrup",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 180,
+          "item": "Honeycrisp apple",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": 57,
+          "item": "melted dark chocolate",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Topping",
+          "text": "Mix the coconut flakes, peanut butter, yogurt and maple syrup until well combined.",
+          "uses": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Apple",
+          "text": "Slice the apple crosswise into rounds and cut out the seeded centers to make rings.",
+          "uses": [
+            4
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Assemble",
+          "text": "Spread the coconut mixture over the apple rings.",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Assemble",
+          "text": "Drizzle with the melted dark chocolate and chill before serving.",
+          "uses": [
+            5
+          ]
+        }
+      ],
+      "calories_per_serving": 295,
+      "protein_g_per_serving": 2,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @tisrarewegetout",
+      "image": "images/samoa-style-apple-rings.jpg",
+      "url": "https://www.instagram.com/reel/DAE4znvJKta",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "rice-cooker-curry",
+      "title": "Rice Cooker Curry",
+      "tags": [
+        "beef",
+        "curry",
+        "japanese",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 14,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "chopped tomatoes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "chopped potatoes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "chopped carrots",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 160,
+          "item": "chopped onion",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "chopped apple",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "lb",
+          "grams": 454,
+          "item": "ground beef",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4.0,
+          "unit": "each",
+          "grams": null,
+          "item": "squares Japanese curry mix",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 237,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "green onions, chopped",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cooked rice, for serving",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Cook",
+          "text": "Put the tomatoes, potatoes, carrots, onion and apple in the rice cooker.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Add the ground beef, curry mix squares and water.",
+          "uses": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Close the lid and run the white rice setting (or your usual rice setting).",
+          "uses": []
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "When the cycle ends, stir the curry well with a spatula.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Serve",
+          "text": "Serve over rice, topped with green onions.",
+          "uses": [
+            8,
+            9
+          ]
+        }
+      ],
+      "calories_per_serving": 660,
+      "protein_g_per_serving": 41,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (chopped tomatoes, chopped potatoes, chopped carrots, chopped apple). Servings are not stated in the source; 2 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @mamalindacooks",
+      "image": "images/rice-cooker-curry.jpg",
+      "url": "https://www.instagram.com/reel/DE6OgvdP4oE",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "microwave-chocolate-bar-cake",
+      "title": "Microwave Chocolate Bar Cake",
+      "tags": [
+        "dessert",
+        "vegetarian",
+        "microwave",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 14,
+      "cook_minutes": 10,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 122,
+          "item": "curd",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "baking soda",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.75,
+          "unit": "cup",
+          "grams": 150,
+          "item": "castor sugar",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "tbsp",
+          "grams": 82,
+          "item": "sunflower oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 61,
+          "item": "milk",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.75,
+          "unit": "cup",
+          "grams": 94,
+          "item": "all purpose flour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "tbsp",
+          "grams": 32,
+          "item": "cocoa powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 2.0,
+          "item": "baking powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "bar of dark chocolate",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Batter",
+          "text": "Mix the curd and baking soda and let it rest a minute until it puffs up.",
+          "uses": [
+            0,
+            1
+          ],
+          "timer_minutes": 1
+        },
+        {
+          "n": 2,
+          "section": "Batter",
+          "text": "Add the sugar, sunflower oil and milk and whisk until combined.",
+          "uses": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Batter",
+          "text": "Sift in the flour, cocoa powder and baking powder and mix into a smooth batter without overmixing.",
+          "uses": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Pour into a 5.5 x 3.5 inch microwave-safe mould and microwave on regular mode for 3 minutes.",
+          "uses": [],
+          "timer_minutes": 3
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Put a whole bar of dark chocolate on top and microwave about 2 minutes, until it just starts to melt.",
+          "uses": [
+            8
+          ],
+          "timer_minutes": 2
+        }
+      ],
+      "calories_per_serving": 615,
+      "protein_g_per_serving": 7,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 3 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @shivesh17",
+      "image": "images/microwave-chocolate-bar-cake.jpg",
+      "url": "https://www.instagram.com/reel/DHDnzzmvKMk",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "tiramisu-blended-oats",
+      "title": "Tiramisu Blended Oats",
+      "tags": [
+        "breakfast",
+        "dessert",
+        "vegan",
+        "tofu",
+        "meal prep",
+        "high protein",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "marinate_minutes": 60,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": 120,
+          "item": "oats",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 20,
+          "item": "chia seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "cacao powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "coffee",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.75,
+          "unit": "cup",
+          "grams": 427,
+          "item": "plant-based milk",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 39,
+          "item": "maple syrup",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "pinch of table salt",
+          "note": "a pinch (about 0.4 g, this book's estimate); source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Tofu Vanilla Cream",
+          "qty": 12.3,
+          "unit": "oz",
+          "grams": 350,
+          "item": "silken tofu",
+          "note": ""
+        },
+        {
+          "section": "Tofu Vanilla Cream",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.3,
+          "item": "vanilla paste",
+          "note": ""
+        },
+        {
+          "section": "Tofu Vanilla Cream",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 39,
+          "item": "maple syrup (or 2 Medjool dates)",
+          "note": ""
+        },
+        {
+          "section": "Tofu Vanilla Cream",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "cacao powder (for dusting)",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Oats",
+          "text": "Blend the oats, chia seeds, cacao powder, coffee, milk, maple syrup and salt for 30 seconds until smooth.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Oats",
+          "text": "Pour into 2–3 jars and refrigerate at least 1 hour.",
+          "uses": [],
+          "timer_minutes": 60
+        },
+        {
+          "n": 3,
+          "section": "Tofu vanilla cream",
+          "text": "Blend the silken tofu, vanilla and maple syrup until completely smooth.",
+          "uses": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Assemble",
+          "text": "Spoon the tofu cream over the oats, dust with cacao powder and refrigerate until you eat it.",
+          "uses": [
+            10
+          ]
+        }
+      ],
+      "calories_per_serving": 584,
+      "protein_g_per_serving": 31.5,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 584 kcal and 31.5 g protein per serving. Salt: pinch of table salt (about 0.4 g, estimated) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover adds no amounts.",
+      "source": "Instagram reel by @kirstykaminski",
+      "image": "images/tiramisu-blended-oats.jpg",
+      "url": "https://www.instagram.com/reel/C__G59uycDu",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "blueberry-dutch-baby",
+      "title": "Blueberry Dutch Baby",
+      "tags": [
+        "breakfast",
+        "eggs",
+        "vegetarian",
+        "baking",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 14,
+      "cook_minutes": 54,
+      "marinate_minutes": 15,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 4.0,
+          "unit": "tbsp",
+          "grams": 57,
+          "item": "butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "each",
+          "grams": 300,
+          "item": "eggs",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 244,
+          "item": "milk",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 125,
+          "item": "flour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 3.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "pinch of cinnamon",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.3,
+          "item": "vanilla",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "fresh blueberries",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "toppings: whipped cream, maple syrup, powdered sugar, yogurt or bananas",
+          "note": "amounts not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Batter",
+          "text": "Blend the eggs, milk, flour, salt, cinnamon and vanilla until smooth. Rest the batter 30 minutes at room temperature or up to overnight in the fridge.",
+          "uses": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "timer_minutes": 30
+        },
+        {
+          "n": 2,
+          "section": "Bake",
+          "text": "Preheat the oven to 425°F.",
+          "uses": []
+        },
+        {
+          "n": 3,
+          "section": "Bake",
+          "text": "Cut the butter into pats in a 9x13 inch dish or 14 inch cast iron pan, add the blueberries and heat in the oven 2–3 minutes until the butter melts.",
+          "uses": [
+            0,
+            7
+          ],
+          "timer_minutes": 3
+        },
+        {
+          "n": 4,
+          "section": "Bake",
+          "text": "Pour the batter over the butter and berries and bake right away for 22 minutes, until the edges puff up and brown.",
+          "uses": [],
+          "timer_minutes": 22
+        },
+        {
+          "n": 5,
+          "section": "Serve",
+          "text": "Slice and serve warm with your toppings.",
+          "uses": [
+            8
+          ]
+        }
+      ],
+      "calories_per_serving": 485,
+      "protein_g_per_serving": 20,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (fresh blueberries). Servings are not stated in the source; 3 is this book's estimate. Salt: table salt (3 g) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. The reel voiceover is a few unrelated words, so steps follow the caption.",
+      "source": "Instagram reel by @7inthewoods",
+      "image": "images/blueberry-dutch-baby.jpg",
+      "url": "https://www.instagram.com/reel/C-btEK6RLtG",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "banana-and-tomato-sabzi",
+      "title": "Banana and Tomato Sabzi",
+      "tags": [
+        "indian",
+        "vegetarian",
+        "side dish",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 240,
+          "item": "very ripe bananas",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 240,
+          "item": "pints cherry tomatoes halved or diced tomatoes",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "ghee",
+          "note": "amount not given in the source; used for the spices and for frying the bananas"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "cumin seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "pinch of asafetida / hing",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.125,
+          "unit": "tsp",
+          "grams": 0.3,
+          "item": "turmeric",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "coriander powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "red chili powder or more to taste",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 10,
+          "item": "dried red chilies",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Diamond Crystal kosher salt",
+          "note": "to taste (\"a generous amount\"); no gram weight given; the source says kosher salt without a brand, so this book assumes Diamond Crystal."
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "lemon juice",
+          "note": "to taste; the caption method says the juice of half a lemon, or to taste"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Tomatoes",
+          "text": "Cut the tomatoes and set them aside.",
+          "uses": [
+            1
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Spices",
+          "text": "Heat ghee in a pan and add the cumin seeds. When they sizzle, add the asafetida, turmeric, coriander powder, red chili powder and dried red chilies and fry just until aromatic.",
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Tomatoes",
+          "text": "Quickly add the tomatoes and a generous amount of kosher salt. Cook them down, pressing with the back of a spoon, until jammy.",
+          "uses": [
+            9
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Tomatoes",
+          "text": "Taste, add more salt if needed, and stir in the juice of half a lemon, or to taste.",
+          "uses": [
+            10
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Bananas",
+          "text": "When the tomatoes are almost done, cut the bananas and fry them in ghee in a hot pan for a few minutes until caramelized on each side.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Put the bananas on top of the tomatoes and serve.",
+          "uses": []
+        }
+      ],
+      "calories_per_serving": 280,
+      "protein_g_per_serving": 5,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 1 is this book's estimate. Salt: Diamond Crystal kosher salt, to taste (no amount given, so no gram weight); the brand is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12). The voiceover says to cut the bananas only when the tomatoes are almost done so they do not brown.",
+      "source": "Instagram reel by @rootedinspice",
+      "image": "images/banana-and-tomato-sabzi.jpg",
+      "url": "https://www.instagram.com/reel/C7UdRTPvsR1",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "paneer-stuffed-sabudana-vada",
+      "title": "Paneer Stuffed Sabudana Vada",
+      "tags": [
+        "paneer",
+        "indian",
+        "vegetarian",
+        "snack",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "Dry sabudana",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 400,
+          "item": "medium size boiled potato ( around 1 cup boiled and mashed)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "each",
+          "grams": 7.5,
+          "item": "green chillies ( adjust taste accordingly)",
+          "note": "1-2 in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 3.1,
+          "item": "Ginger",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt /Sendha namak for fasting",
+          "note": "amount not given in the source, so no gram weight; source did not name a salt type, so this book assumes table salt.; amount not given in the source, so no gram weight"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 73,
+          "item": "roasted peanuts",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 0.6,
+          "item": "Garam masala (MDH)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Handful chopped cilantro",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.75,
+          "unit": "tsp",
+          "grams": 1.9,
+          "item": "Cumin seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "grams": 12,
+          "item": "RIce flour ( kuttu /buckwheat flour for fasting )",
+          "note": "1-2 tbsp in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Oil for greasing the appepan",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Stuffing",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "fresh paneer, for the stuffing",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Stuffing",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "green chillies, cilantro, black salt or sendha namak, and cumin seeds, for the stuffing",
+          "note": "amounts not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Soak",
+          "text": "Wash the sabudana several times and soak it overnight.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Soak",
+          "text": "Grind half of the roasted peanuts into a powder.",
+          "uses": [
+            5
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Vada mix",
+          "text": "In the morning, drain the excess water. Add the mashed potatoes, flour, salt, ginger, cilantro, cumin seeds, green chillies, garam masala and peanut powder and mix well.",
+          "uses": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Stuffing",
+          "text": "Mix the paneer with green chillies, cilantro, black salt or sendha namak, and cumin seeds.",
+          "uses": [
+            11,
+            12
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Shape",
+          "text": "Divide the mix into about 10 equal balls and flatten each one by hand. Add some stuffing, close it into a ball and press it into a patty.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Cook",
+          "text": "Brush an appe pan with oil, heat it, and cook the vadas on low to medium heat until crispy on both sides, brushing on more oil when you turn them (the creator brushes oil 3 times).",
+          "uses": [
+            10
+          ]
+        }
+      ],
+      "calories_per_serving": 780,
+      "protein_g_per_serving": 29,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (Dry sabudana). Servings are not stated in the source; 1 is this book's estimate. Salt: table salt /Sendha namak for fasting (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @herhealthypalate",
+      "image": "images/paneer-stuffed-sabudana-vada.jpg",
+      "url": "https://www.instagram.com/reel/C5i9zG8OUYd",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "coffee-chocolate-protein-mousse",
+      "title": "Coffee Chocolate Protein Mousse",
+      "tags": [
+        "dessert",
+        "tofu",
+        "vegan",
+        "high protein",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 13,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 10.6,
+          "unit": "oz",
+          "grams": 300,
+          "item": "block silken tofu",
+          "note": "300 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 90,
+          "item": "melted dark chocolate",
+          "note": "90 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "hemp seeds",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.2,
+          "unit": "oz",
+          "grams": 5.0,
+          "item": "instant coffee (feel free to add more if you like coffee flavour)",
+          "note": "5 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 40,
+          "item": "maple syrup (optional sweetener)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 4.5,
+          "item": "coconut oil (optional, for melting the chocolate)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "chocolate flakes, for topping",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mousse",
+          "text": "Melt the dark chocolate, with 1 tsp coconut oil if melting it in the microwave.",
+          "uses": [
+            1,
+            5
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Mousse",
+          "text": "Blend the silken tofu, hemp seeds, coffee, sweetener and melted chocolate until smooth.",
+          "uses": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Chill",
+          "text": "Pour into jars and refrigerate at least 2 hours, ideally overnight.",
+          "uses": [],
+          "timer_minutes": 120
+        },
+        {
+          "n": 4,
+          "section": "Serve",
+          "text": "Top with chocolate flakes or other toppings before serving.",
+          "uses": [
+            6
+          ]
+        }
+      ],
+      "calories_per_serving": 408,
+      "protein_g_per_serving": 19,
+      "macros_estimated": false,
+      "notes": "Creator's macros: 408 kcal and 19 g protein per serving. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @gigi_goes_vegan",
+      "image": "images/coffee-chocolate-protein-mousse.jpg",
+      "url": "https://www.instagram.com/reel/C3ugIOBr17J",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "carrot-halwa-pie",
+      "title": "Carrot Halwa Pie",
+      "tags": [
+        "dessert",
+        "baking",
+        "indian",
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 13,
+      "cook_minutes": 40,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "unsalted butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 4.5,
+          "unit": "each",
+          "grams": null,
+          "item": "green cardamom pods, broken",
+          "note": "4-5 in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.1,
+          "unit": "lb",
+          "grams": 500,
+          "item": "grated carrots",
+          "note": "500 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 7.1,
+          "unit": "oz",
+          "grams": 200,
+          "item": "condensed milk",
+          "note": "200 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Handful of dry fruits and nuts. (We used cashews ans sultanas)",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 10.6,
+          "unit": "oz",
+          "grams": 300,
+          "item": "pastry (shortcrust)",
+          "note": "300 g in source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Carrot halwa",
+          "text": "Heat the butter in a pan until it starts to brown, then add the cardamom pods.",
+          "uses": [
+            0,
+            1
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Carrot halwa",
+          "text": "Add the grated carrots and cook 10 minutes, stirring now and then so they do not catch.",
+          "uses": [
+            2
+          ],
+          "timer_minutes": 10
+        },
+        {
+          "n": 3,
+          "section": "Carrot halwa",
+          "text": "Add the condensed milk and cook until the mixture comes together and no liquid is left.",
+          "uses": [
+            3
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Carrot halwa",
+          "text": "Sprinkle over the nuts and dry fruits, then let it cool to room temperature.",
+          "uses": [
+            4
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Pie",
+          "text": "Blind bake a pastry case, spoon in the cooled halwa, cover with another sheet of pastry and bake about 30 minutes at 160°C fan (320°F).",
+          "uses": [
+            5
+          ],
+          "timer_minutes": 30
+        }
+      ],
+      "calories_per_serving": 525,
+      "protein_g_per_serving": 11,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (green cardamom pods, broken). Servings are not stated in the source; 2 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @bakewithrahul",
+      "image": "images/carrot-halwa-pie.jpg",
+      "url": "https://www.instagram.com/reel/CzeBIVJtmDf",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "10-minute-creamy-paneer",
+      "title": "Creamy Paneer with Capsicum",
+      "tags": [
+        "paneer",
+        "indian",
+        "vegetarian",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 16,
+      "cook_minutes": 2,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 150,
+          "item": "sliced onion",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": null,
+          "item": "coloured capsicum",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 8.5,
+          "item": "ginger garlic chopped",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 5.0,
+          "item": "chilli",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "chilli powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "turmeric",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "dhaniya powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 7.5,
+          "item": "garam masala",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 119,
+          "item": "cream",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 7.1,
+          "unit": "oz",
+          "grams": 200,
+          "item": "paneer",
+          "note": "200 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Coriander leaves to garnish",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Cook",
+          "text": "Cook the butter, onion and ginger garlic until the onion is translucent.",
+          "uses": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Add the capsicum, chilli, chilli powder, turmeric, dhaniya powder, salt and cream, and cook on low heat until the oil separates.",
+          "uses": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Add the paneer and garam masala and cook 2 minutes.",
+          "uses": [
+            8,
+            11
+          ],
+          "timer_minutes": 2
+        },
+        {
+          "n": 4,
+          "section": "Serve",
+          "text": "Garnish with coriander leaves and serve.",
+          "uses": [
+            12
+          ]
+        }
+      ],
+      "calories_per_serving": 605,
+      "protein_g_per_serving": 22,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (coloured capsicum). Servings are not stated in the source; 2 is this book's estimate. Salt: table salt (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption.",
+      "source": "Instagram reel by @ohmyvegggies",
+      "image": "images/10-minute-creamy-paneer.jpg",
+      "url": "https://www.instagram.com/reel/CxKd5F9y3uD",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "pumpkin-spice-chocolate-chip-cookies",
+      "title": "Pumpkin Spice Chocolate Chip Cookies",
+      "tags": [
+        "dessert",
+        "baking",
+        "vegetarian",
+        "vegan",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 12,
+      "cook_minutes": 12,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 120,
+          "item": "ripe banana (mashed)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 57,
+          "item": "almond butter (or any nut butter)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "pure pumpkin",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 80,
+          "item": "oats (I used gluten-free)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": 57,
+          "item": "dark chocolate chips",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.6,
+          "item": "pumpkin spice",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "flaky sea salt (optional)",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Dough",
+          "text": "In a small bowl, mix the mashed banana, almond butter, pumpkin and pumpkin spice.",
+          "uses": [
+            0,
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Dough",
+          "text": "Stir in the oats.",
+          "uses": [
+            3
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Dough",
+          "text": "Fold in the chocolate chips.",
+          "uses": [
+            4
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Bake",
+          "text": "Scoop onto a lined baking sheet and flatten (the batch makes 6 cookies). Add more chips on top if you like.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Bake",
+          "text": "Bake 12 minutes at 400°F.",
+          "uses": [],
+          "timer_minutes": 12
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Sprinkle with flaky sea salt if you like, and serve.",
+          "uses": [
+            6
+          ]
+        }
+      ],
+      "calories_per_serving": 550,
+      "protein_g_per_serving": 9,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (pure pumpkin). Servings are not stated in the source; 2 is this book's estimate. Salt: flaky sea salt, optional, to finish (no amount given, so no gram weight). Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @lindsay.keosayian",
+      "image": "images/pumpkin-spice-chocolate-chip-cookies.jpg",
+      "url": "https://www.instagram.com/reel/CxoOC56uhpm",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "creamy-peanut-ramen-hack",
+      "title": "Creamy Peanut Ramen",
+      "tags": [
+        "noodles",
+        "eggs",
+        "quick",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "packs of instant ramen",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 100,
+          "item": "eggs",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "kewpie mayo",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 32,
+          "item": "peanut butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 12,
+          "item": "garlic cloves",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Spring onion",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 4.5,
+          "item": "sesame oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 118,
+          "item": "boiled organic water ( from the ramen )",
+          "note": ""
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Spring onion",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Chili oil",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Sesame seeds",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Noodles",
+          "text": "Cook the ramen noodles in water and set them aside, keeping 1/2 cup of the cooking water.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Sauce",
+          "text": "In a bowl, mix the ramen seasoning, eggs, Kewpie mayo, peanut butter, garlic, spring onion and sesame oil.",
+          "uses": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Sauce",
+          "text": "Add the hot noodle water and mix.",
+          "uses": [
+            7
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Noodles",
+          "text": "Add the noodles to the sauce and mix well.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Garnish",
+          "text": "Top with spring onion, chili oil and sesame seeds.",
+          "uses": [
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "calories_per_serving": 620,
+      "protein_g_per_serving": 14,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (packs of instant ramen). Servings are not stated in the source; 1 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. The reel voiceover is in Malay and the transcript is too garbled to use, so steps follow the caption.",
+      "source": "Instagram reel by @geniuseatss",
+      "image": "images/creamy-peanut-ramen-hack.jpg",
+      "url": "https://www.instagram.com/reel/Cwz1YB_vzAg",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "spinach-artichoke-dip",
+      "title": "Spinach Artichoke Dip",
+      "tags": [
+        "vegetarian",
+        "high protein",
+        "snack",
+        "from Instagram"
+      ],
+      "servings": 4,
+      "prep_minutes": 14,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 227,
+          "item": "nonfat Greek yogurt",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 226,
+          "item": "low fat cottage cheese (blended)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "can artichokes, drained and diced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "cup",
+          "grams": 60,
+          "item": "frozen chopped spinach",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 56,
+          "item": "low fat mozzarella cheese",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.8,
+          "item": "garlic powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 3.3,
+          "item": "onion powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt and pepper",
+          "note": "to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "additional mozzarella (optional)",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Parmesan cheese, for topping",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Prep",
+          "text": "Preheat the oven to 425°F.",
+          "uses": []
+        },
+        {
+          "n": 2,
+          "section": "Spinach",
+          "text": "Thaw 2 cups of the frozen spinach in a strainer, then wring out the water in a dish towel.",
+          "uses": [
+            3
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Dip",
+          "text": "Blend the cottage cheese until smooth, then mix it in a large bowl with the Greek yogurt.",
+          "uses": [
+            0,
+            1
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Dip",
+          "text": "Add the artichokes, spinach, onion powder, garlic powder, salt and pepper and mix well.",
+          "uses": [
+            2,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Bake",
+          "text": "Spread in an 8x8 baking dish and top with the mozzarella (plus extra if you like) and Parmesan.",
+          "uses": [
+            4,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Bake",
+          "text": "Bake 20 minutes, then broil 3–5 minutes. Let it cool before eating.",
+          "uses": [],
+          "timer_minutes": 20
+        }
+      ],
+      "calories_per_serving": 176,
+      "protein_g_per_serving": 17.0,
+      "macros_estimated": false,
+      "notes": "Creator's macros: about 176 kcal and 17 g protein per serving. Salt: table salt and pepper (to taste, no amount given) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. The reel audio is a song lyric with no recipe detail, so steps follow the caption.",
+      "source": "Instagram reel by @mariannas_pantry",
+      "image": "images/spinach-artichoke-dip.jpg",
+      "url": "https://www.instagram.com/reel/Cw23j75Ohtx",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "bang-bang-chicken",
+      "title": "Bang Bang Chicken",
+      "tags": [
+        "chicken",
+        "air fryer",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 3,
+      "prep_minutes": 14,
+      "cook_minutes": 22,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 675,
+          "item": "Chicken Breast",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 110,
+          "item": "Mayo",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": null,
+          "item": "Sweet Chili Sauce",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 17,
+          "item": "Sriracha",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "Paprika",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 6.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 2.8,
+          "item": "Garlic Powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 3.3,
+          "item": "Onion Powder",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cilantro, for garnish",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cooked rice, for serving",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Chicken",
+          "text": "Score the chicken breasts.",
+          "uses": [
+            0
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Chicken",
+          "text": "Season the chicken with the salt, paprika, garlic powder and onion powder.",
+          "uses": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Sauce",
+          "text": "Mix the mayo, sweet chili sauce and sriracha.",
+          "uses": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Air fry",
+          "text": "Put the chicken in the air fryer and spoon some sauce over it.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Air fry",
+          "text": "Air fry at 390°F for 22 minutes.",
+          "uses": [],
+          "timer_minutes": 22
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Take the chicken out, add more sauce, garnish with cilantro and serve over rice.",
+          "uses": [
+            8,
+            9
+          ]
+        }
+      ],
+      "calories_per_serving": 530,
+      "protein_g_per_serving": 52,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 3 is this book's estimate. Salt: table salt (6 g) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. The reel voiceover is an intro with no recipe detail, so steps follow the caption.",
+      "source": "Instagram reel by @flavorsbyfrangipane",
+      "image": "images/bang-bang-chicken.jpg",
+      "url": "https://www.instagram.com/reel/Cu2GAQTtKK5",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "potato-mochi-from-demon-slayer",
+      "title": "Potato Mochi Skewers with Soy Glaze",
+      "tags": [
+        "japanese",
+        "vegetarian",
+        "snack",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 15,
+      "cook_minutes": 18,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": 400,
+          "item": "medium potatoes, quartered (350g)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "potato starch",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Shredded mozzarella cheese",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Oil",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "nori sheet",
+          "note": ""
+        },
+        {
+          "section": "Sauce/glaze",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "soy sauce",
+          "note": ""
+        },
+        {
+          "section": "Sauce/glaze",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 32,
+          "item": "dark soy sauce",
+          "note": ""
+        },
+        {
+          "section": "Sauce/glaze",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "mirin",
+          "note": ""
+        },
+        {
+          "section": "Sauce/glaze",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 12,
+          "item": "sugar",
+          "note": ""
+        },
+        {
+          "section": "Sauce/glaze",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "butter",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Mochi",
+          "text": "Boil the potatoes 10–15 minutes until fork tender. Drain, mash in a large bowl and mix in the potato starch.",
+          "uses": [
+            0,
+            1
+          ],
+          "timer_minutes": 12
+        },
+        {
+          "n": 2,
+          "section": "Mochi",
+          "text": "Take a ball of potato dough, press an indent with your thumb, fill it with shredded mozzarella and cover with more dough.",
+          "uses": [
+            2
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Mochi",
+          "text": "Shallow fry in an oiled pan about 3 minutes per side until golden. Let cool, then thread onto skewers.",
+          "uses": [
+            3
+          ],
+          "timer_minutes": 3
+        },
+        {
+          "n": 4,
+          "section": "Glaze",
+          "text": "Simmer the soy sauce, dark soy sauce, mirin, sugar and butter in a small saucepan about 3 minutes until thickened, then brush it onto the mochi.",
+          "uses": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "timer_minutes": 3
+        },
+        {
+          "n": 5,
+          "section": "Serve",
+          "text": "Add a square of nori to each mochi and eat right away.",
+          "uses": [
+            4
+          ]
+        }
+      ],
+      "calories_per_serving": 480,
+      "protein_g_per_serving": 12,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (pieces, potato starch, nori sheet). Servings are not stated in the source; 1 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover matches the caption. Makes about 9 pieces.",
+      "source": "Instagram reel by @erictriesit",
+      "image": "images/potato-mochi-from-demon-slayer.jpg",
+      "url": "https://www.instagram.com/reel/Ct6zVkFAD3a",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "sushi-waffle-mosaic",
+      "title": "Sushi Rice Waffles with Tuna and Salmon",
+      "tags": [
+        "fish",
+        "rice",
+        "japanese",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 12,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "cup",
+          "grams": 185,
+          "item": "uncooked sushi rice, cooked according to package instructions",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "rice wine vinegar, divided",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "grams": 6.8,
+          "item": "sesame oil",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "mirin",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 6.0,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Waffles",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "cooking spray",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Topping",
+          "qty": 3,
+          "unit": "oz",
+          "grams": 85,
+          "item": "sushi-grade tuna, cut into small cubes",
+          "note": ""
+        },
+        {
+          "section": "Topping",
+          "qty": 3,
+          "unit": "oz",
+          "grams": 85,
+          "item": "sushi-grade salmon, cut into small cubes",
+          "note": ""
+        },
+        {
+          "section": "Topping",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 33,
+          "item": "cucumber, finely diced",
+          "note": ""
+        },
+        {
+          "section": "Topping",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": 75,
+          "item": "avocado, cut into small cubes",
+          "note": ""
+        },
+        {
+          "section": "Topping",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "low sodium soy sauce",
+          "note": ""
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "wasabi, for garnish",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "sriracha, for garnish",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Kewpie mayonnaise, for garnish",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "sesame seeds, for garnish",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Garnish",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "green onion, finely sliced, for garnish",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Rice",
+          "text": "Mix the cooked sushi rice with 1 tbsp of the rice wine vinegar, the sesame oil, mirin and salt.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Waffles",
+          "text": "Heat a small waffle maker and grease it with cooking spray. Cook half the rice until golden and crispy, then repeat with the rest.",
+          "uses": [
+            5
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Assemble",
+          "text": "Fill the waffle holes with alternating tuna, salmon, cucumber and avocado cubes.",
+          "uses": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Assemble",
+          "text": "Drizzle with soy sauce, dot with wasabi, sriracha and Kewpie mayo, and finish with sesame seeds and green onion.",
+          "uses": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "calories_per_serving": 615,
+      "protein_g_per_serving": 27,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 1 is this book's estimate. Salt: table salt (6 g) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover adds no amounts. The caption lists 2 tbsp rice wine vinegar \"divided\" but its method only uses 1 tbsp. Macros re-estimated on 2026-12-12 with the fish and avocado included.",
+      "source": "Instagram reel by @alexawhatsfordinner",
+      "image": "images/sushi-waffle-mosaic.jpg",
+      "url": "https://www.instagram.com/reel/CtcooeWr_xB",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "brisket-street-corn-tacos",
+      "title": "Brisket Street Corn Tacos",
+      "tags": [
+        "beef",
+        "mexican",
+        "pressure cooker",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 8,
+      "prep_minutes": 16,
+      "cook_minutes": 40,
+      "ingredients": [
+        {
+          "section": "Spice rub",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "grams": 11,
+          "item": "chipotle powder",
+          "note": ""
+        },
+        {
+          "section": "Spice rub",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 7,
+          "item": "paprika",
+          "note": ""
+        },
+        {
+          "section": "Spice rub",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 3,
+          "item": "dried oregano",
+          "note": ""
+        },
+        {
+          "section": "Spice rub",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 6,
+          "item": "ground allspice",
+          "note": ""
+        },
+        {
+          "section": "Spice rub",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2,
+          "item": "coriander",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 27,
+          "item": "olive oil",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 3,
+          "unit": "lb",
+          "grams": 1361,
+          "item": "brisket, divided into 4 chunks",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 6,
+          "unit": "each",
+          "grams": 24,
+          "item": "garlic cloves, minced",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 1,
+          "unit": "each",
+          "grams": 150,
+          "item": "sweet onion, diced",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 0.75,
+          "unit": "cup",
+          "grams": 180,
+          "item": "orange juice",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "lime, juiced",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 14,
+          "unit": "oz",
+          "grams": 397,
+          "item": "can crushed tomatoes",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "chipotle adobo sauce",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": 2,
+          "unit": "cup",
+          "grams": 474,
+          "item": "beef stock",
+          "note": ""
+        },
+        {
+          "section": "Brisket",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt and pepper",
+          "note": "to taste; no gram weight given; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Street corn",
+          "qty": 4,
+          "unit": "each",
+          "grams": null,
+          "item": "ears corn, husked and grilled in a skillet",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 3,
+          "unit": "tbsp",
+          "grams": 41,
+          "item": "mayo",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 1,
+          "unit": "each",
+          "grams": 4,
+          "item": "garlic clove, minced",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "lime, zest and juice",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": 33,
+          "item": "sliced scallions",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 0.333,
+          "unit": "cup",
+          "grams": 40,
+          "item": "grated cotija cheese",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 4,
+          "item": "minced cilantro",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 1,
+          "unit": "each",
+          "grams": 14,
+          "item": "jalapeño, diced",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 1.3,
+          "item": "chili powder",
+          "note": ""
+        },
+        {
+          "section": "Street corn",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 1.5,
+          "item": "table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Spice rub",
+          "text": "Mix the chipotle powder, paprika, oregano, allspice and coriander.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Brisket",
+          "text": "Rub a few teaspoons of the spice mix on all sides of the brisket chunks.",
+          "uses": [
+            6
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Brisket",
+          "text": "Brown the brisket on all sides in the olive oil in an Instant Pot or Dutch oven, then remove it.",
+          "uses": [
+            5
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Brisket",
+          "text": "Sauté the onion and garlic until soft, scraping up the brown bits.",
+          "uses": [
+            7,
+            8
+          ]
+        },
+        {
+          "n": 5,
+          "section": "Brisket",
+          "text": "Add the rest of the spice mix with the orange juice, lime juice, crushed tomatoes, adobo sauce, beef stock, salt and pepper.",
+          "uses": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "n": 6,
+          "section": "Brisket",
+          "text": "Return the meat, submerged in the liquid, and pressure cook 40 minutes (or simmer on low on the stove about 2 hours).",
+          "uses": [],
+          "timer_minutes": 40
+        },
+        {
+          "n": 7,
+          "section": "Brisket",
+          "text": "Take out the meat, shred it, put it back in the pot and cook 8–10 more minutes.",
+          "uses": [],
+          "timer_minutes": 9
+        },
+        {
+          "n": 8,
+          "section": "Street corn",
+          "text": "Mix the grilled corn, mayo, garlic, lime zest and juice, scallions, cotija, cilantro, jalapeño, chili powder and salt. Refrigerate until you need it.",
+          "uses": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "n": 9,
+          "section": "Serve",
+          "text": "Serve the brisket and street corn in tortillas.",
+          "uses": [],
+          "added": true
+        }
+      ],
+      "calories_per_serving": 440,
+      "protein_g_per_serving": 38,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (lime, juiced, chipotle adobo sauce, ears corn, husked and grilled in a skillet). Servings are not stated in the source; 3 is this book's estimate. Salt: table salt, to taste for the brisket (no amount given) and 1/4 tsp (1.5 g) in the street corn; the salt type is an added assumption. Recipe from the caption of the creator's reel. Steps marked \"added\" are in neither the caption nor the video audio; this book wrote them. Reel audio is music only (no speech), so steps follow the caption. Servings and macros re-estimated on 2026-12-12 for the full ingredient list. The jalapeño lime ranch is on the creator's website and not included here.",
+      "source": "Instagram reel by @badbatchbaking",
+      "image": "images/brisket-street-corn-tacos.jpg",
+      "url": "https://www.instagram.com/reel/Cp7cbcyMOGt",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "small-serve-strawberry-cheesecake",
+      "title": "Small-Batch Strawberry Cheesecake",
+      "tags": [
+        "dessert",
+        "vegetarian",
+        "baking",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 14,
+      "cook_minutes": 52,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "each",
+          "grams": null,
+          "item": "digestive biscuits",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 43,
+          "item": "melted butter",
+          "note": "⚠ the voiceover says salted butter; the caption just says butter"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 116,
+          "item": "cream cheese, softened",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 30,
+          "item": "whipping/fresh cream",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "grams": 3.9,
+          "item": "corn flour",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 2.2,
+          "item": "vanilla extract",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 61,
+          "item": "condensed milk",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": null,
+          "item": "strawberries, puree",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "each",
+          "grams": null,
+          "item": "extra strawberries, chopped",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Base",
+          "text": "Blend the biscuits until fully crushed, add the melted butter and blend again.",
+          "uses": [
+            0,
+            1
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Base",
+          "text": "Press the crumbs evenly into a 4 inch springform pan and chill 10–15 minutes.",
+          "uses": [],
+          "timer_minutes": 12
+        },
+        {
+          "n": 3,
+          "section": "Filling",
+          "text": "Mix the cream cheese, cream, condensed milk, cornflour and vanilla until fully combined.",
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Filling",
+          "text": "Pour over the biscuit base. Wrap the bottom of the pan in two layers of foil so nothing leaks.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Bake",
+          "text": "Set the pan in a bigger dish of hot water and bake in a preheated 160°C (320°F) oven about 40 minutes.",
+          "uses": [],
+          "timer_minutes": 40
+        },
+        {
+          "n": 6,
+          "section": "Chill",
+          "text": "Run a knife around the edge while it is still warm, then chill 2–4 hours.",
+          "uses": [],
+          "timer_minutes": 180
+        },
+        {
+          "n": 7,
+          "section": "Topping",
+          "text": "Top with the strawberry purée and chopped strawberries, then slice and serve.",
+          "uses": [
+            7,
+            8
+          ]
+        }
+      ],
+      "calories_per_serving": 505,
+      "protein_g_per_serving": 7,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (digestive biscuits, strawberries, puree, extra strawberries, chopped). Servings are not stated in the source; 2 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12).",
+      "source": "Instagram reel by @shivesh17",
+      "image": "images/small-serve-strawberry-cheesecake.jpg",
+      "url": "https://www.instagram.com/reel/CoKE4hhpYq7",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "banoffee-pie",
+      "title": "Banoffee Pie",
+      "tags": [
+        "dessert",
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 13,
+      "cook_minutes": 35,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "packet lotus biscuits (32 biscuits)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 6.0,
+          "unit": "tbsp",
+          "grams": 85,
+          "item": "melted butter",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": null,
+          "item": "can condensed milk",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 360,
+          "item": "bananas,sliced",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 119,
+          "item": "whipped cream",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Chocolate shavings, to garnish",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Dulce de leche",
+          "text": "Submerge the unopened can of condensed milk in a large pan of water and simmer 3 hours. Let it cool completely before opening; you can do this a day ahead.",
+          "uses": [
+            2
+          ],
+          "timer_minutes": 180
+        },
+        {
+          "n": 2,
+          "section": "Crust",
+          "text": "Crush the biscuits and mix them with the melted butter until evenly coated.",
+          "uses": [
+            0,
+            1
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Crust",
+          "text": "Press into the bottom and sides of an 8 inch tart pan and chill 30–40 minutes.",
+          "uses": [],
+          "timer_minutes": 35
+        },
+        {
+          "n": 4,
+          "section": "Assemble",
+          "text": "Spread the dulce de leche over the crust.",
+          "uses": []
+        },
+        {
+          "n": 5,
+          "section": "Assemble",
+          "text": "Top with the banana slices, cover with whipped cream and garnish with chocolate shavings.",
+          "uses": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "calories_per_serving": 645,
+      "protein_g_per_serving": 3,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values; ingredients without a weight are left out (packet lotus biscuits (32 biscuits), can condensed milk). Servings are not stated in the source; 2 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12); the voiceover says the dulce de leche was made a day ahead.",
+      "source": "Instagram reel by @shivesh17",
+      "image": "images/banoffee-pie.jpg",
+      "url": "https://www.instagram.com/reel/CoHfusapPIc",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "sticky-sesame-tofu",
+      "title": "Sticky Sesame Tofu",
+      "tags": [
+        "tofu",
+        "asian",
+        "vegan",
+        "high protein",
+        "dinner",
+        "from Instagram"
+      ],
+      "servings": 2,
+      "prep_minutes": 17,
+      "cook_minutes": 26,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 1.32,
+          "unit": "lb",
+          "grams": 600,
+          "item": "firm tofu",
+          "note": "600 g in source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "cornstarch",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 59,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 2.0,
+          "unit": "tbsp",
+          "grams": 16,
+          "item": "cornstarch",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 3.0,
+          "unit": "tbsp",
+          "grams": 48,
+          "item": "soy sauce",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 13,
+          "item": "molasses / brown sugar",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "rice vinegar",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 1.0,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "ketchup",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 0.5,
+          "unit": "tsp",
+          "grams": 0.9,
+          "item": "chili flakes",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 3.0,
+          "unit": "each",
+          "grams": 12,
+          "item": "minced garlic cloves",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": 1.0,
+          "unit": "tsp",
+          "grams": 3.1,
+          "item": "minced ginger",
+          "note": ""
+        },
+        {
+          "section": "Sauce",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Sesame oil (for frying)",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Sauce",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "sesame seeds",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Sauce",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Fresh cilantro / green onion",
+          "note": "amount not given in the source"
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Tofu",
+          "text": "Preheat the oven to 200°C (400°F).",
+          "uses": []
+        },
+        {
+          "n": 2,
+          "section": "Tofu",
+          "text": "Break the tofu into small chunks by hand, toss with the cornstarch and bake 20–30 minutes until crispy.",
+          "uses": [
+            0,
+            1
+          ],
+          "timer_minutes": 25
+        },
+        {
+          "n": 3,
+          "section": "Sauce",
+          "text": "Meanwhile, stir the water, cornstarch, soy sauce, molasses or brown sugar, rice vinegar, ketchup and chili flakes together in a jar.",
+          "uses": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "n": 4,
+          "section": "Sauce",
+          "text": "When the tofu is ready, heat sesame oil in a pan, add the garlic and ginger and fry 1 minute. Pour in the sauce and cook until sticky.",
+          "uses": [
+            9,
+            10,
+            11
+          ],
+          "timer_minutes": 1
+        },
+        {
+          "n": 5,
+          "section": "Finish",
+          "text": "Add the tofu and mix well.",
+          "uses": []
+        },
+        {
+          "n": 6,
+          "section": "Serve",
+          "text": "Serve as is or with rice, topped with sesame seeds and cilantro or green onion.",
+          "uses": [
+            12,
+            13
+          ]
+        }
+      ],
+      "calories_per_serving": 575,
+      "protein_g_per_serving": 51,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 2 is this book's estimate. Salt: none in the source (0 g). If you add any, this book assumes table salt (Morton); that is an added assumption. Recipe from the caption of the creator's reel. Reel audio is music only (no speech), so steps follow the caption.",
+      "source": "Instagram reel by @itsvegansis",
+      "image": "images/sticky-sesame-tofu.jpg",
+      "url": "https://www.instagram.com/reel/CklBkZxKq0Q",
+      "video_checked": "2026-12-12"
+    },
+    {
+      "id": "cookie-baked-oatmeal",
+      "title": "Cookie Baked Oatmeal",
+      "tags": [
+        "breakfast",
+        "eggs",
+        "baking",
+        "vegetarian",
+        "from Instagram"
+      ],
+      "servings": 1,
+      "prep_minutes": 13,
+      "cook_minutes": 20,
+      "ingredients": [
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "cup",
+          "grams": 40,
+          "item": "oats",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": 60,
+          "item": "banana (the spottier the better!)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1.0,
+          "unit": "each",
+          "grams": 50,
+          "item": "egg",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "cup",
+          "grams": 61,
+          "item": "milk of choice (I used homemade cashew)",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Pinch of table salt",
+          "note": "a pinch (about 0.4 g, this book's estimate); ⚠ the voiceover says sea salt; the caption just says salt, so this book keeps table salt."
+        },
+        {
+          "section": "Ingredients",
+          "qty": 0.25,
+          "unit": "tsp",
+          "grams": 1.2,
+          "item": "baking soda",
+          "note": ""
+        },
+        {
+          "section": "Ingredients",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "Chocolate chips",
+          "note": "amount not given in the source"
+        },
+        {
+          "section": "Ingredients",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": null,
+          "item": "sweetener of choice (optional: honey, maple syrup, coconut sugar or brown sugar)",
+          "note": ""
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Batter",
+          "text": "Blend the oats, banana, egg, milk, salt, baking soda and sweetener (if using) until fully combined.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "n": 2,
+          "section": "Bake",
+          "text": "Pour the batter into an oven-safe baking dish and top with chocolate chips.",
+          "uses": [
+            6
+          ]
+        },
+        {
+          "n": 3,
+          "section": "Bake",
+          "text": "Bake at 350°F for 20–25 minutes.",
+          "uses": [],
+          "timer_minutes": 22
+        }
+      ],
+      "calories_per_serving": 315,
+      "protein_g_per_serving": 16,
+      "macros_estimated": true,
+      "notes": "Macros are estimated (not in the source), from typical USDA values. Servings are not stated in the source; 1 is this book's estimate. Salt: Pinch of table salt (about 0.4 g, estimated) — salt type is an added assumption; the source does not name one. Recipe from the caption of the creator's reel. Checked against the caption and the reel voiceover (2026-12-12).",
+      "source": "Instagram reel by @callascleaneats",
+      "image": "images/cookie-baked-oatmeal.jpg",
+      "url": "https://www.instagram.com/reel/Cm9euu6MDv4",
+      "video_checked": "2026-12-12"
     }
   ]
 }
