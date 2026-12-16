@@ -1,6 +1,6 @@
 # Food-Related Saved Posts
 
-Compiled 2026-11-27 from the user's Instagram and Facebook saved items, to hand to his Grok bot. Updated 2026-12-09 by the weekly sync (4 new Instagram items; 577 entries total). Dates are the posts' original posting dates (Instagram) or the date saved (Facebook). Items marked **[borderline]** are food-adjacent rather than a clear recipe or restaurant — e.g. a cafe guide, a cookbook promo, or diet advice — included per the "when in doubt, include" rule.
+Compiled 2026-11-27 from the user's Instagram and Facebook saved items, to hand to his Grok bot. Updated 2026-12-16 by the weekly sync (1 new Instagram item; 578 entries total). Dates are the posts' original posting dates (Instagram) or the date saved (Facebook). Items marked **[borderline]** are food-adjacent rather than a clear recipe or restaurant — e.g. a cafe guide, a cookbook promo, or diet advice — included per the "when in doubt, include" rule.
 
 ## Instagram — my account, "Food" collection (24)
 
@@ -3442,7 +3442,7 @@ These were not in the Food collection — food posts found while paging the full
 - **Link:** https://www.instagram.com/p/B7jLXZZBhaO/
 - **What it is:** Huge honor to be on the @markbellspowerproject with @marksmellybell, @nsimainyang and @iamandrewz!! We talked about dieting, the CARNIVORE DIET and the @rpstrength RP Diet App!
 
-## Instagram — my account, new saves since 2026-11-27 (weekly sync) (4)
+## Instagram — my account, new saves since 2026-11-27 (weekly sync) (5)
 
 ### 574. Caramelized Onion Chicken Pasta
 - **Author:** @jalalsamfit
@@ -3468,6 +3468,12 @@ These were not in the Food collection — food posts found while paging the full
 - **Link:** https://www.instagram.com/reel/DewWmecTE_g/
 - **What it is:** Four easy chicken marinades to keep high-protein meal prep interesting; recipes via comment.
 
+### 578. Gajar Halwa Pie
+- **Author:** @thezaiqaguy
+- **Posted:** 2026-12-10
+- **Link:** https://www.instagram.com/reel/Dgx-bu-I6Xq/
+- **What it is:** Gajar halwa reimagined as a Pakistani-style pumpkin pie — spiced carrot filling baked in pie crusts, topped with saffron whipped cream; full recipe in the post (makes two pies).
+
 ## Facebook (2)
 
 ### 572. Crockpot Mongolian Beef & Noodles
@@ -3487,6 +3493,7 @@ These were not in the Food collection — food posts found while paging the full
 - **Instagram (my account):** 1,534 total saved items reported by the API. Fully reviewed: the Food (25), Japan (23), Useful (3), "Funny vids" (12) and "Canada and Montana" (3) collections — 66 items — plus the full saved list in a complete sweep (1,423 saves returned across 119 pages, including the 120 most recent). Two coverage gaps remain: 111 saves reported in the total were never returned by the API before pagination ended, and 21 items that live only inside collections do not appear in the main saved-list pagination (those 21 are already in this file from the collection review). Candidates were pre-filtered by food keywords (985 of 1,423 flagged) and the 436 unflagged saves were also scanned by hand, since the keyword filter has known false negatives.
 - **Instagram (my cooking account):** 1 total saved item, reviewed (item 34).
 - **Facebook:** 17 total saved items, all reviewed; 2 food items.
-- **Totals:** 575 food-related Instagram saves + 2 Facebook saves = **577 entries**. Of the Instagram entries, 52 are marked [borderline].
+- **Totals:** 576 food-related Instagram saves + 2 Facebook saves = **578 entries**. Of the Instagram entries, 52 are marked [borderline].
 - **Weekly sync 2026-12-09:** checked both accounts' saved lists from the newest saves. 9 new saves on my account (4 food, 5 not food) and no new saves on my cooking account (its 1 save is still the overnight oats, item 34). Added items 574–577. No saves failed to return in this run.
+- **Weekly sync 2026-12-16:** checked both accounts' saved lists from the newest saves. 8 new saves on my account (1 food, 7 not food) and no new saves on my cooking account (its 1 save is still the overnight oats, item 34). Added item 578. No saves failed to return in this run.
 - No posts were saved, unsaved or changed while compiling this list.
