@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "recipes": [
     {
       "id": "sweet-and-sticky-chicken",
@@ -189132,6 +189132,260 @@
       "source": "HelloFresh",
       "image": "images/spicy-green-coconut-curry-with-shrimp.jpg",
       "url": "https://www.hellofresh.com/recipes/spicy-green-coconut-curry-with-shrimp-685c11a6c222605386c5ce0d"
+    },
+    {
+      "id": "pepes-chicken-and-rice",
+      "title": "Pepes Chicken and Rice",
+      "tags": [
+        "chicken",
+        "rice",
+        "dinner",
+        "meal prep",
+        "baking",
+        "high protein",
+        "from Instagram"
+      ],
+      "servings": 5,
+      "prep_minutes": 15,
+      "cook_minutes": 70,
+      "ingredients": [
+        {
+          "section": "Chicken",
+          "qty": 2.2,
+          "unit": "lb",
+          "grams": 1000,
+          "item": "chicken breast, cubed",
+          "note": "1 kg in source"
+        },
+        {
+          "section": "Chicken",
+          "qty": 1.5,
+          "unit": "tsp",
+          "grams": 9,
+          "item": "table salt",
+          "note": "1-2 tsp (6-12 g), or to taste; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Chicken",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "paprika",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 15,
+          "item": "cumin powder",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 8.5,
+          "item": "garlic powder",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "turmeric powder",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "chilli powder",
+          "note": "caption says: future me, add more"
+        },
+        {
+          "section": "Chicken",
+          "qty": 1.5,
+          "unit": "tsp",
+          "grams": 3.8,
+          "item": "chilli flakes",
+          "note": "1-2 tsp (2.5-5 g)"
+        },
+        {
+          "section": "Chicken",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "Greek yoghurt",
+          "note": ""
+        },
+        {
+          "section": "Chicken",
+          "qty": 1,
+          "unit": "each",
+          "grams": null,
+          "item": "large lemon, juiced",
+          "note": "juice of 1 large lemon; caption says: again, add more"
+        },
+        {
+          "section": "Rice",
+          "qty": 1,
+          "unit": "tbsp",
+          "grams": 14,
+          "item": "oil",
+          "note": "oil type not named in source"
+        },
+        {
+          "section": "Rice",
+          "qty": 0.7,
+          "unit": "tbsp",
+          "grams": 10,
+          "item": "butter",
+          "note": "10 g in source"
+        },
+        {
+          "section": "Rice",
+          "qty": 1,
+          "unit": "tsp",
+          "grams": 2.5,
+          "item": "turmeric powder",
+          "note": ""
+        },
+        {
+          "section": "Rice",
+          "qty": 0.5,
+          "unit": "each",
+          "grams": null,
+          "item": "packet Shan biryani masala",
+          "note": "1/2 packet; packet weight not given"
+        },
+        {
+          "section": "Rice",
+          "qty": 1,
+          "unit": "cup",
+          "grams": 185,
+          "item": "rice",
+          "note": "caption says: cup as in mug used for tea"
+        },
+        {
+          "section": "Rice",
+          "qty": null,
+          "unit": "",
+          "grams": null,
+          "item": "table salt, to taste",
+          "note": "amount not given; source did not name a salt type, so this book assumes table salt."
+        },
+        {
+          "section": "Rice",
+          "qty": 2,
+          "unit": "cup",
+          "grams": 475,
+          "item": "water",
+          "note": ""
+        },
+        {
+          "section": "Garlic mayo",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "Greek yoghurt",
+          "note": ""
+        },
+        {
+          "section": "Garlic mayo",
+          "qty": 2,
+          "unit": "tbsp",
+          "grams": 28,
+          "item": "mayo",
+          "note": ""
+        },
+        {
+          "section": "Garlic mayo",
+          "qty": 1.5,
+          "unit": "tsp",
+          "grams": 3.8,
+          "item": "garlic powder",
+          "note": "1-2 tsp (2.5-5 g)"
+        },
+        {
+          "section": "Garlic mayo",
+          "qty": 1,
+          "unit": "each",
+          "grams": 0.4,
+          "item": "pinch of table salt",
+          "note": "source did not name a salt type, so this book assumes table salt."
+        }
+      ],
+      "steps": [
+        {
+          "n": 1,
+          "section": "Cook",
+          "text": "Cube the chicken breast and season it with the salt, paprika, cumin powder, garlic powder, turmeric powder, chilli powder, chilli flakes, Greek yoghurt and lemon juice.",
+          "uses": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "added": true
+        },
+        {
+          "n": 2,
+          "section": "Cook",
+          "text": "Bake in the oven at 190°C (375°F) for 45-60 minutes, for juicy chicken.",
+          "uses": [],
+          "timer_minutes": 45
+        },
+        {
+          "n": 3,
+          "section": "Cook",
+          "text": "Grill in the oven until slightly charred, about 10 minutes, but keep checking so it doesn't burn.",
+          "uses": [],
+          "timer_minutes": 10
+        },
+        {
+          "n": 4,
+          "section": "Cook",
+          "text": "Cook the rice with the oil, butter, turmeric powder, Shan biryani masala, salt and water.",
+          "uses": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "added": true
+        },
+        {
+          "n": 5,
+          "section": "Cook",
+          "text": "Stir together the Greek yoghurt, mayo, garlic powder and salt for the garlic mayo, and serve with the chicken and rice.",
+          "uses": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "added": true
+        }
+      ],
+      "calories_per_serving": 515,
+      "protein_g_per_serving": 51,
+      "macros_estimated": true,
+      "notes": "Macros estimated (USDA-style values), about 515 kcal and 51 g protein per serving over 5 servings; the caption gives no servings or macros. Servings and prep time are estimates. Salt: table salt, 1-2 tsp (about 6-12 g) on the chicken, plus salt to taste in the rice and a pinch in the garlic mayo; the caption does not name the salt type, so this book assumes table salt. Steps 1, 4 and 5 are added: the caption lists the ingredients for the chicken, rice and garlic mayo but gives a method only for baking and grilling the chicken. Oven: 190°C is 375°F.",
+      "source": "Instagram reel by @shezcooks (saved post, weekly sync 2026-12-09, item 575; Tuesday scrub 2026-12-15)",
+      "image": "images/pepes-chicken-and-rice.jpg",
+      "url": "https://www.instagram.com/reel/DghXmY2oFAN/"
     }
   ]
 }
